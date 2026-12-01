@@ -147985,7 +147985,7 @@
             },
             "messages": {
                 "quest_name": "Licántropo",
-                "game_title": "¡6 de enero exclusivamente en cines!",
+                "game_title": "¡8 de enero exclusivamente en cines!",
                 "game_publisher": "Universal Pictures"
             },
             "task_config_v2": {
@@ -148033,7 +148033,7 @@
             "cta_config": {
                 "link": "https://www.universalpictures.es/micro/licantropo#iframe1",
                 "button_label": "Learn More",
-                "subtitle": "¡6 de enero exclusivamente en cines!"
+                "subtitle": "¡8 de enero exclusivamente en cines!"
             }
         }
     },
@@ -148530,11 +148530,11 @@
                 "name": "Arknights: Endfield"
             },
             "assets": {
-                "hero": "quests/1573283495755645048/1573293172455379014.jpg",
-                "hero_video": "quests/1573283495755645048/1573291319470854286_720.mp4",
-                "quest_bar_hero_blurhash": "KRkGOoSpiEtQxrVpz5r33Xs=",
-                "quest_bar_hero": "quests/1573283495755645048/1573291150834671696.jpg",
-                "quest_bar_hero_video": "quests/1573283495755645048/1573291617375223828_720.mp4",
+                "hero": "quests/1573283495755645048/1577006392622059540.jpg",
+                "hero_video": "quests/1573283495755645048/1577006769262297118_720.mp4",
+                "quest_bar_hero_blurhash": "IxgOEoS/m1h8d3ZnsMQGS44=",
+                "quest_bar_hero": "quests/1573283495755645048/1577006392622059540.jpg",
+                "quest_bar_hero_video": "quests/1573283495755645048/1577006428202213437_720.mp4",
                 "game_tile": "PLACEHOLDER",
                 "logotype": "PLACEHOLDER",
                 "game_tile_light": "quests/1573283495755645048/1573290976712073266.jpg",
@@ -148547,7 +148547,7 @@
                 "secondary": "#000000"
             },
             "messages": {
-                "quest_name": "Version Update: Kay",
+                "quest_name": "RE-Factor: Gilberta",
                 "game_title": "Arknights: Endfield",
                 "game_publisher": "GRYPHLINE"
             },
@@ -148602,7 +148602,8 @@
             "share_policy": "shareable_everywhere",
             "cta_config": {
                 "link": "https://akendfield.gryphline.com/d27t/V1D7DPQ1",
-                "button_label": "Play Now"
+                "button_label": "Play Now",
+                "subtitle": "RE-Factor Headhunting is now live! Don’t miss your chance to recruit 6★ Operator Gilberta!"
             }
         },
         "user_status": null,
@@ -148616,7 +148617,7 @@
             "id": "1574571854675447808",
             "config_version": 2,
             "starts_at": "2026-11-25T18:00:00+00:00",
-            "expires_at": "2026-12-02T01:00:00+00:00",
+            "expires_at": "2026-12-09T01:00:00+00:00",
             "features": [
                 44,
                 15
@@ -148697,7 +148698,7 @@
                         "premium_orb_quantity": 240
                     }
                 ],
-                "rewards_expire_at": "2027-01-01T01:00:00+00:00",
+                "rewards_expire_at": "2027-01-08T01:00:00+00:00",
                 "platforms": [
                     0
                 ]
@@ -149722,6 +149723,197 @@
                 "link": "https://playarkheron.openworld.gg/freetoplay/",
                 "button_label": "Play Game",
                 "subtitle": "Grab your squad and head back into the Spires!"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1575547298992230430",
+        "config": {
+            "id": "1575547298992230430",
+            "config_version": 2,
+            "starts_at": "2026-11-30T18:00:00+00:00",
+            "expires_at": "2026-12-07T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.dreamgames.com/games/royal-kingdom",
+                "id": "545364944258990091",
+                "name": "Discord"
+            },
+            "assets": {
+                "hero": "quests/1575547298992230430/1575903412552335503.jpg",
+                "quest_bar_hero_blurhash": "FrkJHIi9YJJ3hoZrtZdlhq9XBw==",
+                "quest_bar_hero": "quests/1575547298992230430/1575903206733647892.jpg",
+                "quest_bar_hero_video": "quests/1575547298992230430/1575903275075502152_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1575547298992230430/1575550777353703425.png",
+                "game_tile_dark": "quests/1575547298992230430/1575550777353703425.png",
+                "logotype_light": "quests/1575547298992230430/1575903098168152164.png",
+                "logotype_dark": "quests/1575547298992230430/1575903098168152164.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Royal Kingdom",
+                "game_title": "Royal Kingdom",
+                "game_publisher": "Dream Games"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "WATCH_VIDEO_ON_MOBILE": {
+                        "type": "WATCH_VIDEO_ON_MOBILE",
+                        "target": 58,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1575547298992230430/1575903878312894635_1080.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1575547298992230430/1575914442032549908.jpg"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1575547298992230430/1575903878312894635_720.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1575547298992230430/1575914442032549908.jpg"
+                            },
+                            "video_hls": {
+                                "url": "quests/1575547298992230430/1575903878312894635.m3u8",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1575547298992230430/1575914442032549908.jpg"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "200 Orbs",
+                            "name_with_article": "200 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 200,
+                        "premium_orb_quantity": 240
+                    }
+                ],
+                "rewards_expire_at": "2027-01-06T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "android": {
+                    "android_app_id": "com.dreamgames.royalkingdom"
+                },
+                "ios": {
+                    "ios_app_id": "1606549505"
+                },
+                "link": "https://www.dreamgames.com/games/royal-kingdom",
+                "button_label": "Learn More"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1567548895645405234",
+        "config": {
+            "id": "1567548895645405234",
+            "config_version": 2,
+            "starts_at": "2026-11-30T18:25:00+00:00",
+            "expires_at": "2026-12-02T06:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://invokers.onelink.me/FDJR/8c28brvu",
+                "id": "1547021075949293579",
+                "name": "Invokers: Titan Legacy"
+            },
+            "assets": {
+                "hero": "quests/1567548895645405234/1567968039717314722.jpg",
+                "hero_video": "quests/1567548895645405234/1567968296119042068_720.mp4",
+                "quest_bar_hero_blurhash": "UCgKHIQHZ4iKeIeGeIgHdEKiBg==",
+                "quest_bar_hero": "quests/1567548895645405234/1567968039717314722.jpg",
+                "quest_bar_hero_video": "quests/1567548895645405234/1567968296119042068_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1567548895645405234/1567967439961063595.png",
+                "game_tile_dark": "quests/1567548895645405234/1567967439961063595.png",
+                "logotype_light": "quests/1567548895645405234/1567967439877181480.png",
+                "logotype_dark": "quests/1567548895645405234/1567967439889633350.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Invokers: Titan Legacy",
+                "game_title": "Invokers: Titan Legacy",
+                "game_publisher": "HitZone"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1547021075949293579"
+                            }
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": 840
+                    }
+                ],
+                "rewards_expire_at": "2027-01-01T06:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://invokers.onelink.me/FDJR/8c28brvu",
+                "button_label": "Play Now"
             }
         },
         "user_status": null,
