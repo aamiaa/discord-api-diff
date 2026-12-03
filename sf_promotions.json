@@ -341,5 +341,68 @@
                 "countdown_position": "LEFT"
             }
         }
+    },
+    {
+        "id": "1572035221337940078",
+        "application_id": "1096190356233670716",
+        "display_name": "12 Days of Discord",
+        "reward_type": 3,
+        "reward_status": 1,
+        "reward_config": {
+            "discount": null,
+            "action": {
+                "action_type": 2,
+                "delivery_mode": 1,
+                "sku_ids": [],
+                "orbs_back": {
+                    "mode": "FLAT_TIERS",
+                    "tiers": [
+                        {
+                            "min_amount_cents": 0,
+                            "orbs_quantity": 1000
+                        }
+                    ]
+                }
+            }
+        },
+        "sku_ids": [
+            "1574557184585629726"
+        ],
+        "applies_to_all_skus": false,
+        "include_bundles": true,
+        "starts_at": "2026-12-02T17:00:00+00:00",
+        "ends_at": "2026-12-03T17:00:00+00:00",
+        "redemption_ends_at": "2026-12-03T17:00:00+00:00",
+        "tenant_metadata": {
+            "social_layer": null,
+            "collectibles": {
+                "type": "COLLECTION_SEQUENCED_OFFER",
+                "blocks": {
+                    "PDP_PRICING_TAG": {
+                        "label": "{promotion_display_name}: +{orbs_back} Orbs back",
+                        "style": "BLUE",
+                        "icon": "TAG",
+                        "countdown_unit": "HOURS"
+                    },
+                    "CHECKOUT_OFFER_NOTICE": {
+                        "label": "Day {position} of 12 Days of Discord: +{orbs_back} Orbs back!",
+                        "style": "BLUE",
+                        "icon": "TAG",
+                        "countdown_unit": "NONE"
+                    }
+                },
+                "collection_id": "1569803532339519578",
+                "position": 2,
+                "navigation": {
+                    "tab": {
+                        "title": "12 Days of Discord",
+                        "icon": "TAG"
+                    }
+                },
+                "countdown_style": "TRANSPARENT",
+                "show_countdown_cta": false,
+                "countdown_position": "LEFT"
+            }
+        }
     }
 ]

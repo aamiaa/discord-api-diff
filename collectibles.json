@@ -205936,7 +205936,8 @@
             ]
         },
         "hero_ranking": [
-            "1574550629324431561"
+            "1574550629324431561",
+            "1574557184585629726"
         ],
         "products": [
             {
@@ -206004,10 +206005,77 @@
                     "7": "1574550629324431561_1574554848505106463"
                 },
                 "is_first_party": true
+            },
+            {
+                "sku_id": "1574557184585629726",
+                "name": "Yule Cat",
+                "summary": "Make your name stand out in servers and chats.",
+                "styles": {
+                    "background_colors": [
+                        411501,
+                        142400
+                    ],
+                    "button_colors": [
+                        5793266,
+                        5793266
+                    ],
+                    "confetti_colors": [
+                        15137023,
+                        10678269,
+                        3654399,
+                        15137023,
+                        10678269,
+                        3654399
+                    ]
+                },
+                "prices": {
+                    "0": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 599,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                }
+                            ]
+                        }
+                    },
+                    "4": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 499,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                "preview_assets": null,
+                "items": [
+                    {
+                        "type": 2,
+                        "sku_id": "1574557184585629726",
+                        "asset": "nameplates/yule_cat/1574557184585629726/",
+                        "label": "A giant black cat tangled in colorful lights and a red bow looms over a snowy village as snow falls.",
+                        "palette": "white"
+                    }
+                ],
+                "type": 2,
+                "premium_type": 0,
+                "category_sku_id": "1569803532339519578",
+                "google_sku_ids": {
+                    "5": "1574557184585629726_1574561727473913966",
+                    "7": "1574557184585629726_1574561734713147402"
+                },
+                "is_first_party": true
             }
         ],
         "hero_banner_url": "https://cdn.discordapp.com/media/v1/collectibles-shop/bdf25e3f353922985858d54753595b695271ad2d4bcaa3674633724067182d4e",
-        "hero_rive_url": "https://cdn.discordapp.com/media/v1/collectibles-shop/ba2428a039ea14e34ec20e1a7b34efcdc4cea7781c40e861abb8a2e8a001e193",
+        "hero_rive_url": "https://cdn.discordapp.com/media/v1/collectibles-shop/3ac316f515ccb313bc19039f7bb39ee342add1fecce4e4f09b3c6a3098775ef3",
         "hero_logo_url": "https://cdn.discordapp.com/media/v1/collectibles-shop/87a0e40f4d49e29ab23fd91bf0a343a6dd964ca8deb8a1e2c91a9bf70120e9c1",
         "catalog_banner_url": "https://cdn.discordapp.com/media/v1/collectibles-shop/a4dd0b38691fa698073183298957881463bb7351e33a2f918564a75d3f3d1aa6",
         "featured_block_url": "https://cdn.discordapp.com/media/v1/collectibles-shop/dd800952e859cb81334e88a41f808385269f567ef9d725f713a7b6891916c673",
