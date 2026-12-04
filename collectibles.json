@@ -205938,7 +205938,8 @@
         "hero_ranking": [
             "1574550629324431561",
             "1574557184585629726",
-            "1574557822639804446"
+            "1574557822639804446",
+            "1574589642760654908"
         ],
         "products": [
             {
@@ -206163,6 +206164,176 @@
                     "7": "1574557822639804446_1574561623681794078"
                 },
                 "is_first_party": true
+            },
+            {
+                "sku_id": "1574589642760654908",
+                "name": "Hello Kitty Frost Bundle",
+                "summary": "{joinedItems}",
+                "styles": {
+                    "background_colors": [
+                        411501,
+                        142400
+                    ],
+                    "button_colors": [
+                        5793266,
+                        5793266
+                    ],
+                    "confetti_colors": [
+                        15137023,
+                        10678269,
+                        3654399,
+                        15137023,
+                        10678269,
+                        3654399
+                    ]
+                },
+                "prices": {
+                    "0": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 1999,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                }
+                            ]
+                        }
+                    },
+                    "4": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 1599,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                "preview_assets": {
+                    "fg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-static/1574589642760654908",
+                    "fg_video": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-video/91d64e477eec9ad96d699ab9a99168bf90fe0130619f021a904ef1acca315787",
+                    "bg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-bg-static/1574589642760654908"
+                },
+                "items": [
+                    {
+                        "type": 0,
+                        "sku_id": "1574561354172338366",
+                        "asset": "a_a443bf538b749c83e8cfe4cff7986c47",
+                        "label": "Hello Kitty in a pink scarf sits beside a snowy trail as snowflakes swirl up and a mini Kitty peeks in."
+                    },
+                    {
+                        "type": 3,
+                        "sku_id": "1574573051981598790",
+                        "label": "A frosty white frame shaped like Hello Kitty's head, with a pale blue bow and twinkling snowflakes.",
+                        "layers": [
+                            {
+                                "id": "1574573316629340210",
+                                "type": "border",
+                                "order": "front",
+                                "anchor": "center",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1574573320983285760",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "top",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1574573324539928717",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "bottom",
+                                "responsive": false
+                            }
+                        ],
+                        "inner_width": 1200,
+                        "overflow_top": 299,
+                        "overflow_bottom": 106,
+                        "overflow_horizontal": 31
+                    }
+                ],
+                "type": 1000,
+                "premium_type": 0,
+                "category_sku_id": "1569803532339519578",
+                "bundled_products": [
+                    {
+                        "sku_id": "1574561354172338366",
+                        "name": "Hello Kitty Snowfall",
+                        "summary": "Give your avatar a new look.",
+                        "type": 0,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 1099,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 899,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1574573051981598790",
+                        "name": "Hello Kitty Frost",
+                        "summary": "Elevate and wrap your profile with a frame.",
+                        "type": 3,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 1099,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 899,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                ],
+                "google_sku_ids": {
+                    "5": "1574589642760654908_1574594149146173510",
+                    "7": "1574589642760654908_1574594158033641645"
+                },
+                "is_first_party": false
             }
         ],
         "hero_banner_url": "https://cdn.discordapp.com/media/v1/collectibles-shop/bdf25e3f353922985858d54753595b695271ad2d4bcaa3674633724067182d4e",

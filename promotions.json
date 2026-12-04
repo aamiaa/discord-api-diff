@@ -1482,5 +1482,53 @@
             }
         },
         "priority": 1
+    },
+    {
+        "id": "1572037489718333530",
+        "marketing_components": [
+            {
+                "id": "1572038431943692389",
+                "promotion_id": "1572037489718333530",
+                "premium_offer_type": 0,
+                "premium_type": null,
+                "premium_source": null,
+                "premium_subscription_type": null,
+                "component_type": 22,
+                "theme": 0,
+                "experiment_id": null,
+                "experiment_variation_id": 1,
+                "ready": true,
+                "properties": {
+                    "shopTabTooltip": {
+                        "header": "12 Days of Discord",
+                        "body": "Day 4 is super cute! Say hello and get Orbs back while it lasts.",
+                        "asset": {
+                            "lightUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1572038263861022802/1574932899596079174.png",
+                            "darkUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1572038263861022802/1574932899596079174.png",
+                            "lightStaticUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1572038263861022802/1574932899596079174.png",
+                            "darkStaticUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1572038263861022802/1574932899596079174.png"
+                        },
+                        "headerLocalized": {},
+                        "bodyLocalized": {},
+                        "badgeText": "Day 4",
+                        "badgeTextLocalized": {}
+                    }
+                },
+                "start_date": null,
+                "end_date": null
+            }
+        ],
+        "start_date": "2026-12-04T17:00:00+00:00",
+        "end_date": "2026-12-05T17:00:00+00:00",
+        "flags": 1537,
+        "country_list_mode": "blocklist",
+        "promotion_type": 5,
+        "metadata": {
+            "premium_promotion": {
+                "reward_sku_ids": [],
+                "reward_config": null
+            }
+        },
+        "priority": 1
     }
 ]
