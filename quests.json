@@ -140823,7 +140823,7 @@
                 "hero_video": "quests/1565572924973518929/1577754812513255606_720.mp4",
                 "quest_bar_hero_blurhash": "jfcJDIAXd3h/d4aHeYbIcHYHJQ==",
                 "quest_bar_hero": "quests/1565572924973518929/1577753385757708379.jpg",
-                "quest_bar_hero_video": "quests/1565572924973518929/1577753523024691401_720.mp4",
+                "quest_bar_hero_video": "quests/1565572924973518929/1577902262351564800.mp4",
                 "game_tile": "PLACEHOLDER",
                 "logotype": "PLACEHOLDER",
                 "game_tile_light": "quests/1565572924973518929/1569977637583982644.png",
@@ -149850,7 +149850,7 @@
                 15
             ],
             "application": {
-                "link": "https://invokers.onelink.me/FDJR/8c28brvu",
+                "link": "https://engagements.appsflyer.com/v1.0/c2s/click/app/nativepc/84206?af_media_source=discord_int&af_campaign_id=1001&af_campaign=Discord_PC_US_EN_Playquest&af_r=https%3A%2F%2Finvokers.com%2F",
                 "id": "1547021075949293579",
                 "name": "Invokers: Titan Legacy"
             },
@@ -149914,7 +149914,7 @@
             },
             "share_policy": "shareable_everywhere",
             "cta_config": {
-                "link": "https://invokers.onelink.me/FDJR/8c28brvu",
+                "link": "https://engagements.appsflyer.com/v1.0/c2s/click/app/nativepc/84206?af_media_source=discord_int&af_campaign_id=1001&af_campaign=Discord_PC_US_EN_Playquest&af_r=https%3A%2F%2Finvokers.com%2F",
                 "button_label": "Play Now"
             }
         },
@@ -151032,6 +151032,482 @@
                 "link": "https://open.spotify.com/wrapped",
                 "button_label": "Learn More",
                 "subtitle": "Own what you loved this year. Find your 2026 Wrapped on Spotify now."
+            }
+        }
+    },
+    {
+        "id": "1578063535047450665",
+        "config": {
+            "id": "1578063535047450665",
+            "config_version": 2,
+            "starts_at": "2026-12-03T20:30:00+00:00",
+            "expires_at": "2026-12-05T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://osrs.runescape.com/download",
+                "id": "1180205756998488064",
+                "name": "Old School RuneScape"
+            },
+            "assets": {
+                "hero": "quests/1578063535047450665/1578064862607573063.jpg",
+                "hero_video": "quests/1578063535047450665/1578064863337386015.mp4",
+                "quest_bar_hero_blurhash": "S+cJEoZvInmIiFd5gGQEiHg=",
+                "quest_bar_hero": "quests/1578063535047450665/1578064862490132500.jpg",
+                "quest_bar_hero_video": "quests/1578063535047450665/1578064863337386015.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1578063535047450665/1578064862532214814.jpg",
+                "game_tile_dark": "quests/1578063535047450665/1578064862532214814.jpg",
+                "logotype_light": "quests/1578063535047450665/1578064862599323648.png",
+                "logotype_dark": "quests/1578063535047450665/1578064862670626868.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Old School Runescape",
+                "game_title": "Old School Runescape",
+                "game_publisher": "JAGEX"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1180205756998488064"
+                            },
+                            {
+                                "id": "1162151882039504916"
+                            }
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": 840
+                    }
+                ],
+                "rewards_expire_at": "2027-01-04T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://osrs.runescape.com/download",
+                "button_label": "Play"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1575538030712987759",
+        "config": {
+            "id": "1575538030712987759",
+            "config_version": 2,
+            "starts_at": "2026-12-03T18:00:00+00:00",
+            "expires_at": "2026-12-10T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.nacongaming.com/en-US/edge-of-memories?utm_source=discord&utm_medium=smt-paid-social&utm_campaign=retargeting-edge-of-memories&utm_content=us-video-edge-of-memories",
+                "id": "1517740823033151508",
+                "name": "Edge of Memories"
+            },
+            "assets": {
+                "hero": "quests/1575538030712987759/1577663157361451129.jpg",
+                "hero_video": "quests/1575538030712987759/1577663483816837121_720.mp4",
+                "quest_bar_hero_blurhash": "pygGPI6vCZhumYpDdnewZAdqZw==",
+                "quest_bar_hero": "quests/1575538030712987759/1577663383719649360.jpg",
+                "quest_bar_hero_video": "quests/1575538030712987759/1577663483816837121_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1575538030712987759/1577663096057495733.png",
+                "game_tile_dark": "quests/1575538030712987759/1577663096057495733.png",
+                "logotype_light": "quests/1575538030712987759/1577996598661619824.png",
+                "logotype_dark": "quests/1575538030712987759/1577996326854070402.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Edge of Memories",
+                "game_title": "Edge of Memories",
+                "game_publisher": "Nacon"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "WATCH_VIDEO": {
+                        "type": "WATCH_VIDEO",
+                        "target": 91,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1575538030712987759/1577666789280710697_1080.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1575538030712987759/1577663383719649360.jpg",
+                                "caption": "quests/1575538030712987759/1577662526001381406.vtt"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1575538030712987759/1577666789280710697_720.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1575538030712987759/1577663383719649360.jpg",
+                                "caption": "quests/1575538030712987759/1577662526001381406.vtt"
+                            },
+                            "video_hls": {
+                                "url": "quests/1575538030712987759/1577666789280710697.m3u8",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1575538030712987759/1577663383719649360.jpg",
+                                "caption": "quests/1575538030712987759/1577662526001381406.vtt"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    },
+                    "WATCH_VIDEO_ON_MOBILE": {
+                        "type": "WATCH_VIDEO_ON_MOBILE",
+                        "target": 91,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1575538030712987759/1577666789280710697_1080.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1575538030712987759/1577663383719649360.jpg",
+                                "caption": "quests/1575538030712987759/1577662526001381406.vtt"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1575538030712987759/1577666789280710697_720.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1575538030712987759/1577663383719649360.jpg",
+                                "caption": "quests/1575538030712987759/1577662526001381406.vtt"
+                            },
+                            "video_hls": {
+                                "url": "quests/1575538030712987759/1577666789280710697.m3u8",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1575538030712987759/1577663383719649360.jpg",
+                                "caption": "quests/1575538030712987759/1577662526001381406.vtt"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "200 Orbs",
+                            "name_with_article": "200 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 200,
+                        "premium_orb_quantity": 240
+                    }
+                ],
+                "rewards_expire_at": "2027-01-09T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.nacongaming.com/en-US/edge-of-memories?utm_source=discord&utm_medium=smt-paid-social&utm_campaign=retargeting-edge-of-memories&utm_content=us-video-edge-of-memories",
+                "button_label": "Play Now"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1567609635962101871",
+        "config": {
+            "id": "1567609635962101871",
+            "config_version": 2,
+            "starts_at": "2026-12-03T18:00:00+00:00",
+            "expires_at": "2026-12-10T07:59:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.river.movie",
+                "id": "545364944258990091",
+                "name": "Discord"
+            },
+            "assets": {
+                "hero": "quests/1567609635962101871/1577848972486377582.jpg",
+                "quest_bar_hero_blurhash": "zPcFFIAST6WrkWx3h4mJjzsDUw==",
+                "quest_bar_hero": "quests/1567609635962101871/1578113359969001636.jpg",
+                "quest_bar_hero_video": "quests/1567609635962101871/1578096143378944040_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1567609635962101871/1578103998949498890.png",
+                "game_tile_dark": "quests/1567609635962101871/1578103998949498890.png",
+                "logotype_light": "quests/1567609635962101871/1577121314789920788.png",
+                "logotype_dark": "quests/1567609635962101871/1577121314789920788.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "River Trailer",
+                "game_title": "Fear runs deep. See RIVER only in theaters January 15.",
+                "game_publisher": "Universal Pictures"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "WATCH_VIDEO": {
+                        "type": "WATCH_VIDEO",
+                        "target": 155,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1567609635962101871/1578096314405625896_1080.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1567609635962101871/1577844525349732522.jpg"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1567609635962101871/1578096314405625896_720.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1567609635962101871/1577844525349732522.jpg"
+                            },
+                            "video_hls": {
+                                "url": "quests/1567609635962101871/1578096314405625896.m3u8",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1567609635962101871/1577844525349732522.jpg"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    },
+                    "WATCH_VIDEO_ON_MOBILE": {
+                        "type": "WATCH_VIDEO_ON_MOBILE",
+                        "target": 154,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1567609635962101871/1578096314246373569_1080.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1567609635962101871/1577844525349732522.jpg"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1567609635962101871/1578096314246373569_720.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1567609635962101871/1577844525349732522.jpg"
+                            },
+                            "video_hls": {
+                                "url": "quests/1567609635962101871/1578096314246373569.m3u8",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1567609635962101871/1577844525349732522.jpg"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "200 Orbs",
+                            "name_with_article": "200 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 200,
+                        "premium_orb_quantity": 240
+                    }
+                ],
+                "rewards_expire_at": "2027-01-09T07:59:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.river.movie",
+                "button_label": "Learn More",
+                "subtitle": "Fear runs deep. See RIVER only in theaters January 15."
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1577799880162680995",
+        "config": {
+            "id": "1577799880162680995",
+            "config_version": 2,
+            "starts_at": "2026-12-03T18:00:00+00:00",
+            "expires_at": "2026-12-10T07:59:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.rivermovie.ca/",
+                "id": "545364944258990091",
+                "name": "Discord"
+            },
+            "assets": {
+                "hero": "quests/1577799880162680995/1577848845449044049.jpg",
+                "quest_bar_hero_blurhash": "zPcFFIAST6WrkWx3h4mJjzsDUw==",
+                "quest_bar_hero": "quests/1577799880162680995/1578113742992842832.jpg",
+                "quest_bar_hero_video": "quests/1577799880162680995/1578109796274544785_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1577799880162680995/1578105679753773206.png",
+                "game_tile_dark": "quests/1577799880162680995/1578105679753773206.png",
+                "logotype_light": "quests/1567609635962101871/1577121314789920788.png",
+                "logotype_dark": "quests/1567609635962101871/1577121314789920788.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "River Trailer",
+                "game_title": "Fear runs deep. See RIVER only in theatres January 15.",
+                "game_publisher": "Universal Pictures"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "WATCH_VIDEO": {
+                        "type": "WATCH_VIDEO",
+                        "target": 155,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1577799880162680995/1578109976726208512_1080.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1577799880162680995/1577844635655610438.jpg"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1577799880162680995/1578109976726208512_720.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1577799880162680995/1577844635655610438.jpg"
+                            },
+                            "video_hls": {
+                                "url": "quests/1577799880162680995/1578109976726208512.m3u8",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1577799880162680995/1577844635655610438.jpg"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    },
+                    "WATCH_VIDEO_ON_MOBILE": {
+                        "type": "WATCH_VIDEO_ON_MOBILE",
+                        "target": 154,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1577799880162680995/1578147037495689236_1080.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1577799880162680995/1577844635655610438.jpg"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1577799880162680995/1578147037495689236_720.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1577799880162680995/1577844635655610438.jpg"
+                            },
+                            "video_hls": {
+                                "url": "quests/1577799880162680995/1578147037495689236.m3u8",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1577799880162680995/1577844635655610438.jpg"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "200 Orbs",
+                            "name_with_article": "200 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 200,
+                        "premium_orb_quantity": null
+                    }
+                ],
+                "rewards_expire_at": "2027-01-09T07:59:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.rivermovie.ca/",
+                "button_label": "Learn More",
+                "subtitle": "Fear runs deep. See RIVER only in theatres January 15."
             }
         }
     }

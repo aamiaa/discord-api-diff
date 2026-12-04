@@ -175784,21 +175784,21 @@
                         "label": "A dark eclipse with dramatic clouds crowns the top of the profile, with glowing fiery light trailing down both sides",
                         "layers": [
                             {
-                                "id": "1533986938368036915",
+                                "id": "1578168814808604672",
                                 "type": "staple",
                                 "order": "front",
                                 "anchor": "top",
                                 "responsive": false
                             },
                             {
-                                "id": "1533986943057137715",
+                                "id": "1578168819539640330",
                                 "type": "staple",
                                 "order": "front",
                                 "anchor": "bottom",
                                 "responsive": false
                             },
                             {
-                                "id": "1533986948220321862",
+                                "id": "1578168823599857826",
                                 "type": "staple",
                                 "order": "back",
                                 "anchor": "top",
@@ -177455,21 +177455,21 @@
                         "label": "A dark eclipse with dramatic clouds crowns the top of the profile, with glowing fiery light trailing down both sides",
                         "layers": [
                             {
-                                "id": "1533986938368036915",
+                                "id": "1578168814808604672",
                                 "type": "staple",
                                 "order": "front",
                                 "anchor": "top",
                                 "responsive": false
                             },
                             {
-                                "id": "1533986943057137715",
+                                "id": "1578168819539640330",
                                 "type": "staple",
                                 "order": "front",
                                 "anchor": "bottom",
                                 "responsive": false
                             },
                             {
-                                "id": "1533986948220321862",
+                                "id": "1578168823599857826",
                                 "type": "staple",
                                 "order": "back",
                                 "anchor": "top",
@@ -202923,7 +202923,7 @@
             },
             {
                 "sku_id": "1574496845801979915",
-                "name": "Butterfly Waltz Noir Bundle",
+                "name": "Mariposa Noir Bundle",
                 "summary": "{joinedItems}",
                 "styles": {
                     "background_colors": [
@@ -205525,21 +205525,21 @@
                         "label": "A total solar eclipse glows above billowing dark storm clouds at the top and bottom of the frame.",
                         "layers": [
                             {
-                                "id": "1577060429493043481",
+                                "id": "1578169057079722144",
                                 "type": "staple",
                                 "order": "front",
                                 "anchor": "top",
                                 "responsive": false
                             },
                             {
-                                "id": "1577060436459790407",
+                                "id": "1578169063065133118",
                                 "type": "staple",
                                 "order": "front",
                                 "anchor": "bottom",
                                 "responsive": false
                             },
                             {
-                                "id": "1577060440733655040",
+                                "id": "1578169067666153502",
                                 "type": "staple",
                                 "order": "back",
                                 "anchor": "top",
@@ -205937,7 +205937,8 @@
         },
         "hero_ranking": [
             "1574550629324431561",
-            "1574557184585629726"
+            "1574557184585629726",
+            "1574557822639804446"
         ],
         "products": [
             {
@@ -206070,6 +206071,96 @@
                 "google_sku_ids": {
                     "5": "1574557184585629726_1574561727473913966",
                     "7": "1574557184585629726_1574561734713147402"
+                },
+                "is_first_party": true
+            },
+            {
+                "sku_id": "1574557822639804446",
+                "name": "Snowed In",
+                "summary": "Show this effect when others view your profile.",
+                "styles": {
+                    "background_colors": [
+                        411501,
+                        142400
+                    ],
+                    "button_colors": [
+                        5793266,
+                        5793266
+                    ],
+                    "confetti_colors": [
+                        15137023,
+                        10678269,
+                        3654399,
+                        15137023,
+                        10678269,
+                        3654399
+                    ]
+                },
+                "prices": {
+                    "0": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 599,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                }
+                            ]
+                        }
+                    },
+                    "4": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 499,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                "preview_assets": null,
+                "items": [
+                    {
+                        "type": 1,
+                        "sku_id": "1574557822639804446",
+                        "title": "Snowed In",
+                        "description": "Show this effect when others view your profile.",
+                        "accessibilityLabel": "Glittering ribbons of blue snow swirl down through a deep blue glow at the top of the profile.",
+                        "animationType": 2,
+                        "thumbnailPreviewSrc": "https://cdn.discordapp.com/media/v1/collectibles-shop/f8de0538831cb7aaddac1fae930edf467589e385c43883f29614e0a58cc241f5",
+                        "reducedMotionSrc": "https://cdn.discordapp.com/media/v1/collectibles-shop/99c49c7bba8fb1db9844e407af49666acb228d55fdc4b113fcdff178afb85ae7",
+                        "effects": [
+                            {
+                                "src": "https://cdn.discordapp.com/media/v1/collectibles-shop/2f2f07d544929c89724fb4cc3e73145cccc0911fdd11508a9d00e1e338d6cf4a",
+                                "loop": false,
+                                "duration": 5000,
+                                "start": 0,
+                                "loopDelay": 0,
+                                "zIndex": 100,
+                                "randomizedSources": []
+                            },
+                            {
+                                "src": "https://cdn.discordapp.com/media/v1/collectibles-shop/0d423d83a1662e131b8bf1543c57b0edee5b06d0dabed311b393b126cec5fa83",
+                                "loop": true,
+                                "duration": 4083,
+                                "start": 6000,
+                                "loopDelay": 3500,
+                                "zIndex": 101,
+                                "randomizedSources": []
+                            }
+                        ]
+                    }
+                ],
+                "type": 1,
+                "premium_type": 0,
+                "category_sku_id": "1569803532339519578",
+                "google_sku_ids": {
+                    "5": "1574557822639804446_1574561615192268821",
+                    "7": "1574557822639804446_1574561623681794078"
                 },
                 "is_first_party": true
             }
