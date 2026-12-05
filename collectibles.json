@@ -205939,7 +205939,8 @@
             "1574550629324431561",
             "1574557184585629726",
             "1574557822639804446",
-            "1574589642760654908"
+            "1574589642760654908",
+            "1574557542804095046"
         ],
         "products": [
             {
@@ -206334,6 +206335,73 @@
                     "7": "1574589642760654908_1574594158033641645"
                 },
                 "is_first_party": false
+            },
+            {
+                "sku_id": "1574557542804095046",
+                "name": "Snow Day",
+                "summary": "Make your name stand out in servers and chats.",
+                "styles": {
+                    "background_colors": [
+                        411501,
+                        142400
+                    ],
+                    "button_colors": [
+                        5793266,
+                        5793266
+                    ],
+                    "confetti_colors": [
+                        15137023,
+                        10678269,
+                        3654399,
+                        15137023,
+                        10678269,
+                        3654399
+                    ]
+                },
+                "prices": {
+                    "0": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 599,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                }
+                            ]
+                        }
+                    },
+                    "4": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 499,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                "preview_assets": null,
+                "items": [
+                    {
+                        "type": 2,
+                        "sku_id": "1574557542804095046",
+                        "asset": "nameplates/snow_day/1574557542804095046/",
+                        "label": "Glittering streams of blue snow swirl and sparkle across a deep cobalt background.",
+                        "palette": "cobalt"
+                    }
+                ],
+                "type": 2,
+                "premium_type": 0,
+                "category_sku_id": "1569803532339519578",
+                "google_sku_ids": {
+                    "5": "1574557542804095046_1574558465999904869",
+                    "7": "1574557542804095046_1574558474606477332"
+                },
+                "is_first_party": true
             }
         ],
         "hero_banner_url": "https://cdn.discordapp.com/media/v1/collectibles-shop/bdf25e3f353922985858d54753595b695271ad2d4bcaa3674633724067182d4e",
