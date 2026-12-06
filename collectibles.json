@@ -205940,7 +205940,8 @@
             "1574557184585629726",
             "1574557822639804446",
             "1574589642760654908",
-            "1574557542804095046"
+            "1574557542804095046",
+            "1574559751944282263"
         ],
         "products": [
             {
@@ -206400,6 +206401,96 @@
                 "google_sku_ids": {
                     "5": "1574557542804095046_1574558465999904869",
                     "7": "1574557542804095046_1574558474606477332"
+                },
+                "is_first_party": true
+            },
+            {
+                "sku_id": "1574559751944282263",
+                "name": "Nevermore Noel",
+                "summary": "Show this effect when others view your profile.",
+                "styles": {
+                    "background_colors": [
+                        411501,
+                        142400
+                    ],
+                    "button_colors": [
+                        5793266,
+                        5793266
+                    ],
+                    "confetti_colors": [
+                        15137023,
+                        10678269,
+                        3654399,
+                        15137023,
+                        10678269,
+                        3654399
+                    ]
+                },
+                "prices": {
+                    "0": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 599,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                }
+                            ]
+                        }
+                    },
+                    "4": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 499,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                "preview_assets": null,
+                "items": [
+                    {
+                        "type": 1,
+                        "sku_id": "1574559751944282263",
+                        "title": "Nevermore Noel",
+                        "description": "Show this effect when others view your profile.",
+                        "accessibilityLabel": "A flock of black ravens flies through a misty gray winter sky as snow falls gently around them.",
+                        "animationType": 2,
+                        "thumbnailPreviewSrc": "https://cdn.discordapp.com/media/v1/collectibles-shop/f6a306a9fa789904e97ce3f2e52634ab779b82b93d2a26f5d40b454379e7a96a",
+                        "reducedMotionSrc": "https://cdn.discordapp.com/media/v1/collectibles-shop/481024402102b2724dd5056d9228c5de76365a0744aa594fa257ba1f69b6724a",
+                        "effects": [
+                            {
+                                "src": "https://cdn.discordapp.com/media/v1/collectibles-shop/1da91245091f72784c6d1b33217a928070faf19e5dd7c2e0f2986f23ad468690",
+                                "loop": false,
+                                "duration": 3000,
+                                "start": 0,
+                                "loopDelay": 0,
+                                "zIndex": 100,
+                                "randomizedSources": []
+                            },
+                            {
+                                "src": "https://cdn.discordapp.com/media/v1/collectibles-shop/6bfa06112355c85ff8e949d3906c00b897cdd2927e5bc4ddad73d4595c7a97b9",
+                                "loop": true,
+                                "duration": 3000,
+                                "start": 4000,
+                                "loopDelay": 5000,
+                                "zIndex": 101,
+                                "randomizedSources": []
+                            }
+                        ]
+                    }
+                ],
+                "type": 1,
+                "premium_type": 0,
+                "category_sku_id": "1569803532339519578",
+                "google_sku_ids": {
+                    "5": "1574559751944282263_1574561951994880070",
+                    "7": "1574559751944282263_1574561961054834790"
                 },
                 "is_first_party": true
             }

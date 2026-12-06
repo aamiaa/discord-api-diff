@@ -1546,5 +1546,53 @@
             }
         },
         "priority": 1
+    },
+    {
+        "id": "1572040498430877696",
+        "marketing_components": [
+            {
+                "id": "1572040749745446944",
+                "promotion_id": "1572040498430877696",
+                "premium_offer_type": 0,
+                "premium_type": null,
+                "premium_source": null,
+                "premium_subscription_type": null,
+                "component_type": 22,
+                "theme": 0,
+                "experiment_id": null,
+                "experiment_variation_id": 1,
+                "ready": true,
+                "properties": {
+                    "shopTabTooltip": {
+                        "header": "12 Days of Discord",
+                        "body": "Day 6 came tapping. Hurry, before this deal is nevermore!",
+                        "asset": {
+                            "lightUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1572040655587254424/1574932989970751518.png",
+                            "darkUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1572040655587254424/1574932989970751518.png",
+                            "lightStaticUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1572040655587254424/1574932989970751518.png",
+                            "darkStaticUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1572040655587254424/1574932989970751518.png"
+                        },
+                        "headerLocalized": {},
+                        "bodyLocalized": {},
+                        "badgeText": "Day 6",
+                        "badgeTextLocalized": {}
+                    }
+                },
+                "start_date": null,
+                "end_date": null
+            }
+        ],
+        "start_date": "2026-12-06T17:00:00+00:00",
+        "end_date": "2026-12-07T17:00:00+00:00",
+        "flags": 1537,
+        "country_list_mode": "blocklist",
+        "promotion_type": 5,
+        "metadata": {
+            "premium_promotion": {
+                "reward_sku_ids": [],
+                "reward_config": null
+            }
+        },
+        "priority": 1
     }
 ]

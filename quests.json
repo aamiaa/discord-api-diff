@@ -152218,5 +152218,698 @@
         "targeted_content": [],
         "ad_context": null,
         "preview": false
+    },
+    {
+        "id": "1570909576147243100",
+        "config": {
+            "id": "1570909576147243100",
+            "config_version": 2,
+            "starts_at": "2026-12-06T18:00:00+00:00",
+            "expires_at": "2026-12-18T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.roblox.com/games/120189115846709/TTK-Testing?gsrbx=1&ad_name=I8ZHUH3B",
+                "id": "363445589247131668",
+                "name": "Roblox"
+            },
+            "assets": {
+                "hero": "quests/1570909576147243100/1578181183760760953.jpg",
+                "hero_video": "quests/1570909576147243100/1578182093526016050_720.mp4",
+                "quest_bar_hero_blurhash": "yxcGIohgVqaJZ2d5b5j5h5g=",
+                "quest_bar_hero": "quests/1570909576147243100/1578181183760760953.jpg",
+                "quest_bar_hero_video": "quests/1570909576147243100/1578182093526016050_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1562915304299044884/1562916601886670980.png",
+                "game_tile_dark": "quests/1562915304299044884/1562916601861243000.png",
+                "logotype_light": "quests/1570909576147243100/1578181183886331977.png",
+                "logotype_dark": "quests/1570909576147243100/1578181183689330698.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "TTK Testing [INFECTED]",
+                "game_title": "TTK Testing [INFECTED] on Roblox",
+                "game_publisher": "ROBLOX"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "363445589247131668"
+                            }
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": 840
+                    }
+                ],
+                "rewards_expire_at": "2027-01-17T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.roblox.com/games/120189115846709/TTK-Testing?gsrbx=1&ad_name=I8ZHUH3B",
+                "button_label": "Play Now"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1578127589820731623",
+        "config": {
+            "id": "1578127589820731623",
+            "config_version": 2,
+            "starts_at": "2026-12-06T18:00:00+00:00",
+            "expires_at": "2026-12-18T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.roblox.com/games/120189115846709/TTK-Testing?gsrbx=1&ad_name=I8ZHUH3B",
+                "id": "363445589247131668",
+                "name": "Roblox"
+            },
+            "assets": {
+                "hero": "quests/1578127589820731623/1578132003620913292.jpg",
+                "hero_video": "quests/1578127589820731623/1578132057765318716_720.mp4",
+                "quest_bar_hero_blurhash": "xwcGDIA2qJlWeIeBj2mzn0b7SQ==",
+                "quest_bar_hero": "quests/1578127589820731623/1578131715388342463.jpg",
+                "quest_bar_hero_video": "quests/1578127589820731623/1578131743167357038_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1578127589820731623/1578128551268319322.png",
+                "game_tile_dark": "quests/1578127589820731623/1578128551427702785.png",
+                "logotype_light": "quests/1578127589820731623/1578153647328469113.png",
+                "logotype_dark": "quests/1578127589820731623/1578154111445106698.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "TTK Testing",
+                "game_title": "TTK Testing on Roblox",
+                "game_publisher": "ROBLOX"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "WATCH_VIDEO": {
+                        "type": "WATCH_VIDEO",
+                        "target": 29,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1578127589820731623/1578131240391938148_1080.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1578127589820731623/1578131715388342463.jpg"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1578127589820731623/1578131240391938148_720.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1578127589820731623/1578131715388342463.jpg"
+                            },
+                            "video_hls": {
+                                "url": "quests/1578127589820731623/1578131240391938148.m3u8",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1578127589820731623/1578131715388342463.jpg"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    },
+                    "WATCH_VIDEO_ON_MOBILE": {
+                        "type": "WATCH_VIDEO_ON_MOBILE",
+                        "target": 29,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1578127589820731623/1578131240802852974_1080.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1578127589820731623/1578131715388342463.jpg"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1578127589820731623/1578131240802852974_720.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1578127589820731623/1578131715388342463.jpg"
+                            },
+                            "video_hls": {
+                                "url": "quests/1578127589820731623/1578131240802852974.m3u8",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1578127589820731623/1578131715388342463.jpg"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "200 Orbs",
+                            "name_with_article": "200 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 200,
+                        "premium_orb_quantity": 240
+                    }
+                ],
+                "rewards_expire_at": "2027-01-17T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.roblox.com/games/120189115846709/TTK-Testing?gsrbx=1&ad_name=I8ZHUH3B",
+                "button_label": "Play Now"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1570869734818324501",
+        "config": {
+            "id": "1570869734818324501",
+            "config_version": 2,
+            "starts_at": "2026-12-06T18:00:00+00:00",
+            "expires_at": "2026-12-18T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.roblox.com/games/120189115846709/TTK-Testing?gsrbx=1&ad_name=I8ZHUH3B\t",
+                "id": "363445589247131668",
+                "name": "Roblox"
+            },
+            "assets": {
+                "hero": "quests/1570869734818324501/1578132818456871034.jpg",
+                "hero_video": "quests/1570869734818324501/1578132876208373862_720.mp4",
+                "quest_bar_hero_blurhash": "yxcGIohgVqaJZ2d5b5j5h5g=",
+                "quest_bar_hero": "quests/1570869734818324501/1578132818456871034.jpg",
+                "quest_bar_hero_video": "quests/1570869734818324501/1578132876208373862_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
+                "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
+                "logotype_light": "quests/1570869734818324501/1578190677098102965.png",
+                "logotype_dark": "quests/1570869734818324501/1578190676946849885.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "TTK Testing [INFECTED]",
+                "game_title": "TTK Testing [INFECTED] on Roblox",
+                "game_publisher": "ROBLOX"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "363445589247131668"
+                            }
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": null
+                    }
+                ],
+                "rewards_expire_at": "2027-01-17T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.roblox.com/games/120189115846709/TTK-Testing?gsrbx=1&ad_name=I8ZHUH3B\t",
+                "button_label": "Play Now"
+            }
+        }
+    },
+    {
+        "id": "1570868807801634838",
+        "config": {
+            "id": "1570868807801634838",
+            "config_version": 2,
+            "starts_at": "2026-12-06T18:00:00+00:00",
+            "expires_at": "2026-12-18T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.roblox.com/de/games/120189115846709/TTK-Testing?gsrbx=1&ad_name=I8ZHUH3B",
+                "id": "363445589247131668",
+                "name": "Roblox"
+            },
+            "assets": {
+                "hero": "quests/1570868807801634838/1578133591022506014.jpg",
+                "hero_video": "quests/1570868807801634838/1578133626753785968_720.mp4",
+                "quest_bar_hero_blurhash": "yxcGIohgVqaJZ2d5b5j5h5g=",
+                "quest_bar_hero": "quests/1570868807801634838/1578133591022506014.jpg",
+                "quest_bar_hero_video": "quests/1570868807801634838/1578133626753785968_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1555718124269998120/1559975225859510362.png",
+                "game_tile_dark": "quests/1555718124269998120/1559975225825956042.png",
+                "logotype_light": "quests/1570868807801634838/1578190998050308276.png",
+                "logotype_dark": "quests/1570868807801634838/1578190998067089459.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "TTK-Tests [Infiziert]",
+                "game_title": "TTK-Tests [Infiziert] on Roblox",
+                "game_publisher": "ROBLOX"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "363445589247131668"
+                            }
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": null
+                    }
+                ],
+                "rewards_expire_at": "2027-01-17T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.roblox.com/de/games/120189115846709/TTK-Testing?gsrbx=1&ad_name=I8ZHUH3B",
+                "button_label": "Play Now"
+            }
+        }
+    },
+    {
+        "id": "1570870911379316870",
+        "config": {
+            "id": "1570870911379316870",
+            "config_version": 2,
+            "starts_at": "2026-12-06T18:00:00+00:00",
+            "expires_at": "2026-12-18T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.roblox.com/pl/games/120189115846709/TTK-Testinggsrbx=1&ad_name=I8ZHUH3B",
+                "id": "363445589247131668",
+                "name": "Roblox"
+            },
+            "assets": {
+                "hero": "quests/1570870911379316870/1578131900206157987.jpg",
+                "hero_video": "quests/1570870911379316870/1578131942895915049_720.mp4",
+                "quest_bar_hero_blurhash": "yxcGIohgVqaJZ2d5b5j5h5g=",
+                "quest_bar_hero": "quests/1570870911379316870/1578131900206157987.jpg",
+                "quest_bar_hero_video": "quests/1570870911379316870/1578131942895915049_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
+                "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
+                "logotype_light": "quests/1570870911379316870/1578190409195323462.png",
+                "logotype_dark": "quests/1570870911379316870/1578190409253781524.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Testy TTK",
+                "game_title": "Testy TTK on Roblox",
+                "game_publisher": "ROBLOX"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "363445589247131668"
+                            }
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": null
+                    }
+                ],
+                "rewards_expire_at": "2027-01-17T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.roblox.com/pl/games/120189115846709/TTK-Testinggsrbx=1&ad_name=I8ZHUH3B",
+                "button_label": "Play Now"
+            }
+        }
+    },
+    {
+        "id": "1570871831999807669",
+        "config": {
+            "id": "1570871831999807669",
+            "config_version": 2,
+            "starts_at": "2026-12-06T18:00:00+00:00",
+            "expires_at": "2026-12-18T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.roblox.com/id/games/120189115846709/TTK-Testinggsrbx=1&ad_name=I8ZHUH3B",
+                "id": "363445589247131668",
+                "name": "Roblox"
+            },
+            "assets": {
+                "hero": "quests/1570871831999807669/1578129766324641903.jpg",
+                "hero_video": "quests/1570871831999807669/1578129848109375568_720.mp4",
+                "quest_bar_hero_blurhash": "yxcGIohgVqaJZ2d5b5j5h5g=",
+                "quest_bar_hero": "quests/1570871831999807669/1578129766324641903.jpg",
+                "quest_bar_hero_video": "quests/1570871831999807669/1578129848109375568_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
+                "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
+                "logotype_light": "quests/1570871831999807669/1578189806670708807.png",
+                "logotype_dark": "quests/1570871831999807669/1578189807035617380.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Pengujian TTK",
+                "game_title": "Pengujian TTK on Roblox",
+                "game_publisher": "ROBLOX"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "363445589247131668"
+                            }
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": null
+                    }
+                ],
+                "rewards_expire_at": "2027-01-17T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.roblox.com/id/games/120189115846709/TTK-Testinggsrbx=1&ad_name=I8ZHUH3B",
+                "button_label": "Play Now"
+            }
+        }
+    },
+    {
+        "id": "1570871633823015105",
+        "config": {
+            "id": "1570871633823015105",
+            "config_version": 2,
+            "starts_at": "2026-12-06T18:00:00+00:00",
+            "expires_at": "2026-12-18T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.roblox.com/es/games/120189115846709/TTK-Testinggsrbx=1&ad_name=I8ZHUH3B",
+                "id": "363445589247131668",
+                "name": "Roblox"
+            },
+            "assets": {
+                "hero": "quests/1570871633823015105/1578130741470953572.jpg",
+                "hero_video": "quests/1570871633823015105/1578130783053287504_720.mp4",
+                "quest_bar_hero_blurhash": "yxcGIohgVqaJZ2d5b5j5h5g=",
+                "quest_bar_hero": "quests/1570871633823015105/1578130741470953572.jpg",
+                "quest_bar_hero_video": "quests/1570871633823015105/1578130783053287504_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
+                "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
+                "logotype_light": "quests/1570871633823015105/1578190118827855982.png",
+                "logotype_dark": "quests/1570871633823015105/1578190118815006882.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Pruebas de TTK",
+                "game_title": "Pruebas de TTK on Roblox",
+                "game_publisher": "ROBLOX"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "363445589247131668"
+                            }
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": null
+                    }
+                ],
+                "rewards_expire_at": "2027-01-17T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.roblox.com/es/games/120189115846709/TTK-Testinggsrbx=1&ad_name=I8ZHUH3B",
+                "button_label": "Play Now"
+            }
+        }
+    },
+    {
+        "id": "1570872092293992681",
+        "config": {
+            "id": "1570872092293992681",
+            "config_version": 2,
+            "starts_at": "2026-12-06T18:00:00+00:00",
+            "expires_at": "2026-12-18T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.roblox.com/th/games/120189115846709/TTK-Testinggsrbx=1&ad_name=I8ZHUH3B",
+                "id": "363445589247131668",
+                "name": "Roblox"
+            },
+            "assets": {
+                "hero": "quests/1570872092293992681/1578127753419427930.jpg",
+                "hero_video": "quests/1570872092293992681/1578127948312223744_720.mp4",
+                "quest_bar_hero_blurhash": "yxcGIohgVqaJZ2d5b5j5h5g=",
+                "quest_bar_hero": "quests/1570872092293992681/1578127753419427930.jpg",
+                "quest_bar_hero_video": "quests/1570872092293992681/1578127948312223744_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
+                "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
+                "logotype_light": "quests/1570872092293992681/1578189135284412576.png",
+                "logotype_dark": "quests/1570872092293992681/1578189169232977931.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "การทดสอบ TTK [ติดเชื้อ]",
+                "game_title": "การทดสอบ TTK [ติดเชื้อ] on Roblox",
+                "game_publisher": "ROBLOX"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "363445589247131668"
+                            }
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": null
+                    }
+                ],
+                "rewards_expire_at": "2027-01-17T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.roblox.com/th/games/120189115846709/TTK-Testinggsrbx=1&ad_name=I8ZHUH3B",
+                "button_label": "Play Now"
+            }
+        }
     }
 ]
