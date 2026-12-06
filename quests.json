@@ -151978,5 +151978,245 @@
         "targeted_content": [],
         "ad_context": null,
         "preview": false
+    },
+    {
+        "id": "1565470298264838154",
+        "config": {
+            "id": "1565470298264838154",
+            "config_version": 2,
+            "starts_at": "2026-12-06T01:00:00+00:00",
+            "expires_at": "2026-12-14T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.fortnite.com/@epic/battle-royale",
+                "id": "1402418703554842694",
+                "name": "Fortnite"
+            },
+            "assets": {
+                "hero": "quests/1565470298264838154/1578187100832931970.jpg",
+                "quest_bar_hero_blurhash": "J/cJFIQDlYjKu5iEZXGP8/mu1w==",
+                "quest_bar_hero": "quests/1565470298264838154/1578187068062826626.jpg",
+                "quest_bar_hero_video": "quests/1565470298264838154/1578482452735983727_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1565470298264838154/1578187017400098826.png",
+                "game_tile_dark": "quests/1565470298264838154/1578187017400098826.png",
+                "logotype_light": "quests/1565470298264838154/1578187017223929976.png",
+                "logotype_dark": "quests/1565470298264838154/1578187017223929976.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Fortnite Infinite",
+                "game_title": "Fortnite",
+                "game_publisher": "Epic Games"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1402418703554842694"
+                            }
+                        ]
+                    },
+                    "PLAY_ON_XBOX": {
+                        "type": "PLAY_ON_XBOX",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1402418703554842694"
+                            }
+                        ],
+                        "external_ids": [
+                            "267695549"
+                        ]
+                    },
+                    "PLAY_ON_PLAYSTATION": {
+                        "type": "PLAY_ON_PLAYSTATION",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1402418703554842694"
+                            }
+                        ],
+                        "external_ids": [
+                            "CUSA17471_00",
+                            "CUSA07669_00",
+                            "PPSA01923_00",
+                            "PPSA01922_00",
+                            "CUSA07022_00"
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": 840
+                    }
+                ],
+                "rewards_expire_at": "2027-01-13T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.fortnite.com/@epic/battle-royale",
+                "button_label": "Play Game"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1565488165383573574",
+        "config": {
+            "id": "1565488165383573574",
+            "config_version": 2,
+            "starts_at": "2026-12-06T01:00:00+00:00",
+            "expires_at": "2026-12-14T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.fortnite.com/@epic/battle-royale-first-person",
+                "id": "1402418703554842694",
+                "name": "Fortnite"
+            },
+            "assets": {
+                "hero": "quests/1565488165383573574/1577836432142237778.jpg",
+                "quest_bar_hero_blurhash": "nPcJFIYEdrpteZh2d3dsyPAqLA==",
+                "quest_bar_hero": "quests/1565488165383573574/1577836277007515771.jpg",
+                "quest_bar_hero_video": "quests/1565488165383573574/1577836356866932971_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1565488165383573574/1578187603608342649.png",
+                "game_tile_dark": "quests/1565488165383573574/1578187603608342649.png",
+                "logotype_light": "quests/1565488165383573574/1578187603717656676.png",
+                "logotype_dark": "quests/1565488165383573574/1578187603717656676.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Battle Royale First Person",
+                "game_title": "Battle Royale First Person Trailer",
+                "game_publisher": "Fortnite"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "WATCH_VIDEO": {
+                        "type": "WATCH_VIDEO",
+                        "target": 29,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1565488165383573574/1577836022249685164_1080.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1565488165383573574/1578483009579917353.png"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1565488165383573574/1577836022249685164_720.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1565488165383573574/1578483009579917353.png"
+                            },
+                            "video_hls": {
+                                "url": "quests/1565488165383573574/1577836022249685164.m3u8",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1565488165383573574/1578483009579917353.png"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    },
+                    "WATCH_VIDEO_ON_MOBILE": {
+                        "type": "WATCH_VIDEO_ON_MOBILE",
+                        "target": 29,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1565488165383573574/1577836022224650310_1080.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1565488165383573574/1578483009579917353.png"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1565488165383573574/1577836022224650310_720.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1565488165383573574/1578483009579917353.png"
+                            },
+                            "video_hls": {
+                                "url": "quests/1565488165383573574/1577836022224650310.m3u8",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1565488165383573574/1578483009579917353.png"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "200 Orbs",
+                            "name_with_article": "200 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 200,
+                        "premium_orb_quantity": 240
+                    }
+                ],
+                "rewards_expire_at": "2027-01-13T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.fortnite.com/@epic/battle-royale-first-person",
+                "button_label": "Play Game",
+                "subtitle": "New Limited Time Mode"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
     }
 ]
