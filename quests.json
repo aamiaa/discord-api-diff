@@ -151729,7 +151729,7 @@
         "config": {
             "id": "1572289617493893211",
             "config_version": 2,
-            "starts_at": "2026-12-07T03:00:00+00:00",
+            "starts_at": "2026-12-04T16:25:00+00:00",
             "expires_at": "2026-12-08T22:59:00+00:00",
             "features": [
                 15
@@ -152911,5 +152911,377 @@
                 "button_label": "Play Now"
             }
         }
+    },
+    {
+        "id": "1574587751037149225",
+        "config": {
+            "id": "1574587751037149225",
+            "config_version": 2,
+            "starts_at": "2026-12-07T18:00:00+00:00",
+            "expires_at": "2026-12-11T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.bit.ly/tga26discord",
+                "id": "545364944258990091",
+                "name": "Discord"
+            },
+            "assets": {
+                "hero": "quests/1574587751037149225/1577015438599131137.jpg",
+                "hero_video": "quests/1574587751037149225/1577016245755052092_720.mp4",
+                "quest_bar_hero_blurhash": "DigKFIKoZUZ6e3hweImpf5j9tg==",
+                "quest_bar_hero": "quests/1574587751037149225/1577016192621608995.jpg",
+                "quest_bar_hero_video": "quests/1574587751037149225/1577016245755052092_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1574587751037149225/1577015438804652143.png",
+                "game_tile_dark": "quests/1574587751037149225/1577016434016518184.png",
+                "logotype_light": "quests/1574587751037149225/1577015439215829022.png",
+                "logotype_dark": "quests/1574587751037149225/1577015439035473960.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "The Game Awards",
+                "game_title": "The Game Awards",
+                "game_publisher": "The Game Awards"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "WATCH_VIDEO": {
+                        "type": "WATCH_VIDEO",
+                        "target": 29,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1574587751037149225/1577015438821425152_1080.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1574587751037149225/1577786887718965308.jpg",
+                                "caption": "quests/1574587751037149225/1577015438599131136.vtt"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1574587751037149225/1577015438821425152_720.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1574587751037149225/1577786887718965308.jpg",
+                                "caption": "quests/1574587751037149225/1577015438599131136.vtt"
+                            },
+                            "video_hls": {
+                                "url": "quests/1574587751037149225/1577015438821425152.m3u8",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1574587751037149225/1577786887718965308.jpg",
+                                "caption": "quests/1574587751037149225/1577015438599131136.vtt"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    },
+                    "WATCH_VIDEO_ON_MOBILE": {
+                        "type": "WATCH_VIDEO_ON_MOBILE",
+                        "target": 29,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1574587751037149225/1577015439467225158_1080.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1574587751037149225/1577786887718965308.jpg",
+                                "caption": "quests/1574587751037149225/1577015438599131136.vtt"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1574587751037149225/1577015439467225158_720.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1574587751037149225/1577786887718965308.jpg",
+                                "caption": "quests/1574587751037149225/1577015438599131136.vtt"
+                            },
+                            "video_hls": {
+                                "url": "quests/1574587751037149225/1577015439467225158.m3u8",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1574587751037149225/1577786887718965308.jpg",
+                                "caption": "quests/1574587751037149225/1577015438599131136.vtt"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "200 Orbs",
+                            "name_with_article": "200 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 200,
+                        "premium_orb_quantity": 240
+                    }
+                ],
+                "rewards_expire_at": "2027-01-10T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.bit.ly/tga26discord",
+                "button_label": "Watch Now",
+                "subtitle": "Live December 10."
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1574468148827258923",
+        "config": {
+            "id": "1574468148827258923",
+            "config_version": 2,
+            "starts_at": "2026-12-07T18:00:00+00:00",
+            "expires_at": "2026-12-23T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://game.ea.com/redirect?campaignName=HOP_UF_US_WPP_DIR_CM_RVL_IMN-001&caudience=3P-RTG-GAME-DISCORD-ACTIVELAPSEDMARVEL&ccreative=HOPPER-REVEAL-VIDEO-REVEALTRAILER-LONGFORM-WISHLIST",
+                "id": "545364944258990091",
+                "name": "Discord"
+            },
+            "assets": {
+                "hero": "quests/1574468148827258923/1577767253242290338.jpg",
+                "quest_bar_hero_blurhash": "MRgWFIb3WImbZYd2iHcLZqZQdw==",
+                "quest_bar_hero": "quests/1574468148827258923/1577767252898349187.jpg",
+                "quest_bar_hero_video": "quests/1574468148827258923/1577767370704031869_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1574468148827258923/1577767252663476344.jpg",
+                "game_tile_dark": "quests/1574468148827258923/1577767252663476344.jpg",
+                "logotype_light": "quests/1574468148827258923/1577767252831506563.png",
+                "logotype_dark": "quests/1574468148827258923/1577767253204664350.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Marvel's Iron Man Video",
+                "game_title": "Forge. Fly. Fight.",
+                "game_publisher": "EA"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "WATCH_VIDEO": {
+                        "type": "WATCH_VIDEO",
+                        "target": 179,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1574468148827258923/1577767499397865584_1080.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1574468148827258923/1577767252743168031.jpg"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1574468148827258923/1577767499397865584_720.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1574468148827258923/1577767252743168031.jpg"
+                            },
+                            "video_hls": {
+                                "url": "quests/1574468148827258923/1577767499397865584.m3u8",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1574468148827258923/1577767252743168031.jpg"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    },
+                    "WATCH_VIDEO_ON_MOBILE": {
+                        "type": "WATCH_VIDEO_ON_MOBILE",
+                        "target": 179,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1574468148827258923/1577767499397865584_1080.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1574468148827258923/1577767252743168031.jpg"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1574468148827258923/1577767499397865584_720.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1574468148827258923/1577767252743168031.jpg"
+                            },
+                            "video_hls": {
+                                "url": "quests/1574468148827258923/1577767499397865584.m3u8",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1574468148827258923/1577767252743168031.jpg"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "200 Orbs",
+                            "name_with_article": "200 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 200,
+                        "premium_orb_quantity": 240
+                    }
+                ],
+                "rewards_expire_at": "2027-01-22T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://game.ea.com/redirect?campaignName=HOP_UF_US_WPP_DIR_CM_RVL_IMN-001&caudience=3P-RTG-GAME-DISCORD-ACTIVELAPSEDMARVEL&ccreative=HOPPER-REVEAL-VIDEO-REVEALTRAILER-LONGFORM-WISHLIST",
+                "button_label": "Wishlist Now",
+                "subtitle": "Forge. Fly. Fight."
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1578413536315441232",
+        "config": {
+            "id": "1578413536315441232",
+            "config_version": 2,
+            "starts_at": "2026-12-07T18:00:00+00:00",
+            "expires_at": "2026-12-14T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.dreamgames.com/games/royal-kingdom",
+                "id": "545364944258990091",
+                "name": "Discord"
+            },
+            "assets": {
+                "hero": "quests/1578413536315441232/1578432833569951744.jpg",
+                "quest_bar_hero_blurhash": "FrkJHIi9YJJ3hoZrtZdlhq9XBw==",
+                "quest_bar_hero": "quests/1578413536315441232/1578432834396360845.jpg",
+                "quest_bar_hero_video": "quests/1578413536315441232/1578432833595383869.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1578413536315441232/1578432380396380220.png",
+                "game_tile_dark": "quests/1578413536315441232/1578432380396380220.png",
+                "logotype_light": "quests/1578413536315441232/1578432534314881044.png",
+                "logotype_dark": "quests/1578413536315441232/1578432534314881044.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Royal Kingdom",
+                "game_title": "Royal Kingdom",
+                "game_publisher": "Dream Games"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "WATCH_VIDEO_ON_MOBILE": {
+                        "type": "WATCH_VIDEO_ON_MOBILE",
+                        "target": 53,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1578413536315441232/1579509329407516713_1080.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1578413536315441232/1578433985523093657.jpg"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1578413536315441232/1579509329407516713_720.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1578413536315441232/1578433985523093657.jpg"
+                            },
+                            "video_hls": {
+                                "url": "quests/1578413536315441232/1579509329407516713.m3u8",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1578413536315441232/1578433985523093657.jpg"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "200 Orbs",
+                            "name_with_article": "200 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 200,
+                        "premium_orb_quantity": 240
+                    }
+                ],
+                "rewards_expire_at": "2027-01-13T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "android": {
+                    "android_app_id": "com.dreamgames.royalkingdom"
+                },
+                "ios": {
+                    "ios_app_id": "1606549505"
+                },
+                "link": "https://www.dreamgames.com/games/royal-kingdom",
+                "button_label": "Install"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
     }
 ]
