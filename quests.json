@@ -137757,7 +137757,7 @@
             "id": "1553899592100085760",
             "config_version": 2,
             "starts_at": "2026-11-09T18:00:00+00:00",
-            "expires_at": "2027-01-01T01:00:00+00:00",
+            "expires_at": "2026-12-08T22:50:00+00:00",
             "features": [
                 15
             ],
@@ -137864,7 +137864,7 @@
                         "premium_orb_quantity": 240
                     }
                 ],
-                "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+                "rewards_expire_at": "2027-01-07T22:50:00+00:00",
                 "platforms": [
                     0
                 ]
@@ -151629,33 +151629,6 @@
             },
             "task_config_v2": {
                 "tasks": {
-                    "WATCH_VIDEO": {
-                        "type": "WATCH_VIDEO",
-                        "target": 59,
-                        "assets": {
-                            "video": {
-                                "url": "quests/1570625271126818867/1576995541106294916_1080.mp4",
-                                "width": 607,
-                                "height": 1080,
-                                "thumbnail": "quests/1570625271126818867/1574251393341063268.jpg"
-                            },
-                            "video_low_res": {
-                                "url": "quests/1570625271126818867/1576995541106294916_720.mp4",
-                                "width": 607,
-                                "height": 1080,
-                                "thumbnail": "quests/1570625271126818867/1574251393341063268.jpg"
-                            },
-                            "video_hls": {
-                                "url": "quests/1570625271126818867/1576995541106294916.m3u8",
-                                "width": 607,
-                                "height": 1080,
-                                "thumbnail": "quests/1570625271126818867/1574251393341063268.jpg"
-                            }
-                        },
-                        "messages": {
-                            "video_title": "PLACEHOLDER"
-                        }
-                    },
                     "WATCH_VIDEO_ON_MOBILE": {
                         "type": "WATCH_VIDEO_ON_MOBILE",
                         "target": 59,
@@ -151734,7 +151707,7 @@
             "id": "1572289617493893211",
             "config_version": 2,
             "starts_at": "2026-12-04T16:25:00+00:00",
-            "expires_at": "2026-12-08T22:59:00+00:00",
+            "expires_at": "2026-12-09T22:59:00+00:00",
             "features": [
                 15
             ],
@@ -151841,7 +151814,7 @@
                         "premium_orb_quantity": null
                     }
                 ],
-                "rewards_expire_at": "2027-01-07T22:59:00+00:00",
+                "rewards_expire_at": "2027-01-08T22:59:00+00:00",
                 "platforms": [
                     0
                 ]
@@ -153416,5 +153389,1333 @@
         "targeted_content": [],
         "ad_context": null,
         "preview": false
+    },
+    {
+        "id": "1552778161362571327",
+        "config": {
+            "id": "1552778161362571327",
+            "config_version": 2,
+            "starts_at": "2026-12-08T18:00:00+00:00",
+            "expires_at": "2026-12-22T07:59:00+00:00",
+            "features": [
+                27,
+                36,
+                15
+            ],
+            "application": {
+                "link": "https://www.focusfeatures.com/werwulf",
+                "id": "1550095387505860719",
+                "name": "[Prod] Full-moon"
+            },
+            "assets": {
+                "hero": "quests/1552778161362571327/1578214686099251310.jpg",
+                "quest_bar_hero_blurhash": "xfcFDIBWiIhwh1mFiYuqf2vGCg==",
+                "quest_bar_hero": "quests/1552778161362571327/1578214538694762516.jpg",
+                "quest_bar_hero_video": "quests/1552778161362571327/1578214618973606050_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1552778161362571327/1578214538224869418.png",
+                "game_tile_dark": "quests/1552778161362571327/1578214538224869418.png",
+                "logotype_light": "quests/1552778161362571327/1578214538434580600.png",
+                "logotype_dark": "quests/1552778161362571327/1578214538627518554.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Werwulf",
+                "game_title": "In Theaters December 25",
+                "game_publisher": "Focus Features"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "ACHIEVEMENT_IN_ACTIVITY": {
+                        "type": "ACHIEVEMENT_IN_ACTIVITY",
+                        "target": 5,
+                        "applications": [
+                            {
+                                "id": "1550095387505860719"
+                            }
+                        ],
+                        "event_name": "progress",
+                        "messages": {
+                            "task_title": "[Prod] Full-moon",
+                            "task_description": "Craft protection from the Werwulf to earn 700 Discord Orbs!"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": 840
+                    }
+                ],
+                "rewards_expire_at": "2027-01-21T07:59:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.focusfeatures.com/werwulf",
+                "button_label": "Get Tickets",
+                "subtitle": "In Theaters December 25"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1554268980267589724",
+        "config": {
+            "id": "1554268980267589724",
+            "config_version": 2,
+            "starts_at": "2026-12-08T18:00:00+00:00",
+            "expires_at": "2026-12-21T07:59:00+00:00",
+            "features": [
+                27,
+                36,
+                15
+            ],
+            "application": {
+                "link": "https://discord.gg/dunemovie",
+                "id": "1576901211469119488",
+                "name": "[Prod] Sahara Part 2"
+            },
+            "assets": {
+                "hero": "quests/1554268980267589724/1577805684454457474.jpg",
+                "quest_bar_hero_blurhash": "EjkGDIJIV4iBdnZwiIdEgCEjBw==",
+                "quest_bar_hero": "quests/1554268980267589724/1577805473166532730.jpg",
+                "quest_bar_hero_video": "quests/1554268980267589724/1577805489562189884_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1554268980267589724/1577803728277340310.png",
+                "game_tile_dark": "quests/1554268980267589724/1577803728277340310.png",
+                "logotype_light": "quests/1554268980267589724/1577803825253843064.png",
+                "logotype_dark": "quests/1554268980267589724/1577803825253843064.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Dune: Part Three",
+                "game_title": "Only in Theaters 12.18 Filmed for IMAX",
+                "game_publisher": "Warner Bros. Pictures"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "ACHIEVEMENT_IN_ACTIVITY": {
+                        "type": "ACHIEVEMENT_IN_ACTIVITY",
+                        "target": 5,
+                        "applications": [
+                            {
+                                "id": "1576901211469119488"
+                            }
+                        ],
+                        "event_name": "progress",
+                        "messages": {
+                            "task_title": "Sahara Part 2",
+                            "task_description": "Successfully complete 3 mission runs to earn 700 Orbs."
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": 840
+                    }
+                ],
+                "rewards_expire_at": "2027-01-20T07:59:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://discord.gg/dunemovie",
+                "button_label": "Join Server",
+                "subtitle": "Only in Theaters 12.18 Filmed for IMAX"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1579504872821362799",
+        "config": {
+            "id": "1579504872821362799",
+            "config_version": 2,
+            "starts_at": "2026-12-08T18:00:00+00:00",
+            "expires_at": "2027-01-01T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://osrs.runescape.com/download",
+                "id": "1180205756998488064",
+                "name": "Old School RuneScape"
+            },
+            "assets": {
+                "hero": "quests/1579504872821362799/1579512738538070109.jpg",
+                "hero_video": "quests/1579504872821362799/1579512982843424869_720.mp4",
+                "quest_bar_hero_blurhash": "DygOFIYIt2mIdoiFeXf1dItPlg==",
+                "quest_bar_hero": "quests/1579504872821362799/1579512460925345874.jpg",
+                "quest_bar_hero_video": "quests/1579504872821362799/1579512982843424869_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1579504872821362799/1579512277709627432.png",
+                "game_tile_dark": "quests/1579504872821362799/1579512277709627432.png",
+                "logotype_light": "quests/1579504872821362799/1579512350359289896.png",
+                "logotype_dark": "quests/1579504872821362799/1579512350359289896.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Old School Runescape",
+                "game_title": "Old School Runescape",
+                "game_publisher": "JAGEX"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1180205756998488064"
+                            },
+                            {
+                                "id": "1162151882039504916"
+                            }
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 3,
+                        "sku_id": "1579611434147512330",
+                        "asset": "quests/1579504872821362799/1579611665702592542.mp4",
+                        "asset_video": null,
+                        "messages": {
+                            "name": "Gnome Child Avatar Decoration",
+                            "name_with_article": "a Gnome Child Avatar Decoration",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "expires_at": "2027-03-02T01:00:00+00:00",
+                        "expires_at_premium": null,
+                        "expiration_mode": 3
+                    }
+                ],
+                "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://osrs.runescape.com/download",
+                "button_label": "Play Now"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1576138175825318028",
+        "config": {
+            "id": "1576138175825318028",
+            "config_version": 2,
+            "starts_at": "2026-12-08T20:00:00+00:00",
+            "expires_at": "2026-12-11T07:59:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.disneyplushuluhbomaxbundle.com/",
+                "id": "545364944258990091",
+                "name": "Discord"
+            },
+            "assets": {
+                "hero": "quests/1576138175825318028/1579708998456709130.jpg",
+                "hero_video": "quests/1576138175825318028/1579344320111317122_720.mp4",
+                "quest_bar_hero_blurhash": "1WkKDILAmoiYaHd5donwmQufuQ==",
+                "quest_bar_hero": "quests/1576138175825318028/1579346977567805541.jpg",
+                "quest_bar_hero_video": "quests/1576138175825318028/1579344320111317122_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1576138175825318028/1579340991528304690.png",
+                "game_tile_dark": "quests/1576138175825318028/1579340991649947668.png",
+                "logotype_light": "quests/1576138175825318028/1579340991528304690.png",
+                "logotype_dark": "quests/1576138175825318028/1579340991649947668.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Disney+, Hulu, HBO Max Bundle",
+                "game_title": "The best in entertainment in one bundle.",
+                "game_publisher": "Hulu"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "WATCH_VIDEO": {
+                        "type": "WATCH_VIDEO",
+                        "target": 29,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1576138175825318028/1579342031581483128_1080.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1576138175825318028/1579714843118801007.png"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1576138175825318028/1579342031581483128_720.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1576138175825318028/1579714843118801007.png"
+                            },
+                            "video_hls": {
+                                "url": "quests/1576138175825318028/1579342031581483128.m3u8",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1576138175825318028/1579714843118801007.png"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    },
+                    "WATCH_VIDEO_ON_MOBILE": {
+                        "type": "WATCH_VIDEO_ON_MOBILE",
+                        "target": 29,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1576138175825318028/1579343333912739940_1080.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1576138175825318028/1579714843118801007.png"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1576138175825318028/1579343333912739940_720.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1576138175825318028/1579714843118801007.png"
+                            },
+                            "video_hls": {
+                                "url": "quests/1576138175825318028/1579343333912739940.m3u8",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1576138175825318028/1579714843118801007.png"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "200 Orbs",
+                            "name_with_article": "200 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 200,
+                        "premium_orb_quantity": 240
+                    }
+                ],
+                "rewards_expire_at": "2027-01-10T07:59:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.disneyplushuluhbomaxbundle.com/",
+                "button_label": "Watch Now",
+                "subtitle": "The best in entertainment in one bundle."
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1579519368201638119",
+        "config": {
+            "id": "1579519368201638119",
+            "config_version": 2,
+            "starts_at": "2026-12-08T18:00:00+00:00",
+            "expires_at": "2026-12-12T07:59:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://osrs.runescape.com/download",
+                "id": "1180205756998488064",
+                "name": "Old School RuneScape"
+            },
+            "assets": {
+                "hero": "quests/1579519368201638119/1579520353112162465.jpg",
+                "hero_video": "quests/1579519368201638119/1579523293235650780_720.mp4",
+                "quest_bar_hero_blurhash": "DygOFIYIt2mIdoiFeXf1dItPlg==",
+                "quest_bar_hero": "quests/1579519368201638119/1579520412386205796.jpg",
+                "quest_bar_hero_video": "quests/1579519368201638119/1579523293235650780_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1579519368201638119/1579520273819115630.png",
+                "game_tile_dark": "quests/1579519368201638119/1579520273819115630.png",
+                "logotype_light": "quests/1579519368201638119/1579520273974296596.png",
+                "logotype_dark": "quests/1579519368201638119/1579520273974296596.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Old School Runescape",
+                "game_title": "Old School Runescape",
+                "game_publisher": "Old School Runescape"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "WATCH_VIDEO": {
+                        "type": "WATCH_VIDEO",
+                        "target": 61,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1579519368201638119/1579523548551315596_1080.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1579519368201638119/1579524757261656185.jpg"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1579519368201638119/1579523548551315596_720.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1579519368201638119/1579524757261656185.jpg"
+                            },
+                            "video_hls": {
+                                "url": "quests/1579519368201638119/1579523548551315596.m3u8",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1579519368201638119/1579524757261656185.jpg"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    },
+                    "WATCH_VIDEO_ON_MOBILE": {
+                        "type": "WATCH_VIDEO_ON_MOBILE",
+                        "target": 61,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1579519368201638119/1579523548551315596_1080.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1579519368201638119/1579524757261656185.jpg"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1579519368201638119/1579523548551315596_720.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1579519368201638119/1579524757261656185.jpg"
+                            },
+                            "video_hls": {
+                                "url": "quests/1579519368201638119/1579523548551315596.m3u8",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1579519368201638119/1579524757261656185.jpg"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "200 Orbs",
+                            "name_with_article": "200 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 200,
+                        "premium_orb_quantity": 240
+                    }
+                ],
+                "rewards_expire_at": "2027-01-11T07:59:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://osrs.runescape.com/download",
+                "button_label": "Learn More"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1572737590057242896",
+        "config": {
+            "id": "1572737590057242896",
+            "config_version": 2,
+            "starts_at": "2026-12-08T20:00:00+00:00",
+            "expires_at": "2026-12-15T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://store.steampowered.com/app/3065800/Marathon/?utm_source=discord&utm_campaign=paidmediamarathon_symbiosis&utm_medium=playquest&utm_content=openweek_symbiosis_global",
+                "id": "1451409609632911453",
+                "name": "Marathon"
+            },
+            "assets": {
+                "hero": "quests/1572737590057242896/1577007173496602735.jpg",
+                "quest_bar_hero_blurhash": "G1cODIaEVmZviXWHh4rynGz6hw==",
+                "quest_bar_hero": "quests/1572737590057242896/1577007172804677793.jpg",
+                "quest_bar_hero_video": "quests/1572737590057242896/1577007319181566056_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1572737590057242896/1577007172632445059.png",
+                "game_tile_dark": "quests/1572737590057242896/1577007172758274129.png",
+                "logotype_light": "quests/1572737590057242896/1577007172632445058.png",
+                "logotype_dark": "quests/1572737590057242896/1577007172720660664.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Marathon Open Play Week",
+                "game_title": "Marathon",
+                "game_publisher": "Bungie"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1451409609632911453"
+                            }
+                        ]
+                    },
+                    "PLAY_ON_XBOX": {
+                        "type": "PLAY_ON_XBOX",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1451409609632911453"
+                            }
+                        ],
+                        "external_ids": [
+                            "1921177861",
+                            "144389848"
+                        ]
+                    },
+                    "PLAY_ON_PLAYSTATION": {
+                        "type": "PLAY_ON_PLAYSTATION",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1451409609632911453"
+                            }
+                        ],
+                        "external_ids": [
+                            "PPSA24487_00"
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": 840
+                    }
+                ],
+                "rewards_expire_at": "2027-01-14T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://store.steampowered.com/app/3065800/Marathon/?utm_source=discord&utm_campaign=paidmediamarathon_symbiosis&utm_medium=playquest&utm_content=openweek_symbiosis_global",
+                "button_label": "Play Now"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1579897414699982859",
+        "config": {
+            "id": "1579897414699982859",
+            "config_version": 2,
+            "starts_at": "2026-12-08T19:00:00+00:00",
+            "expires_at": "2026-12-09T19:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://invokers.onelink.me/zC3P/8hu3mkru",
+                "id": "1547021075949293579",
+                "name": "Invokers: Titan Legacy"
+            },
+            "assets": {
+                "hero": "quests/1567548895645405234/1567968039717314722.jpg",
+                "hero_video": "quests/1567548895645405234/1567968296119042068_720.mp4",
+                "quest_bar_hero_blurhash": "UCgKHIQHZ4iKeIeGeIgHdEKiBg==",
+                "quest_bar_hero": "quests/1567548895645405234/1567968039717314722.jpg",
+                "quest_bar_hero_video": "quests/1567548895645405234/1567968296119042068_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1567548895645405234/1567967439961063595.png",
+                "game_tile_dark": "quests/1567548895645405234/1567967439961063595.png",
+                "logotype_light": "quests/1567548895645405234/1567967439877181480.png",
+                "logotype_dark": "quests/1567548895645405234/1567967439889633350.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Invokers: Titan Legacy",
+                "game_title": "Invokers: Titan Legacy",
+                "game_publisher": "HitZone"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1547021075949293579"
+                            }
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": null
+                    }
+                ],
+                "rewards_expire_at": "2027-01-08T19:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://invokers.onelink.me/zC3P/8hu3mkru",
+                "button_label": "Play Now"
+            }
+        }
+    },
+    {
+        "id": "1554210882358218763",
+        "config": {
+            "id": "1554210882358218763",
+            "config_version": 2,
+            "starts_at": "2026-12-08T18:00:00+00:00",
+            "expires_at": "2026-12-22T07:59:00+00:00",
+            "features": [
+                27,
+                36,
+                15
+            ],
+            "application": {
+                "link": "https://www.focusfeaturesfilms.co.uk/films/werwulf/",
+                "id": "1550095387505860719",
+                "name": "[Prod] Full-moon"
+            },
+            "assets": {
+                "hero": "quests/1554210882358218763/1578219615438512229.jpg",
+                "quest_bar_hero_blurhash": "xfcFDIBWiIhwh1mFiYuqf2vGCg==",
+                "quest_bar_hero": "quests/1554210882358218763/1578218435564019774.jpg",
+                "quest_bar_hero_video": "quests/1554210882358218763/1578218509228449904_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1554210882358218763/1578218435601633453.png",
+                "game_tile_dark": "quests/1554210882358218763/1578218435601633453.png",
+                "logotype_light": "quests/1554210882358218763/1578218435618541668.png",
+                "logotype_dark": "quests/1554210882358218763/1578218435677257800.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Werwulf",
+                "game_title": "In Cinemas January 1",
+                "game_publisher": "Focus Features"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "ACHIEVEMENT_IN_ACTIVITY": {
+                        "type": "ACHIEVEMENT_IN_ACTIVITY",
+                        "target": 5,
+                        "applications": [
+                            {
+                                "id": "1550095387505860719"
+                            }
+                        ],
+                        "event_name": "progress",
+                        "messages": {
+                            "task_title": "[Prod] Full-moon",
+                            "task_description": "Craft protection from the Werwulf to earn 700 Discord Orbs!"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": null
+                    }
+                ],
+                "rewards_expire_at": "2027-01-21T07:59:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.focusfeaturesfilms.co.uk/films/werwulf/",
+                "button_label": "Learn More",
+                "subtitle": "In Cinemas January 1"
+            }
+        }
+    },
+    {
+        "id": "1572830900692066336",
+        "config": {
+            "id": "1572830900692066336",
+            "config_version": 2,
+            "starts_at": "2026-12-08T18:00:00+00:00",
+            "expires_at": "2026-12-22T07:59:00+00:00",
+            "features": [
+                27,
+                36,
+                15
+            ],
+            "application": {
+                "link": "https://www.werwulfmovie.ca/",
+                "id": "1550095387505860719",
+                "name": "[Prod] Full-moon"
+            },
+            "assets": {
+                "hero": "quests/1572830900692066336/1578216729648169000.jpg",
+                "quest_bar_hero_blurhash": "xfcFDIBWiIhwh1mFiYuqf2vGCg==",
+                "quest_bar_hero": "quests/1572830900692066336/1578216581937504407.jpg",
+                "quest_bar_hero_video": "quests/1572830900692066336/1578216649377587220_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1572830900692066336/1578216581945753610.png",
+                "game_tile_dark": "quests/1572830900692066336/1578216581945753610.png",
+                "logotype_light": "quests/1572830900692066336/1578216581845098588.png",
+                "logotype_dark": "quests/1572830900692066336/1578216581991890985.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Werwulf",
+                "game_title": "In Theatres December 25",
+                "game_publisher": "Focus Features"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "ACHIEVEMENT_IN_ACTIVITY": {
+                        "type": "ACHIEVEMENT_IN_ACTIVITY",
+                        "target": 5,
+                        "applications": [
+                            {
+                                "id": "1550095387505860719"
+                            }
+                        ],
+                        "event_name": "progress",
+                        "messages": {
+                            "task_title": "[Prod] Full-moon",
+                            "task_description": "Craft protection from the Werwulf to earn 700 Discord Orbs!"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": null
+                    }
+                ],
+                "rewards_expire_at": "2027-01-21T07:59:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.werwulfmovie.ca/",
+                "button_label": "Get Tickets",
+                "subtitle": "In Theatres December 25"
+            }
+        }
+    },
+    {
+        "id": "1554214934986891296",
+        "config": {
+            "id": "1554214934986891296",
+            "config_version": 2,
+            "starts_at": "2026-12-08T18:00:00+00:00",
+            "expires_at": "2026-12-22T07:59:00+00:00",
+            "features": [
+                27,
+                36,
+                15
+            ],
+            "application": {
+                "link": "https://www.universalpictures.de/micro/werwulf",
+                "id": "1550095387505860719",
+                "name": "[Prod] Full-moon"
+            },
+            "assets": {
+                "hero": "quests/1554214934986891296/1578220606095368313.jpg",
+                "quest_bar_hero_blurhash": "xfcFDIBWiIhwh1mFiYuqf2vGCg==",
+                "quest_bar_hero": "quests/1554214934986891296/1578220481432125450.jpg",
+                "quest_bar_hero_video": "quests/1554214934986891296/1578220544644612116_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1554214934986891296/1578220481532797029.png",
+                "game_tile_dark": "quests/1554214934986891296/1578220481532797029.png",
+                "logotype_light": "quests/1554214934986891296/1578220482359070872.png",
+                "logotype_dark": "quests/1554214934986891296/1578220481734250667.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "WERWULF",
+                "game_title": "Ab 7. Januar nur im Kino!",
+                "game_publisher": "Focus Features"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "ACHIEVEMENT_IN_ACTIVITY": {
+                        "type": "ACHIEVEMENT_IN_ACTIVITY",
+                        "target": 5,
+                        "applications": [
+                            {
+                                "id": "1550095387505860719"
+                            }
+                        ],
+                        "event_name": "progress",
+                        "messages": {
+                            "task_title": "[Prod] Full-moon",
+                            "task_description": "Fertige einen Schutz vor dem Werwulf an, um 700 Discord Orbs zu verdienen!"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": null
+                    }
+                ],
+                "rewards_expire_at": "2027-01-21T07:59:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.universalpictures.de/micro/werwulf",
+                "button_label": "Learn More",
+                "subtitle": "Ab 7. Januar nur im Kino!"
+            }
+        }
+    },
+    {
+        "id": "1554219846676254782",
+        "config": {
+            "id": "1554219846676254782",
+            "config_version": 2,
+            "starts_at": "2026-12-08T18:00:00+00:00",
+            "expires_at": "2026-12-22T07:59:00+00:00",
+            "features": [
+                27,
+                36,
+                15
+            ],
+            "application": {
+                "link": "https://www.universalpictures.es/micro/licantropo#iframe1",
+                "id": "1550095387505860719",
+                "name": "[Prod] Full-moon"
+            },
+            "assets": {
+                "hero": "quests/1554219846676254782/1578222816946429962.jpg",
+                "quest_bar_hero_blurhash": "xfcFDIBWiIhwh1mFiYuqf2vGCg==",
+                "quest_bar_hero": "quests/1554219846676254782/1578222602948968568.jpg",
+                "quest_bar_hero_video": "quests/1554219846676254782/1578222694388867142_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1554219846676254782/1578222602957365289.png",
+                "game_tile_dark": "quests/1554219846676254782/1578222602957365289.png",
+                "logotype_light": "quests/1554219846676254782/1578222602848305192.png",
+                "logotype_dark": "quests/1554219846676254782/1578222604014190602.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Licántropo",
+                "game_title": "¡8 de enero exclusivamente en cines!",
+                "game_publisher": "Universal Pictures"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "ACHIEVEMENT_IN_ACTIVITY": {
+                        "type": "ACHIEVEMENT_IN_ACTIVITY",
+                        "target": 5,
+                        "applications": [
+                            {
+                                "id": "1550095387505860719"
+                            }
+                        ],
+                        "event_name": "progress",
+                        "messages": {
+                            "task_title": "[Prod] Full-moon",
+                            "task_description": "¡Elabora una protección contra el licántropo para ganar 700 Discord Orbs!"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": null
+                    }
+                ],
+                "rewards_expire_at": "2027-01-21T07:59:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.universalpictures.es/micro/licantropo#iframe1",
+                "button_label": "Learn More",
+                "subtitle": "¡8 de enero exclusivamente en cines!"
+            }
+        }
+    },
+    {
+        "id": "1554259895434354749",
+        "config": {
+            "id": "1554259895434354749",
+            "config_version": 2,
+            "starts_at": "2026-12-08T18:00:00+00:00",
+            "expires_at": "2026-12-22T07:59:00+00:00",
+            "features": [
+                27,
+                36,
+                15
+            ],
+            "application": {
+                "link": "https://www.universalpictures.com.mx/micro/werwulf#iframe1",
+                "id": "1550095387505860719",
+                "name": "[Prod] Full-moon"
+            },
+            "assets": {
+                "hero": "quests/1554259895434354749/1578225362113134693.jpg",
+                "quest_bar_hero_blurhash": "xfcFDIBWiIhwh1mFiYuqf2vGCg==",
+                "quest_bar_hero": "quests/1554259895434354749/1578225213114425494.jpg",
+                "quest_bar_hero_video": "quests/1554259895434354749/1578225290000334869_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1554259895434354749/1578225213206827059.png",
+                "game_tile_dark": "quests/1554259895434354749/1578225213206827059.png",
+                "logotype_light": "quests/1554259895434354749/1578225212951101480.png",
+                "logotype_dark": "quests/1554259895434354749/1578225213278126100.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "WERWULF",
+                "game_title": "Solo en cines 31 de diciembre.",
+                "game_publisher": "Focus Features"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "ACHIEVEMENT_IN_ACTIVITY": {
+                        "type": "ACHIEVEMENT_IN_ACTIVITY",
+                        "target": 5,
+                        "applications": [
+                            {
+                                "id": "1550095387505860719"
+                            }
+                        ],
+                        "event_name": "progress",
+                        "messages": {
+                            "task_title": "[Prod] Full-moon",
+                            "task_description": "¡Elabora una protección contra el hombre lobo para ganar 700 Discord Orbs!"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": null
+                    }
+                ],
+                "rewards_expire_at": "2027-01-21T07:59:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.universalpictures.com.mx/micro/werwulf#iframe1",
+                "button_label": "Learn More",
+                "subtitle": "Solo en cines 31 de diciembre."
+            }
+        }
+    },
+    {
+        "id": "1557482414807326872",
+        "config": {
+            "id": "1557482414807326872",
+            "config_version": 2,
+            "starts_at": "2026-12-08T18:00:00+00:00",
+            "expires_at": "2026-12-22T07:59:00+00:00",
+            "features": [
+                27,
+                36,
+                15
+            ],
+            "application": {
+                "link": "https://www.universalpictures.fr/micro/werwulf#iframe1",
+                "id": "1550095387505860719",
+                "name": "[Prod] Full-moon"
+            },
+            "assets": {
+                "hero": "quests/1557482414807326872/1578221732546879549.jpg",
+                "quest_bar_hero_blurhash": "xfcFDIBWiIhwh1mFiYuqf2vGCg==",
+                "quest_bar_hero": "quests/1557482414807326872/1578221615131529226.jpg",
+                "quest_bar_hero_video": "quests/1557482414807326872/1578221676255121550_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1557482414807326872/1578221615093645402.png",
+                "game_tile_dark": "quests/1557482414807326872/1578221615093645402.png",
+                "logotype_light": "quests/1557482414807326872/1578221615185928314.png",
+                "logotype_dark": "quests/1557482414807326872/1578221615886377021.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "WERWULF : LA BÊTE MAUDITE",
+                "game_title": "Le 6 janvier au cinéma.",
+                "game_publisher": "Focus Features"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "ACHIEVEMENT_IN_ACTIVITY": {
+                        "type": "ACHIEVEMENT_IN_ACTIVITY",
+                        "target": 5,
+                        "applications": [
+                            {
+                                "id": "1550095387505860719"
+                            }
+                        ],
+                        "event_name": "progress",
+                        "messages": {
+                            "task_title": "[Prod] Full-moon",
+                            "task_description": "Fabriquez une protection contre le werwulf pour gagner 700 Discord Orbs !"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": null
+                    }
+                ],
+                "rewards_expire_at": "2027-01-21T07:59:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.universalpictures.fr/micro/werwulf#iframe1",
+                "button_label": "Learn More",
+                "subtitle": "Le 6 janvier au cinéma."
+            }
+        }
+    },
+    {
+        "id": "1554262273416106155",
+        "config": {
+            "id": "1554262273416106155",
+            "config_version": 2,
+            "starts_at": "2026-12-08T18:00:00+00:00",
+            "expires_at": "2026-12-22T07:59:00+00:00",
+            "features": [
+                27,
+                36,
+                15
+            ],
+            "application": {
+                "link": "https://www.universalpictures.it/micro/werwulf#iframe1",
+                "id": "1550095387505860719",
+                "name": "[Prod] Full-moon"
+            },
+            "assets": {
+                "hero": "quests/1554262273416106155/1578224066719129712.jpg",
+                "quest_bar_hero_blurhash": "xfcFDIBWiIhwh1mFiYuqf2vGCg==",
+                "quest_bar_hero": "quests/1554262273416106155/1578223946963357849.jpg",
+                "quest_bar_hero_video": "quests/1554262273416106155/1578224013220782152_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1554262273416106155/1578223946745254059.png",
+                "game_tile_dark": "quests/1554262273416106155/1578223946745254059.png",
+                "logotype_light": "quests/1554262273416106155/1578223946795319357.png",
+                "logotype_dark": "quests/1554262273416106155/1578223946635939880.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Werwulf",
+                "game_title": "Dal 1° gennaio al cinema.",
+                "game_publisher": "Focus Features"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "ACHIEVEMENT_IN_ACTIVITY": {
+                        "type": "ACHIEVEMENT_IN_ACTIVITY",
+                        "target": 5,
+                        "applications": [
+                            {
+                                "id": "1550095387505860719"
+                            }
+                        ],
+                        "event_name": "progress",
+                        "messages": {
+                            "task_title": "[Prod] Full-moon",
+                            "task_description": "Realizza una protezione contro il werwulf per guadagnare 700 Discord Orbs!"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": null
+                    }
+                ],
+                "rewards_expire_at": "2027-01-21T07:59:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.universalpictures.it/micro/werwulf#iframe1",
+                "button_label": "Learn More",
+                "subtitle": "Dal 1° gennaio al cinema."
+            }
+        }
     }
 ]

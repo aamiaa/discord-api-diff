@@ -200219,7 +200219,7 @@
         "hero_logo_display_config": {
             "desktop_max_height": 120,
             "mobile_max_height": null,
-            "responsive": true,
+            "responsive": false,
             "background_style": null
         }
     },
@@ -205960,7 +205960,8 @@
             "1574557542804095046",
             "1574559751944282263",
             "1574560513294078032",
-            "1574863849419579483"
+            "1574863849419579483",
+            "1574570397293088859"
         ],
         "products": [
             {
@@ -206708,6 +206709,112 @@
                 "google_sku_ids": {
                     "5": "1574863849419579483_1577363071343661076",
                     "7": "1574863849419579483_1577363080050909405"
+                },
+                "is_first_party": true
+            },
+            {
+                "sku_id": "1574570397293088859",
+                "name": "A Long Winter's Nap",
+                "summary": "Elevate and wrap your profile with a frame.",
+                "styles": {
+                    "background_colors": [
+                        411501,
+                        142400
+                    ],
+                    "button_colors": [
+                        5793266,
+                        5793266
+                    ],
+                    "confetti_colors": [
+                        15137023,
+                        10678269,
+                        3654399,
+                        15137023,
+                        10678269,
+                        3654399
+                    ]
+                },
+                "prices": {
+                    "0": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 599,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                }
+                            ]
+                        }
+                    },
+                    "4": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 499,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                "preview_assets": null,
+                "items": [
+                    {
+                        "type": 3,
+                        "sku_id": "1574570397293088859",
+                        "label": "A white arctic fox naps curled up on a snowdrift atop the frame, with a frosty snowbank along the bottom.",
+                        "layers": [
+                            {
+                                "id": "1574570793973711009",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "top",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1574570799858196571",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "bottom",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1574570805956845639",
+                                "type": "rail",
+                                "order": "back",
+                                "anchor": "center",
+                                "responsive": true
+                            },
+                            {
+                                "id": "1574570810100940934",
+                                "type": "staple",
+                                "order": "back",
+                                "anchor": "top",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1574570815117070346",
+                                "type": "staple",
+                                "order": "back",
+                                "anchor": "bottom",
+                                "responsive": false
+                            }
+                        ],
+                        "inner_width": 1200,
+                        "overflow_top": 295,
+                        "overflow_bottom": 206,
+                        "overflow_horizontal": 41
+                    }
+                ],
+                "type": 3,
+                "premium_type": 0,
+                "category_sku_id": "1569803532339519578",
+                "google_sku_ids": {
+                    "5": "1574570397293088859_1574574706638463116",
+                    "7": "1574570397293088859_1574574714360172584"
                 },
                 "is_first_party": true
             }
