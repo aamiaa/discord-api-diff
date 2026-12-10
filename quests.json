@@ -148658,19 +148658,19 @@
                         "target": 33,
                         "assets": {
                             "video": {
-                                "url": "quests/1574571854675447808/1574885764360183948_1080.mp4",
+                                "url": "quests/1574571854675447808/1580003922142306484_1080.mp4",
                                 "width": 1080,
                                 "height": 1920,
                                 "thumbnail": "quests/1574571854675447808/1574574885018140842.jpg"
                             },
                             "video_low_res": {
-                                "url": "quests/1574571854675447808/1574885764360183948_720.mp4",
+                                "url": "quests/1574571854675447808/1580003922142306484_720.mp4",
                                 "width": 1080,
                                 "height": 1920,
                                 "thumbnail": "quests/1574571854675447808/1574574885018140842.jpg"
                             },
                             "video_hls": {
-                                "url": "quests/1574571854675447808/1574885764360183948.m3u8",
+                                "url": "quests/1574571854675447808/1580003922142306484.m3u8",
                                 "width": 1080,
                                 "height": 1920,
                                 "thumbnail": "quests/1574571854675447808/1574574885018140842.jpg"
@@ -152288,6 +152288,7 @@
             "starts_at": "2026-12-06T18:00:00+00:00",
             "expires_at": "2026-12-18T01:00:00+00:00",
             "features": [
+                47,
                 15
             ],
             "application": {
@@ -153491,6 +153492,7 @@
             "features": [
                 27,
                 36,
+                47,
                 15
             ],
             "application": {
@@ -153800,6 +153802,7 @@
             "starts_at": "2026-12-08T18:00:00+00:00",
             "expires_at": "2026-12-12T07:59:00+00:00",
             "features": [
+                47,
                 15
             ],
             "application": {
@@ -154726,6 +154729,7 @@
             "starts_at": "2026-12-09T08:00:00+00:00",
             "expires_at": "2026-12-23T07:59:00+00:00",
             "features": [
+                47,
                 15
             ],
             "application": {
@@ -154839,6 +154843,341 @@
             "share_policy": "shareable_everywhere",
             "cta_config": {
                 "link": "https://store.steampowered.com/app/3564740/480?utm_source=DiscordOrbs",
+                "button_label": "Play Now"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1578449295651119105",
+        "config": {
+            "id": "1578449295651119105",
+            "config_version": 2,
+            "starts_at": "2026-12-09T17:00:00+00:00",
+            "expires_at": "2027-01-01T01:00:00+00:00",
+            "features": [
+                47,
+                15
+            ],
+            "application": {
+                "link": "https://www.marvelrivals.com/ggldy3gs/?channel=brand",
+                "id": "1314395942253756416",
+                "name": "Marvel Rivals"
+            },
+            "assets": {
+                "hero": "quests/1578449295651119105/1579374741943361546.jpg",
+                "quest_bar_hero_blurhash": "mXsOVIxzlXePhYaKeIeVf/tadQ==",
+                "quest_bar_hero": "quests/1578449295651119105/1579374702734872637.jpg",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1578449295651119105/1579374622376202351.png",
+                "game_tile_dark": "quests/1578449295651119105/1579374622376202351.png",
+                "logotype_light": "quests/1578449295651119105/1579374500326277211.png",
+                "logotype_dark": "quests/1578449295651119105/1579374457011838976.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Marvel Rivals New Vanguard Dracula",
+                "game_title": "Marvel Rivals",
+                "game_publisher": "Marvel Rivals"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "WATCH_VIDEO": {
+                        "type": "WATCH_VIDEO",
+                        "target": 97,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1578449295651119105/1580056826718982256_1080.mp4",
+                                "width": 3840,
+                                "height": 2160,
+                                "thumbnail": "quests/1578449295651119105/1580056826538491955.png"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1578449295651119105/1580056826718982256_720.mp4",
+                                "width": 3840,
+                                "height": 2160,
+                                "thumbnail": "quests/1578449295651119105/1580056826538491955.png"
+                            },
+                            "video_hls": {
+                                "url": "quests/1578449295651119105/1580056826718982256.m3u8",
+                                "width": 3840,
+                                "height": 2160,
+                                "thumbnail": "quests/1578449295651119105/1580056826538491955.png"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    },
+                    "WATCH_VIDEO_ON_MOBILE": {
+                        "type": "WATCH_VIDEO_ON_MOBILE",
+                        "target": 97,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1578449295651119105/1580056826718982256_1080.mp4",
+                                "width": 3840,
+                                "height": 2160,
+                                "thumbnail": "quests/1578449295651119105/1580056826538491955.png"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1578449295651119105/1580056826718982256_720.mp4",
+                                "width": 3840,
+                                "height": 2160,
+                                "thumbnail": "quests/1578449295651119105/1580056826538491955.png"
+                            },
+                            "video_hls": {
+                                "url": "quests/1578449295651119105/1580056826718982256.m3u8",
+                                "width": 3840,
+                                "height": 2160,
+                                "thumbnail": "quests/1578449295651119105/1580056826538491955.png"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "200 Orbs",
+                            "name_with_article": "200 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 200,
+                        "premium_orb_quantity": 240
+                    }
+                ],
+                "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.marvelrivals.com/ggldy3gs/?channel=brand",
+                "button_label": "Play Now"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1579556455781244989",
+        "config": {
+            "id": "1579556455781244989",
+            "config_version": 2,
+            "starts_at": "2026-12-09T19:00:00+00:00",
+            "expires_at": "2026-12-21T01:00:00+00:00",
+            "features": [
+                27,
+                36,
+                15
+            ],
+            "application": {
+                "link": "https://www.audible.com/pd/Exoplanet-Audiobook/B0HDFGKSTL?source_code=DGBS30DTRIAL5381019262611",
+                "id": "1557799582732124221",
+                "name": "[Prod] Astronaut"
+            },
+            "assets": {
+                "hero": "quests/1579556455781244989/1579933397738856448.jpg",
+                "hero_video": "quests/1579556455781244989/1579938026463690912_720.mp4",
+                "quest_bar_hero_blurhash": "lCgGGoiflqa213mV4IMJbIc=",
+                "quest_bar_hero": "quests/1579556455781244989/1579933397738856448.jpg",
+                "quest_bar_hero_video": "quests/1579556455781244989/1579938026463690912_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1564734990418444441/1570464317151911956.png",
+                "game_tile_dark": "quests/1564734990418444441/1570464317151911956.png",
+                "logotype_light": "quests/1564734990418444441/1570465763087880282.png",
+                "logotype_dark": "quests/1564734990418444441/1570465762681036841.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Audible's Exoplanet",
+                "game_title": "Listen to 'Exoplanet' now on Audible",
+                "game_publisher": "Audible"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "ACHIEVEMENT_IN_ACTIVITY": {
+                        "type": "ACHIEVEMENT_IN_ACTIVITY",
+                        "target": 4,
+                        "applications": [
+                            {
+                                "id": "1557799582732124221"
+                            }
+                        ],
+                        "event_name": "progress",
+                        "messages": {
+                            "task_title": "Astronaut",
+                            "task_description": "Send transmissions across time and collect 700 orbs!"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": 840
+                    }
+                ],
+                "rewards_expire_at": "2027-01-20T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.audible.com/pd/Exoplanet-Audiobook/B0HDFGKSTL?source_code=DGBS30DTRIAL5381019262611",
+                "button_label": "Listen Now",
+                "subtitle": "Listen to 'Exoplanet' now on Audible"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1568389972074176643",
+        "config": {
+            "id": "1568389972074176643",
+            "config_version": 2,
+            "starts_at": "2026-12-09T18:00:00+00:00",
+            "expires_at": "2026-12-16T07:59:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://store.steampowered.com/app/230410/Warframe/l=koreana?utm_medium=paid-social&utm_source=discord",
+                "id": "1402418586244612216",
+                "name": "Warframe"
+            },
+            "assets": {
+                "hero": "quests/1568389972074176643/1577033340530327624.jpg",
+                "hero_video": "quests/1568389972074176643/1577033383488520283_720.mp4",
+                "quest_bar_hero_blurhash": "CvgFFIRPNlbvZ2OBeXF/qvumyQ==",
+                "quest_bar_hero": "quests/1568389972074176643/1577033134321438881.jpg",
+                "quest_bar_hero_video": "quests/1568389972074176643/1580299016032223343_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1568389972074176643/1577032960702546021.png",
+                "game_tile_dark": "quests/1568389972074176643/1577032960161484991.png",
+                "logotype_light": "quests/1568389972074176643/1577033037554778186.png",
+                "logotype_dark": "quests/1568389972074176643/1577033037412302939.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Warframe Tau Play",
+                "game_title": "Warframe",
+                "game_publisher": "Digital Extremes"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1402418586244612216"
+                            }
+                        ]
+                    },
+                    "PLAY_ON_XBOX": {
+                        "type": "PLAY_ON_XBOX",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1402418586244612216"
+                            }
+                        ],
+                        "external_ids": [
+                            "1482870140"
+                        ]
+                    },
+                    "PLAY_ON_PLAYSTATION": {
+                        "type": "PLAY_ON_PLAYSTATION",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1402418586244612216"
+                            }
+                        ],
+                        "external_ids": [
+                            "CUSA00106_00",
+                            "PPSA02323_00",
+                            "PPSA01737_00",
+                            "PPSA01980_00",
+                            "CUSA00080_00"
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 3,
+                        "sku_id": "1578172190619205722",
+                        "asset": "quests/1568389972074176643/1578172507859722373.mp4",
+                        "asset_video": null,
+                        "messages": {
+                            "name": "Brysko Avatar Decoration",
+                            "name_with_article": "a Brysko Avatar Decoration",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "expires_at": "2027-02-15T01:00:00+00:00",
+                        "expires_at_premium": null,
+                        "expiration_mode": 3
+                    }
+                ],
+                "rewards_expire_at": "2027-01-15T07:59:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://store.steampowered.com/app/230410/Warframe/l=koreana?utm_medium=paid-social&utm_source=discord",
                 "button_label": "Play Now"
             }
         },

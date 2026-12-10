@@ -3674,6 +3674,7 @@
             ]
         },
         "hero_ranking": [
+            "1580001451026161775",
             "1282816431813169272",
             "1282816431830077542",
             "1282816431850782730",
@@ -3691,6 +3692,334 @@
             "1282816432026943488"
         ],
         "products": [
+            {
+                "sku_id": "1580001451026161775",
+                "name": "Midnight Bloom Bundle",
+                "summary": "{joinedItems}",
+                "styles": {
+                    "background_colors": [
+                        16382457,
+                        1184274
+                    ],
+                    "button_colors": [
+                        5793266,
+                        5793266
+                    ],
+                    "confetti_colors": [
+                        43772,
+                        15774258,
+                        16414587,
+                        3000177,
+                        9739511
+                    ]
+                },
+                "prices": {
+                    "0": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 2099,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 14400,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    },
+                    "4": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 1699,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 14400,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    }
+                },
+                "preview_assets": {
+                    "fg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-static/1580001451026161775",
+                    "fg_video": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-video/f7ae4504a05fc1785f6f972120e6551af7b3525a11046a080ba16c9a8f704cfc",
+                    "bg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-bg-static/1580001451026161775"
+                },
+                "items": [
+                    {
+                        "type": 0,
+                        "sku_id": "1409898407769673900",
+                        "asset": "a_65ab42be2fb75f90282cbee2506e384c",
+                        "label": "Glowing blue and pink floral arrangement with celestial charms decorated around the moon."
+                    },
+                    {
+                        "type": 2,
+                        "sku_id": "1519009618574053668",
+                        "asset": "nameplates/lily_of_the_valley/1519009618574053668/",
+                        "label": "Glowing crescent of lily of the valley flowers with small pink fairy",
+                        "palette": "violet"
+                    },
+                    {
+                        "type": 1,
+                        "sku_id": "1282816431985004594",
+                        "title": "Twilight Grove",
+                        "description": "Show this effect when others view your profile.",
+                        "accessibilityLabel": "Lovely chrysanthemums decorate the frame of the profile, glowing softly as they shift colors from blue to fuchsia when touched by a pair of fluttering butterflies.",
+                        "animationType": 2,
+                        "thumbnailPreviewSrc": "https://cdn.discordapp.com/assets/content/a2bd53ddbccb91525d5fae6a33a7e339ce1544abf1c13f64bc2d4d216eff0d0f",
+                        "reducedMotionSrc": "https://cdn.discordapp.com/assets/content/9542b04ae550a215e1074198f04cfb967b7adc8c9cbefb93d988763c4ddb9334",
+                        "effects": [
+                            {
+                                "src": "https://cdn.discordapp.com/assets/content/1a4ea9b352e8473c6e16a0df4992c3c8fc09f46ff2bc0b0f71394b8e7aee0a38",
+                                "loop": false,
+                                "height": 880,
+                                "width": 450,
+                                "duration": 3460,
+                                "start": 0,
+                                "loopDelay": 0,
+                                "position": {
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                "zIndex": 100,
+                                "randomizedSources": []
+                            },
+                            {
+                                "src": "https://cdn.discordapp.com/assets/content/5c160f6df03c58e0e7f3b076a9ef79ab491d54a97e6ee68b4a5dedd138783282",
+                                "loop": true,
+                                "height": 880,
+                                "width": 450,
+                                "duration": 8340,
+                                "start": 2960,
+                                "loopDelay": 0,
+                                "position": {
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                "zIndex": 101,
+                                "randomizedSources": []
+                            }
+                        ]
+                    },
+                    {
+                        "type": 3,
+                        "sku_id": "1515124557290410204",
+                        "label": "Blue roses sit on the top left and bottom right corners of the profile and climb up the sides",
+                        "layers": [
+                            {
+                                "id": "1515124885113012234",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "top",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1515124888313266236",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "bottom",
+                                "responsive": false
+                            }
+                        ],
+                        "inner_width": 1200,
+                        "overflow_top": 211,
+                        "overflow_bottom": 186,
+                        "overflow_horizontal": 56
+                    }
+                ],
+                "type": 1000,
+                "premium_type": 0,
+                "category_sku_id": "1282816432056569866",
+                "bundled_products": [
+                    {
+                        "sku_id": "1409898407769673900",
+                        "name": "Lunar Flowers",
+                        "summary": "Give your avatar a new look.",
+                        "type": 0,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1519009618574053668",
+                        "name": "Lily of the Valley",
+                        "summary": "Make your name stand out in servers and chats.",
+                        "type": 2,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1282816431985004594",
+                        "name": "Twilight Grove",
+                        "summary": "Show this effect when others view your profile.",
+                        "type": 1,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1515124557290410204",
+                        "name": "Dark Roses (Blue)",
+                        "summary": "Elevate and wrap your profile with a frame.",
+                        "type": 3,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                ],
+                "google_sku_ids": {
+                    "5": "1580001451026161775_1580002254637760673",
+                    "7": "1580001451026161775_1580002263383023716"
+                },
+                "badge_override": "New",
+                "is_first_party": true
+            },
             {
                 "sku_id": "1282816431813169272",
                 "name": "Twilight Chrysanthemums Bundle",
@@ -7146,6 +7475,7 @@
             ]
         },
         "hero_ranking": [
+            "1580002647413625066",
             "1280621222496964630",
             "1271564593746939904",
             "1271174154514595891",
@@ -7159,6 +7489,349 @@
             "1271175120437641261"
         ],
         "products": [
+            {
+                "sku_id": "1580002647413625066",
+                "name": "Sakura Bundle",
+                "summary": "{joinedItems}",
+                "styles": {
+                    "background_colors": [
+                        1118740,
+                        1118740
+                    ],
+                    "button_colors": [
+                        5793266,
+                        5793266
+                    ],
+                    "confetti_colors": [
+                        43772,
+                        15774258,
+                        16414587,
+                        3000177,
+                        9739511
+                    ]
+                },
+                "prices": {
+                    "0": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 2099,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 14400,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    },
+                    "4": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 1699,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 14400,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    }
+                },
+                "preview_assets": {
+                    "fg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-static/1580002647413625066",
+                    "fg_video": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-video/349206fdd5d5ce187479b9082af28a57c8bbcd78397908736161e968825494c8",
+                    "bg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-bg-static/1580002647413625066"
+                },
+                "items": [
+                    {
+                        "type": 0,
+                        "sku_id": "1271174640026255380",
+                        "asset": "a_13913a00bd9990ab4102a3bf069f0f3f",
+                        "label": "Cherry blossoms fall gently from a sakura tree, both beautifully etched in ink around the avatar."
+                    },
+                    {
+                        "type": 2,
+                        "sku_id": "1349849614102036581",
+                        "asset": "nameplates/nameplates/cherry_blossoms/",
+                        "label": "Pink cherry blossom flowers scatter.",
+                        "palette": "berry"
+                    },
+                    {
+                        "type": 1,
+                        "sku_id": "1139323093991575696",
+                        "title": "Sakura Dreams",
+                        "description": "Show this effect when others view your profile.",
+                        "accessibilityLabel": "Sakura petals gently flutter in the breeze under sunlight... a true display of nature's beauty and elegance.",
+                        "animationType": 1,
+                        "staticFrameSrc": "https://cdn.discordapp.com/assets/content/196b75b6dc1ea082963c8c69c0ddc2c31efcaf18ee09f517e12760b3a105f790",
+                        "thumbnailPreviewSrc": "https://cdn.discordapp.com/assets/content/7765f6bbd3a7e9e8c3e113a85b58887935bd0c9dd7947e8fde6ea953a6c5ab3c",
+                        "reducedMotionSrc": "https://cdn.discordapp.com/assets/content/196b75b6dc1ea082963c8c69c0ddc2c31efcaf18ee09f517e12760b3a105f790",
+                        "effects": [
+                            {
+                                "src": "https://cdn.discordapp.com/assets/content/4d89d846e27e98e767e31222a16adb13cdf0fa8e55431827fb728a38b230d229",
+                                "loop": true,
+                                "height": 880,
+                                "width": 450,
+                                "duration": 2880,
+                                "start": 0,
+                                "loopDelay": 0,
+                                "position": {
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                "zIndex": 100,
+                                "randomizedSources": []
+                            },
+                            {
+                                "src": "https://cdn.discordapp.com/assets/content/865386444cad732750a74e393e3c3e14ccd5de4a5a2905e91e546e58b2603180",
+                                "loop": true,
+                                "height": 880,
+                                "width": 450,
+                                "duration": 2880,
+                                "start": 2880,
+                                "loopDelay": 2880,
+                                "position": {
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                "zIndex": 101,
+                                "randomizedSources": []
+                            }
+                        ]
+                    },
+                    {
+                        "type": 3,
+                        "sku_id": "1491908830844424302",
+                        "label": "Clusters of pink cherry blossoms bloom along the top and bottom edges of the profile",
+                        "layers": [
+                            {
+                                "id": "1511895595718148197",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "top",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1511895599232843937",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "bottom",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1511895603041407016",
+                                "type": "staple",
+                                "order": "back",
+                                "anchor": "top",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1511895606392651979",
+                                "type": "staple",
+                                "order": "back",
+                                "anchor": "bottom",
+                                "responsive": false
+                            }
+                        ],
+                        "inner_width": 1200,
+                        "overflow_top": 274,
+                        "overflow_bottom": 209,
+                        "overflow_horizontal": 56
+                    }
+                ],
+                "type": 1000,
+                "premium_type": 0,
+                "category_sku_id": "1266520267946201099",
+                "bundled_products": [
+                    {
+                        "sku_id": "1271174640026255380",
+                        "name": "Sakura Ink",
+                        "summary": "Give your avatar a new look.",
+                        "type": 0,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1349849614102036581",
+                        "name": "Cherry Blossoms",
+                        "summary": "Make your name stand out in servers and chats.",
+                        "type": 2,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1139323093991575696",
+                        "name": "Sakura Dreams",
+                        "summary": "Show this effect when others view your profile.",
+                        "type": 1,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1491908830844424302",
+                        "name": "Sakura Spring",
+                        "summary": "Elevate and wrap your profile with a frame.",
+                        "type": 3,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                ],
+                "google_sku_ids": {
+                    "5": "1580002647413625066_1580006999360405576",
+                    "7": "1580002647413625066_1580007007908532384"
+                },
+                "badge_override": "New",
+                "is_first_party": true
+            },
             {
                 "sku_id": "1280621222496964630",
                 "name": "Etched in Ink Bundle",
@@ -12124,6 +12797,7 @@
             ]
         },
         "hero_ranking": [
+            "1580000600265859153",
             "1265421074514841751",
             "1256321669388308601",
             "1256321669426053192",
@@ -12137,6 +12811,341 @@
             "1256321669493166217"
         ],
         "products": [
+            {
+                "sku_id": "1580000600265859153",
+                "name": "Vengeance Bundle",
+                "summary": "{joinedItems}",
+                "styles": {
+                    "background_colors": [
+                        531257,
+                        2233427
+                    ],
+                    "button_colors": [
+                        5793266,
+                        5793266
+                    ],
+                    "confetti_colors": [
+                        43772,
+                        15774258,
+                        16414587,
+                        3000177,
+                        9739511
+                    ]
+                },
+                "prices": {
+                    "0": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 2099,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 14400,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    },
+                    "4": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 1699,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 14400,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    }
+                },
+                "preview_assets": {
+                    "fg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-static/1580000600265859153",
+                    "fg_video": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-video/f9a3c4cf069c32cd6b48adfe5e1c9d198791677f8c76ab3b584e17b72d766ad9",
+                    "bg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-bg-static/1580000600265859153"
+                },
+                "items": [
+                    {
+                        "type": 0,
+                        "sku_id": "1533914517329678408",
+                        "asset": "a_731019cb334aa13ca110cf9e6d75b44a",
+                        "label": "Pink and purple flames swirl around the avatar"
+                    },
+                    {
+                        "type": 2,
+                        "sku_id": "1349849614257225760",
+                        "asset": "nameplates/nameplates/vengeance/",
+                        "label": "Hot pink flames perpetually burning.",
+                        "palette": "violet"
+                    },
+                    {
+                        "type": 1,
+                        "sku_id": "1256321669493166214",
+                        "title": "Vengeance",
+                        "description": "Show this effect when others view your profile.",
+                        "accessibilityLabel": "A cursed skull engulfed in flames appears, staring at you with its mouth agape as if letting out an angry scream. Did someone just hex you?",
+                        "animationType": 2,
+                        "thumbnailPreviewSrc": "https://cdn.discordapp.com/assets/content/cf54d92838428a1fd8e1542f05848eff1245b05871a085c5ce0071266fce4be0",
+                        "reducedMotionSrc": "https://cdn.discordapp.com/assets/content/f4a80161ba60c2f925892f28850f59cd9c1fed480878ac0858049e96b477b079",
+                        "effects": [
+                            {
+                                "src": "https://cdn.discordapp.com/assets/content/81ec57c2e6290a8828ceddd3c2dba70297886a21cf6b4b888feab0f06ad9312e",
+                                "loop": false,
+                                "height": 880,
+                                "width": 450,
+                                "duration": 3840,
+                                "start": 0,
+                                "loopDelay": 0,
+                                "position": {
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                "zIndex": 100,
+                                "randomizedSources": []
+                            },
+                            {
+                                "src": "https://cdn.discordapp.com/assets/content/d83d68958f16585c0f68eefd0b56dd8adef49b7aad3e4211f740341c15b558a7",
+                                "loop": true,
+                                "height": 880,
+                                "width": 450,
+                                "duration": 5120,
+                                "start": 8000,
+                                "loopDelay": 5000,
+                                "position": {
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                "zIndex": 101,
+                                "randomizedSources": []
+                            }
+                        ]
+                    },
+                    {
+                        "type": 3,
+                        "sku_id": "1484726324592640056",
+                        "label": "Jagged and bright pink flames erupt across the top and crawl down both sides of the profile",
+                        "layers": [
+                            {
+                                "id": "1514421380328722451",
+                                "type": "rail",
+                                "order": "front",
+                                "anchor": "top",
+                                "responsive": true
+                            },
+                            {
+                                "id": "1514421385064087734",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "top",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1514421389044482159",
+                                "type": "staple",
+                                "order": "back",
+                                "anchor": "top",
+                                "responsive": false
+                            }
+                        ],
+                        "inner_width": 1200,
+                        "overflow_top": 304,
+                        "overflow_bottom": 0,
+                        "overflow_horizontal": 56
+                    }
+                ],
+                "type": 1000,
+                "premium_type": 0,
+                "category_sku_id": "1256321669388308595",
+                "bundled_products": [
+                    {
+                        "sku_id": "1533914517329678408",
+                        "name": "Hellflame",
+                        "summary": "Give your avatar a new look.",
+                        "type": 0,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1349849614257225760",
+                        "name": "Vengeance",
+                        "summary": "Make your name stand out in servers and chats.",
+                        "type": 2,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1256321669493166214",
+                        "name": "Vengeance",
+                        "summary": "Show this effect when others view your profile.",
+                        "type": 1,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1484726324592640056",
+                        "name": "Vengeance (Pink)",
+                        "summary": "Elevate and wrap your profile with a frame.",
+                        "type": 3,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                ],
+                "google_sku_ids": {
+                    "5": "1580000600265859153_1580004582761828394",
+                    "7": "1580000600265859153_1580004592882819073"
+                },
+                "badge_override": "New",
+                "is_first_party": true
+            },
             {
                 "sku_id": "1265421074514841751",
                 "name": "Spirit Embers Bundle",
@@ -47247,6 +48256,7 @@
             ]
         },
         "hero_ranking": [
+            "1580001858766905396",
             "1341506443567693824",
             "1341506443555110912",
             "1341506443563499520",
@@ -47344,6 +48354,349 @@
             "1541537966621589504"
         ],
         "products": [
+            {
+                "sku_id": "1580001858766905396",
+                "name": "Sakura Cat Bundle",
+                "summary": "{joinedItems}",
+                "styles": {
+                    "background_colors": [
+                        14778601,
+                        2034564
+                    ],
+                    "button_colors": [
+                        5793266,
+                        5793266
+                    ],
+                    "confetti_colors": [
+                        43772,
+                        15774258,
+                        16414587,
+                        3000177,
+                        9739511
+                    ]
+                },
+                "prices": {
+                    "0": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 2099,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 14400,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    },
+                    "4": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 1699,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 14400,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    }
+                },
+                "preview_assets": {
+                    "fg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-static/1580001858766905396",
+                    "fg_video": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-video/16e0ebec2ab48d3eccd67f3218338d072b5df94607f9f6f44067443376d136b6",
+                    "bg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-bg-static/1580001858766905396"
+                },
+                "items": [
+                    {
+                        "type": 0,
+                        "sku_id": "1212569433839636530",
+                        "asset": "a_c3cffc19e9784f7d0b005eecdf1b566e",
+                        "label": "Cat ears and whiskers adorn the avatar, giving a perfectly adorable cat-like charm."
+                    },
+                    {
+                        "type": 2,
+                        "sku_id": "1349849614102036581",
+                        "asset": "nameplates/nameplates/cherry_blossoms/",
+                        "label": "Pink cherry blossom flowers scatter.",
+                        "palette": "berry"
+                    },
+                    {
+                        "type": 1,
+                        "sku_id": "1139323093991575696",
+                        "title": "Sakura Dreams",
+                        "description": "Show this effect when others view your profile.",
+                        "accessibilityLabel": "Sakura petals gently flutter in the breeze under sunlight... a true display of nature's beauty and elegance.",
+                        "animationType": 1,
+                        "staticFrameSrc": "https://cdn.discordapp.com/assets/content/196b75b6dc1ea082963c8c69c0ddc2c31efcaf18ee09f517e12760b3a105f790",
+                        "thumbnailPreviewSrc": "https://cdn.discordapp.com/assets/content/7765f6bbd3a7e9e8c3e113a85b58887935bd0c9dd7947e8fde6ea953a6c5ab3c",
+                        "reducedMotionSrc": "https://cdn.discordapp.com/assets/content/196b75b6dc1ea082963c8c69c0ddc2c31efcaf18ee09f517e12760b3a105f790",
+                        "effects": [
+                            {
+                                "src": "https://cdn.discordapp.com/assets/content/4d89d846e27e98e767e31222a16adb13cdf0fa8e55431827fb728a38b230d229",
+                                "loop": true,
+                                "height": 880,
+                                "width": 450,
+                                "duration": 2880,
+                                "start": 0,
+                                "loopDelay": 0,
+                                "position": {
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                "zIndex": 100,
+                                "randomizedSources": []
+                            },
+                            {
+                                "src": "https://cdn.discordapp.com/assets/content/865386444cad732750a74e393e3c3e14ccd5de4a5a2905e91e546e58b2603180",
+                                "loop": true,
+                                "height": 880,
+                                "width": 450,
+                                "duration": 2880,
+                                "start": 2880,
+                                "loopDelay": 2880,
+                                "position": {
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                "zIndex": 101,
+                                "randomizedSources": []
+                            }
+                        ]
+                    },
+                    {
+                        "type": 3,
+                        "sku_id": "1491907428344795276",
+                        "label": "A soft white cartoon cat face peeks over the top edge with rounded pink ears and rosy cheeks, its paws resting along the upper corners",
+                        "layers": [
+                            {
+                                "id": "1522378688971411657",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "top",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1522378692112809994",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "bottom",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1522378695187238972",
+                                "type": "staple",
+                                "order": "back",
+                                "anchor": "top",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1522378698207264809",
+                                "type": "staple",
+                                "order": "back",
+                                "anchor": "bottom",
+                                "responsive": false
+                            }
+                        ],
+                        "inner_width": 1200,
+                        "overflow_top": 301,
+                        "overflow_bottom": 147,
+                        "overflow_horizontal": 54
+                    }
+                ],
+                "type": 1000,
+                "premium_type": 0,
+                "category_sku_id": "1341506445249609728",
+                "bundled_products": [
+                    {
+                        "sku_id": "1212569433839636530",
+                        "name": "Cat Ears",
+                        "summary": "Give your avatar a new look.",
+                        "type": 0,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1349849614102036581",
+                        "name": "Cherry Blossoms",
+                        "summary": "Make your name stand out in servers and chats.",
+                        "type": 2,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1139323093991575696",
+                        "name": "Sakura Dreams",
+                        "summary": "Show this effect when others view your profile.",
+                        "type": 1,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1491907428344795276",
+                        "name": "Meow Meow Cat (White)",
+                        "summary": "Elevate and wrap your profile with a frame.",
+                        "type": 3,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                ],
+                "google_sku_ids": {
+                    "5": "1580001858766905396_1580005720081047653",
+                    "7": "1580001858766905396_1580005728255484076"
+                },
+                "badge_override": "New",
+                "is_first_party": true
+            },
             {
                 "sku_id": "1541537966621589504",
                 "name": "Angry Bundle",
@@ -87670,6 +89023,7 @@
             ]
         },
         "hero_ranking": [
+            "1580001229663248445",
             "1404558256981938206",
             "1404558257003040968",
             "1404558257049305129",
@@ -87684,6 +89038,348 @@
             "1404558257275539466"
         ],
         "products": [
+            {
+                "sku_id": "1580001229663248445",
+                "name": "Rainy Day Bundle",
+                "summary": "{joinedItems}",
+                "styles": {
+                    "background_colors": [
+                        5340797,
+                        1186334
+                    ],
+                    "button_colors": [
+                        5793266,
+                        5793266
+                    ],
+                    "confetti_colors": [
+                        43772,
+                        15774258,
+                        16414587,
+                        3000177,
+                        9739511
+                    ]
+                },
+                "prices": {
+                    "0": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 2099,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 14400,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    },
+                    "4": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 1699,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 14400,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    }
+                },
+                "preview_assets": {
+                    "fg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-static/1580001229663248445",
+                    "fg_video": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-video/96214bb51f896bf4ecf99ef82550f9c2b35f2d241ddd42c02b4039e673af8828",
+                    "bg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-bg-static/1580001229663248445"
+                },
+                "items": [
+                    {
+                        "type": 0,
+                        "sku_id": "1404558257174876300",
+                        "asset": "a_25d3860e5fef3a3cfde4b89f411266fd",
+                        "label": "Green tropical leaves dripping with water droplets."
+                    },
+                    {
+                        "type": 2,
+                        "sku_id": "1495807265175900180",
+                        "asset": "nameplates/pitter_patter/1495807265175900180/",
+                        "label": "Drizzling rain pattering over a small pond",
+                        "palette": "forest"
+                    },
+                    {
+                        "type": 1,
+                        "sku_id": "1404558257225207839",
+                        "title": "Spring Rain",
+                        "description": "Show this effect when others view your profile.",
+                        "accessibilityLabel": "Soft rainbow arc appears with falling green leaves on a rainy background.",
+                        "animationType": 2,
+                        "thumbnailPreviewSrc": "https://cdn.discordapp.com/assets/content/9c934e3c11ae780e27c1d6080dadf09d56e4a56d51f82b72503605efa6033d03",
+                        "reducedMotionSrc": "https://cdn.discordapp.com/assets/content/c954e904ff39e1493b62a3a64212b3cd1fb94646b0eee43eea9c18874325bfa8",
+                        "effects": [
+                            {
+                                "src": "https://cdn.discordapp.com/assets/content/18e40f13f94d6abdc851a238ee789696830a407341ff4cab62c6668e325e3e9a",
+                                "loop": false,
+                                "height": 880,
+                                "width": 450,
+                                "duration": 3000,
+                                "start": 0,
+                                "loopDelay": 0,
+                                "position": {
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                "zIndex": 100,
+                                "randomizedSources": []
+                            },
+                            {
+                                "src": "https://cdn.discordapp.com/assets/content/672d70d17a32719f966f28c198cf71ea3bd4f30e714844825a89f3c1c6f4c4fc",
+                                "loop": true,
+                                "height": 880,
+                                "width": 450,
+                                "duration": 3000,
+                                "start": 5000,
+                                "loopDelay": 4000,
+                                "position": {
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                "zIndex": 101,
+                                "randomizedSources": []
+                            }
+                        ]
+                    },
+                    {
+                        "type": 3,
+                        "sku_id": "1541464049919983667",
+                        "label": "Pale moonflowers and vines form a border around the profile",
+                        "layers": [
+                            {
+                                "id": "1541464161576423504",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "top",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1541464165909012671",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "bottom",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1541464169302335608",
+                                "type": "staple",
+                                "order": "back",
+                                "anchor": "top",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1541464173194518649",
+                                "type": "staple",
+                                "order": "back",
+                                "anchor": "bottom",
+                                "responsive": false
+                            }
+                        ],
+                        "inner_width": 1200,
+                        "overflow_top": 303,
+                        "overflow_bottom": 212,
+                        "overflow_horizontal": 55
+                    }
+                ],
+                "type": 1000,
+                "premium_type": 0,
+                "category_sku_id": "1402783991349772371",
+                "bundled_products": [
+                    {
+                        "sku_id": "1404558257174876300",
+                        "name": "Rainy Canopy",
+                        "summary": "Give your avatar a new look.",
+                        "type": 0,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1495807265175900180",
+                        "name": "Pitter Patter",
+                        "summary": "Make your name stand out in servers and chats.",
+                        "type": 2,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1404558257225207839",
+                        "name": "Spring Rain",
+                        "summary": "Show this effect when others view your profile.",
+                        "type": 1,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1541464049919983667",
+                        "name": "Moonflowers",
+                        "summary": "Elevate and wrap your profile with a frame.",
+                        "type": 3,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                ],
+                "google_sku_ids": {
+                    "5": "1580001229663248445_1580002073913860196",
+                    "7": "1580001229663248445_1580002083602440202"
+                },
+                "badge_override": "New",
+                "is_first_party": true
+            },
             {
                 "sku_id": "1404558256981938206",
                 "name": "After the Rain Bundle",
@@ -89131,6 +90827,7 @@
             ]
         },
         "hero_ranking": [
+            "1580002198732021850",
             "1409898407727726634",
             "1409898407753154701",
             "1409898407769673900",
@@ -89147,6 +90844,348 @@
             "1409898408042303629"
         ],
         "products": [
+            {
+                "sku_id": "1580002198732021850",
+                "name": "Star Chart Bundle",
+                "summary": "{joinedItems}",
+                "styles": {
+                    "background_colors": [
+                        1311521,
+                        2032409
+                    ],
+                    "button_colors": [
+                        5793266,
+                        5793266
+                    ],
+                    "confetti_colors": [
+                        43772,
+                        15774258,
+                        16414587,
+                        3000177,
+                        9739511
+                    ]
+                },
+                "prices": {
+                    "0": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 2099,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 14400,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    },
+                    "4": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 1699,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 14400,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    }
+                },
+                "preview_assets": {
+                    "fg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-static/1580002198732021850",
+                    "fg_video": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-video/1fdaf0f37b97cd48551bc51e4cbad04662d85759636a91faf984af7a35454c03",
+                    "bg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-bg-static/1580002198732021850"
+                },
+                "items": [
+                    {
+                        "type": 0,
+                        "sku_id": "1409898407874531328",
+                        "asset": "a_34f162fc767aeb087d8d54a6f1ce697b",
+                        "label": "An ornate crescent moon adorned with dangling celestial pendants and swirling patterns that glow with lunar energy."
+                    },
+                    {
+                        "type": 2,
+                        "sku_id": "1495806574269038713",
+                        "asset": "nameplates/star_struck/1495806574269038713/",
+                        "label": "Cloudy night sky with crescent moon and stars ",
+                        "palette": "cobalt"
+                    },
+                    {
+                        "type": 1,
+                        "sku_id": "1409898407996166176",
+                        "title": "Starfall Rings",
+                        "description": "Show this effect when others view your profile.",
+                        "accessibilityLabel": "Golden moon surrounded by orbital rings and planetary paths.",
+                        "animationType": 2,
+                        "thumbnailPreviewSrc": "https://cdn.discordapp.com/assets/content/9c61bf7de996eba91feda35ab4740ccc555a353e472c94cdec54aa5a1ccf82cc",
+                        "reducedMotionSrc": "https://cdn.discordapp.com/assets/content/3e9146a146ce127c3363cfbf4227df167c8b29a5531cdb13379ba98520ae7164",
+                        "effects": [
+                            {
+                                "src": "https://cdn.discordapp.com/assets/content/3843809e1fda83363574c44ab487165cefba604ce57d5eba9eb2baf3ac44bded",
+                                "loop": false,
+                                "height": 880,
+                                "width": 450,
+                                "duration": 4648,
+                                "start": 0,
+                                "loopDelay": 0,
+                                "position": {
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                "zIndex": 100,
+                                "randomizedSources": []
+                            },
+                            {
+                                "src": "https://cdn.discordapp.com/assets/content/74a832825f2c7b13afbf7c6fe949dc25c2d75432221b50ac2eec56e4bfa1154d",
+                                "loop": true,
+                                "height": 880,
+                                "width": 450,
+                                "duration": 4000,
+                                "start": 7500,
+                                "loopDelay": 3000,
+                                "position": {
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                "zIndex": 101,
+                                "randomizedSources": []
+                            }
+                        ]
+                    },
+                    {
+                        "type": 3,
+                        "sku_id": "1524190883036266636",
+                        "label": "A deep navy and gold border with crescent moons, stars, and diamond accents frames the profile with an ornate celestial crest at the top",
+                        "layers": [
+                            {
+                                "id": "1524191327024320522",
+                                "type": "border",
+                                "order": "front",
+                                "anchor": "center",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1524191334083067904",
+                                "type": "rail",
+                                "order": "front",
+                                "anchor": "center",
+                                "responsive": true
+                            },
+                            {
+                                "id": "1524191337790836907",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "top",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1524191342538915931",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "bottom",
+                                "responsive": false
+                            }
+                        ],
+                        "inner_width": 1200,
+                        "overflow_top": 304,
+                        "overflow_bottom": 127,
+                        "overflow_horizontal": 56
+                    }
+                ],
+                "type": 1000,
+                "premium_type": 0,
+                "category_sku_id": "1409898408076116140",
+                "bundled_products": [
+                    {
+                        "sku_id": "1409898407874531328",
+                        "name": "Moonlit Charms",
+                        "summary": "Give your avatar a new look.",
+                        "type": 0,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1495806574269038713",
+                        "name": "Star Struck",
+                        "summary": "Make your name stand out in servers and chats.",
+                        "type": 2,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1409898407996166176",
+                        "name": "Starfall Rings",
+                        "summary": "Show this effect when others view your profile.",
+                        "type": 1,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1524190883036266636",
+                        "name": "Star Chart",
+                        "summary": "Elevate and wrap your profile with a frame.",
+                        "type": 3,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                ],
+                "google_sku_ids": {
+                    "5": "1580002198732021850_1580005436717793361",
+                    "7": "1580002198732021850_1580005446419480717"
+                },
+                "badge_override": "New",
+                "is_first_party": true
+            },
             {
                 "sku_id": "1409898407727726634",
                 "name": "Moonlit Bundle",
@@ -104992,6 +107031,8 @@
             ]
         },
         "hero_ranking": [
+            "1580000822685864057",
+            "1580002910413258792",
             "1432550258478682222",
             "1432550258495455262",
             "1432550258147328050",
@@ -105032,6 +107073,603 @@
             "1432550258403180644"
         ],
         "products": [
+            {
+                "sku_id": "1580000822685864057",
+                "name": "Fantasy Galaxy Bundle",
+                "summary": "{joinedItems}",
+                "styles": {
+                    "background_colors": [
+                        988267,
+                        131637
+                    ],
+                    "button_colors": [
+                        5793266,
+                        5793266
+                    ],
+                    "confetti_colors": [
+                        43772,
+                        15774258,
+                        16414587,
+                        3000177,
+                        9739511
+                    ]
+                },
+                "prices": {
+                    "0": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 2099,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 14400,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    },
+                    "4": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 1699,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 14400,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    }
+                },
+                "preview_assets": {
+                    "fg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-static/1580000822685864057",
+                    "fg_video": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-video/a7a0b8f1cebb418fb5fc8b892d491ee3ca00ca2c5bc3d8e075b34fb3a0328858",
+                    "bg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-bg-static/1580000822685864057"
+                },
+                "items": [
+                    {
+                        "type": 0,
+                        "sku_id": "1432550258176692346",
+                        "asset": "a_b35cffbe28968c2f1e02179013e32159",
+                        "label": "A fuchsia, ringed gas giant envelops your avatar."
+                    },
+                    {
+                        "type": 2,
+                        "sku_id": "1417311919399895081",
+                        "asset": "nameplates/nameplate_bonanza/twilight_fuchsia/",
+                        "label": "Pink cosmic stars and dust in the atmosphere.",
+                        "palette": "bubble_gum"
+                    },
+                    {
+                        "type": 1,
+                        "sku_id": "1432550258449317959",
+                        "title": "Cosmic Twilight (Fuschia)",
+                        "description": "Show this effect when others view your profile.",
+                        "accessibilityLabel": "Twilight gently covers the profile, revealing fuchsia twinkling stars.",
+                        "animationType": 1,
+                        "staticFrameSrc": "https://cdn.discordapp.com/assets/content/35e41fe738877c351d4cfa136e50848be93e7ce685baf8498648f0697cef0a86",
+                        "thumbnailPreviewSrc": "https://cdn.discordapp.com/assets/content/5a49ca0504260af74fa9560656983d35fc07d6d3490bc56d2bbecea65eb454ac",
+                        "reducedMotionSrc": "https://cdn.discordapp.com/assets/content/7423c80203111e881fee84fc377770f75adc27a94976029257915d3d0aee0e98",
+                        "effects": [
+                            {
+                                "src": "https://cdn.discordapp.com/assets/content/0e6a81d88fa4b71f89989fd5138bbf847c1fe24055f97f24e4daab216b396437",
+                                "loop": true,
+                                "height": 880,
+                                "width": 450,
+                                "duration": 2880,
+                                "start": 0,
+                                "loopDelay": 0,
+                                "position": {
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                "zIndex": 100,
+                                "randomizedSources": []
+                            },
+                            {
+                                "src": "https://cdn.discordapp.com/assets/content/c88756dc0239f08ca1f14f887b9834210500f85639f5ddfc7b4d203ec9dbcacf",
+                                "loop": true,
+                                "height": 880,
+                                "width": 450,
+                                "duration": 2880,
+                                "start": 5760,
+                                "loopDelay": 4320,
+                                "position": {
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                "zIndex": 101,
+                                "randomizedSources": []
+                            }
+                        ]
+                    },
+                    {
+                        "type": 3,
+                        "sku_id": "1524192423260061706",
+                        "label": "Soft pink planets and dreamy cosmic clouds float above the profile against a pale sky",
+                        "layers": [
+                            {
+                                "id": "1526660205738328175",
+                                "type": "rail",
+                                "order": "front",
+                                "anchor": "top",
+                                "responsive": true
+                            },
+                            {
+                                "id": "1526660211274944754",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "top",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1526660216026828950",
+                                "type": "staple",
+                                "order": "back",
+                                "anchor": "top",
+                                "responsive": false
+                            }
+                        ],
+                        "inner_width": 1200,
+                        "overflow_top": 304,
+                        "overflow_bottom": 0,
+                        "overflow_horizontal": 56
+                    }
+                ],
+                "type": 1000,
+                "premium_type": 0,
+                "category_sku_id": "1432550259221073972",
+                "bundled_products": [
+                    {
+                        "sku_id": "1432550258176692346",
+                        "name": "Planetary (Strawberry)",
+                        "summary": "Give your avatar a new look.",
+                        "type": 0,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1417311919399895081",
+                        "name": "Twilight (Fuchsia)",
+                        "summary": "Make your name stand out in servers and chats.",
+                        "type": 2,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1432550258449317959",
+                        "name": "Cosmic Twilight (Fuschia)",
+                        "summary": "Show this effect when others view your profile.",
+                        "type": 1,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1524192423260061706",
+                        "name": "Fantasy Galaxy (Pink)",
+                        "summary": "Elevate and wrap your profile with a frame.",
+                        "type": 3,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                ],
+                "google_sku_ids": {
+                    "5": "1580000822685864057_1580003561646063626",
+                    "7": "1580000822685864057_1580003571494162452"
+                },
+                "badge_override": "New",
+                "is_first_party": true
+            },
+            {
+                "sku_id": "1580002910413258792",
+                "name": "Galaxy Dreams Bundle",
+                "summary": "{joinedItems}",
+                "styles": {
+                    "background_colors": [
+                        988267,
+                        131637
+                    ],
+                    "button_colors": [
+                        5793266,
+                        5793266
+                    ],
+                    "confetti_colors": [
+                        43772,
+                        15774258,
+                        16414587,
+                        3000177,
+                        9739511
+                    ]
+                },
+                "prices": {
+                    "0": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 1599,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 11000,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    },
+                    "4": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 1299,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 11000,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    }
+                },
+                "preview_assets": {
+                    "fg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-static/1580002910413258792",
+                    "fg_video": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-video/91d6983f792755bb443e9030130535ba9889669fed7f1c00d85cd5b844824e1a",
+                    "bg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-bg-static/1580002910413258792"
+                },
+                "items": [
+                    {
+                        "type": 0,
+                        "sku_id": "1432550258294132759",
+                        "asset": "a_b769654afe8c338f9ac49efed411d7e5",
+                        "label": "Purple star constellations decorate the avatar, inviting profile admirers for a fun session of stargazing."
+                    },
+                    {
+                        "type": 2,
+                        "sku_id": "1377377712028516443",
+                        "asset": "nameplates/nameplates_v2/spirit_moon/",
+                        "label": "Purple night sky background with crescent moon, twinkling stars, and eclipse animation covering the moon.",
+                        "palette": "violet"
+                    },
+                    {
+                        "type": 1,
+                        "sku_id": "1409898408042303629",
+                        "title": "Moonlit Crystals",
+                        "description": "Show this effect when others view your profile.",
+                        "accessibilityLabel": "Hanging celestial chains adorned with stars and crystal ornaments that create a magical curtain effect.",
+                        "animationType": 1,
+                        "staticFrameSrc": "https://cdn.discordapp.com/assets/content/cc71bd10615589ef4732f5d3ec8aff9e228970b5c08a0545b212651296223a36",
+                        "thumbnailPreviewSrc": "https://cdn.discordapp.com/assets/content/87e5b00fb1d16e92bab23770ecc78618317651df1b9d3ec6944c4e7f8c6ac3df",
+                        "reducedMotionSrc": "https://cdn.discordapp.com/assets/content/cc71bd10615589ef4732f5d3ec8aff9e228970b5c08a0545b212651296223a36",
+                        "effects": [
+                            {
+                                "src": "https://cdn.discordapp.com/assets/content/5231cca365b1d39335d55cabaf0f94c1892d7ccf1af302ebf809c138e2448039",
+                                "loop": false,
+                                "height": 880,
+                                "width": 450,
+                                "duration": 3000,
+                                "start": 0,
+                                "loopDelay": 0,
+                                "position": {
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                "zIndex": 100,
+                                "randomizedSources": []
+                            },
+                            {
+                                "src": "https://cdn.discordapp.com/assets/content/cd41ea723e90a4c4171c8c30ddcc5c1723abb02a37dbf4b49ff066bc90e990a3",
+                                "loop": true,
+                                "height": 880,
+                                "width": 450,
+                                "duration": 5917,
+                                "start": 3001,
+                                "loopDelay": 0,
+                                "position": {
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                "zIndex": 101,
+                                "randomizedSources": []
+                            }
+                        ]
+                    }
+                ],
+                "type": 1000,
+                "premium_type": 0,
+                "category_sku_id": "1432550259221073972",
+                "bundled_products": [
+                    {
+                        "sku_id": "1432550258294132759",
+                        "name": "Constellations (Amethyst)",
+                        "summary": "Give your avatar a new look.",
+                        "type": 0,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1377377712028516443",
+                        "name": "Spirit Moon",
+                        "summary": "Make your name stand out in servers and chats.",
+                        "type": 2,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1409898408042303629",
+                        "name": "Moonlit Crystals",
+                        "summary": "Show this effect when others view your profile.",
+                        "type": 1,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                ],
+                "google_sku_ids": {
+                    "5": "1580002910413258792_1580006147287416832",
+                    "7": "1580002910413258792_1580006158775885907"
+                },
+                "badge_override": "New",
+                "is_first_party": true
+            },
             {
                 "sku_id": "1432550258478682222",
                 "name": "Twilight Amethyst Bundle",
@@ -181746,6 +184384,7 @@
             ]
         },
         "hero_ranking": [
+            "1579999778492784730",
             "1538992882340466780",
             "1538993334251692184",
             "1538991362601656420",
@@ -182088,6 +184727,329 @@
                     "5": "1538992882340466780_1538993514153648278",
                     "7": "1538992882340466780_1538993518746275941"
                 },
+                "is_first_party": true
+            },
+            {
+                "sku_id": "1579999778492784730",
+                "name": "Mariposa Bundle",
+                "summary": "{joinedItems}",
+                "styles": {
+                    "background_colors": [
+                        9802665,
+                        13025997
+                    ],
+                    "button_colors": [
+                        5793266,
+                        5793266
+                    ],
+                    "confetti_colors": [
+                        43772,
+                        15774258,
+                        16414587,
+                        3000177,
+                        9739511
+                    ]
+                },
+                "prices": {
+                    "0": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 2099,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 14400,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    },
+                    "4": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 1699,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 14400,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    }
+                },
+                "preview_assets": {
+                    "fg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-static/1579999778492784730",
+                    "fg_video": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-video/c072c38599279f04f2f65d3cd91c1890c0c011c28a096431ce4d95c4abef625e",
+                    "bg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-bg-static/1579999778492784730"
+                },
+                "items": [
+                    {
+                        "type": 0,
+                        "sku_id": "1538991362601656420",
+                        "asset": "a_92af94f6167b9d12f8f72e6e306a5b80",
+                        "label": "Pale, glowing butterflies flutter around the avatar"
+                    },
+                    {
+                        "type": 2,
+                        "sku_id": "1538991887497695252",
+                        "asset": "nameplates/butterfly_waltz/1538991887497695252/",
+                        "label": "Soft glowing butterflies drift across a pale lavender background",
+                        "palette": "white"
+                    },
+                    {
+                        "type": 1,
+                        "sku_id": "1538992498695872543",
+                        "title": "Shattered Wings",
+                        "description": "Show this effect when others view your profile.",
+                        "accessibilityLabel": "A glowing, pale butterfly shatters like glass in mid-air against a sparkling lavender background",
+                        "animationType": 2,
+                        "thumbnailPreviewSrc": "https://cdn.discordapp.com/media/v1/collectibles-shop/dc424970b232e08726c601206010cca8fb4e37b8124e4e15f24af32bb18742ba",
+                        "reducedMotionSrc": "https://cdn.discordapp.com/media/v1/collectibles-shop/14272d2d6dbd683a4238b4da2744a67b265a133e53e956c349a05bf65b8cce1a",
+                        "effects": [
+                            {
+                                "src": "https://cdn.discordapp.com/media/v1/collectibles-shop/13e64b0456243ed81ae809a507d980cadf31d1b44848bd2c89d3c511604b25ff",
+                                "loop": false,
+                                "duration": 3984,
+                                "start": 0,
+                                "loopDelay": 0,
+                                "zIndex": 110,
+                                "randomizedSources": []
+                            },
+                            {
+                                "src": "https://cdn.discordapp.com/media/v1/collectibles-shop/66349ad1617c21762b446035e03f536391351001a0261f3fc695292a0c00230b",
+                                "loop": true,
+                                "duration": 2988,
+                                "start": 6109,
+                                "loopDelay": 3000,
+                                "zIndex": 100,
+                                "randomizedSources": []
+                            }
+                        ]
+                    },
+                    {
+                        "type": 3,
+                        "sku_id": "1517303399799062668",
+                        "label": "A glowing white border with delicate butterfly wings and sparkling light trails on top of the profile",
+                        "layers": [
+                            {
+                                "id": "1524824219844739122",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "top",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1524824224559268011",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "bottom",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1524824229810278460",
+                                "type": "staple",
+                                "order": "back",
+                                "anchor": "top",
+                                "responsive": false
+                            }
+                        ],
+                        "inner_width": 1200,
+                        "overflow_top": 298,
+                        "overflow_bottom": 107,
+                        "overflow_horizontal": 56
+                    }
+                ],
+                "type": 1000,
+                "premium_type": 0,
+                "category_sku_id": "1537865618328391801",
+                "bundled_products": [
+                    {
+                        "sku_id": "1538991362601656420",
+                        "name": "Butterfly Waltz",
+                        "summary": "Give your avatar a new look.",
+                        "type": 0,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1538991887497695252",
+                        "name": "Butterfly Waltz",
+                        "summary": "Make your name stand out in servers and chats.",
+                        "type": 2,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1538992498695872543",
+                        "name": "Shattered Wings",
+                        "summary": "Show this effect when others view your profile.",
+                        "type": 1,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1517303399799062668",
+                        "name": "Mariposa (White)",
+                        "summary": "Elevate and wrap your profile with a frame.",
+                        "type": 3,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        },
+                                        {
+                                            "amount": 4100,
+                                            "currency": "discord_orb",
+                                            "exponent": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                ],
+                "google_sku_ids": {
+                    "5": "1579999778492784730_1580001052491518113",
+                    "7": "1579999778492784730_1580001061832228944"
+                },
+                "badge_override": "New",
                 "is_first_party": true
             },
             {
@@ -205961,7 +208923,9 @@
             "1574559751944282263",
             "1574560513294078032",
             "1574863849419579483",
-            "1574570397293088859"
+            "1574570397293088859",
+            "1574555447006990356",
+            "1574864759109713960"
         ],
         "products": [
             {
@@ -206815,6 +209779,138 @@
                 "google_sku_ids": {
                     "5": "1574570397293088859_1574574706638463116",
                     "7": "1574570397293088859_1574574714360172584"
+                },
+                "is_first_party": true
+            },
+            {
+                "sku_id": "1574555447006990356",
+                "name": "Winter Wraithling (Multicolor)",
+                "summary": "Give your avatar a new look.",
+                "styles": {
+                    "background_colors": [
+                        411501,
+                        142400
+                    ],
+                    "button_colors": [
+                        5793266,
+                        5793266
+                    ],
+                    "confetti_colors": [
+                        15137023,
+                        10678269,
+                        3654399,
+                        15137023,
+                        10678269,
+                        3654399
+                    ]
+                },
+                "prices": {
+                    "0": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 599,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                }
+                            ]
+                        }
+                    },
+                    "4": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 499,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                "preview_assets": null,
+                "items": [
+                    {
+                        "type": 0,
+                        "sku_id": "1574555447006990356",
+                        "asset": "a_23af33fe2c3fab0608c16a280d32e79b",
+                        "label": "A skeletal ghoul in a Santa hat crawls around the avatar, tangled in a strand of colorful holiday lights."
+                    }
+                ],
+                "type": 0,
+                "premium_type": 0,
+                "category_sku_id": "1569803532339519578",
+                "google_sku_ids": {
+                    "5": "1574555447006990356_1574558570484076555",
+                    "7": "1574555447006990356_1574558580298874911"
+                },
+                "is_first_party": true
+            },
+            {
+                "sku_id": "1574864759109713960",
+                "name": "Winter Wraithling (White)",
+                "summary": "Give your avatar a new look.",
+                "styles": {
+                    "background_colors": [
+                        411501,
+                        142400
+                    ],
+                    "button_colors": [
+                        5793266,
+                        5793266
+                    ],
+                    "confetti_colors": [
+                        15137023,
+                        10678269,
+                        3654399,
+                        15137023,
+                        10678269,
+                        3654399
+                    ]
+                },
+                "prices": {
+                    "0": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 599,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                }
+                            ]
+                        }
+                    },
+                    "4": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 499,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                "preview_assets": null,
+                "items": [
+                    {
+                        "type": 0,
+                        "sku_id": "1574864759109713960",
+                        "asset": "a_1311392c555376ca1e9a20b6ac09a423",
+                        "label": "A skeletal ghoul in a Santa hat crawls around the avatar, tangled in a strand of white holiday lights."
+                    }
+                ],
+                "type": 0,
+                "premium_type": 0,
+                "category_sku_id": "1569803532339519578",
+                "google_sku_ids": {
+                    "5": "1574864759109713960_1577363395030683802",
+                    "7": "1574864759109713960_1577363403784200242"
                 },
                 "is_first_party": true
             }
