@@ -208925,7 +208925,8 @@
             "1574863849419579483",
             "1574570397293088859",
             "1574555447006990356",
-            "1574864759109713960"
+            "1574864759109713960",
+            "1574565760502866091"
         ],
         "products": [
             {
@@ -209911,6 +209912,197 @@
                 "google_sku_ids": {
                     "5": "1574864759109713960_1577363395030683802",
                     "7": "1574864759109713960_1577363403784200242"
+                },
+                "is_first_party": true
+            },
+            {
+                "sku_id": "1574565760502866091",
+                "name": "First Frost Bundle",
+                "summary": "{joinedItems}",
+                "styles": {
+                    "background_colors": [
+                        411501,
+                        142400
+                    ],
+                    "button_colors": [
+                        5793266,
+                        5793266
+                    ],
+                    "confetti_colors": [
+                        15137023,
+                        10678269,
+                        3654399,
+                        15137023,
+                        10678269,
+                        3654399
+                    ]
+                },
+                "prices": {
+                    "0": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 1099,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                }
+                            ]
+                        }
+                    },
+                    "4": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 899,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                "preview_assets": {
+                    "fg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-static/1574565760502866091",
+                    "fg_video": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-video/7e1d64fdf532f608b217f58af67f467b1b4d302ceaa925f687bb13d93ac4cefd",
+                    "bg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-bg-static/1574565760502866091"
+                },
+                "items": [
+                    {
+                        "type": 0,
+                        "sku_id": "1574564908169830481",
+                        "asset": "a_df8719f4731b22df0d79589fe631507e",
+                        "label": "An icy crystal ring around the avatar with frosted blue poinsettias at the corners and twinkling frost."
+                    },
+                    {
+                        "type": 3,
+                        "sku_id": "1574565183777411244",
+                        "label": "Ornate icy-blue filigree with crystal flowers crowns the top and bottom, linked by thin frosted rails.",
+                        "layers": [
+                            {
+                                "id": "1574565591568883752",
+                                "type": "rail",
+                                "order": "front",
+                                "anchor": "top",
+                                "responsive": true
+                            },
+                            {
+                                "id": "1574565596048138320",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "top",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1574565601001865278",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "bottom",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1574565604919349330",
+                                "type": "rail",
+                                "order": "back",
+                                "anchor": "top",
+                                "responsive": true
+                            },
+                            {
+                                "id": "1574565608517931089",
+                                "type": "staple",
+                                "order": "back",
+                                "anchor": "top",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1574565613534445680",
+                                "type": "staple",
+                                "order": "back",
+                                "anchor": "bottom",
+                                "responsive": false
+                            }
+                        ],
+                        "inner_width": 1200,
+                        "overflow_top": 304,
+                        "overflow_bottom": 204,
+                        "overflow_horizontal": 56
+                    }
+                ],
+                "type": 1000,
+                "premium_type": 0,
+                "category_sku_id": "1569803532339519578",
+                "bundled_products": [
+                    {
+                        "sku_id": "1574564908169830481",
+                        "name": "Frost Bloom",
+                        "summary": "Give your avatar a new look.",
+                        "type": 0,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1574565183777411244",
+                        "name": "Frost Filigree",
+                        "summary": "Elevate and wrap your profile with a frame.",
+                        "type": 3,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                ],
+                "google_sku_ids": {
+                    "5": "1574565760502866091_1574570391249096714",
+                    "7": "1574565760502866091_1574570399151292597"
                 },
                 "is_first_party": true
             }
