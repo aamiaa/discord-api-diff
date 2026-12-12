@@ -153498,7 +153498,7 @@
                 15
             ],
             "application": {
-                "link": "https://discord.gg/dunemovie",
+                "link": "https://www.dunemovie.com/tickets/",
                 "id": "1576901211469119488",
                 "name": "[Prod] Sahara Part 2"
             },
@@ -153566,8 +153566,8 @@
             },
             "share_policy": "shareable_everywhere",
             "cta_config": {
-                "link": "https://discord.gg/dunemovie",
-                "button_label": "Join Server",
+                "link": "https://www.dunemovie.com/tickets/",
+                "button_label": "Get Tickets",
                 "subtitle": "Only in Theaters 12.18 Filmed for IMAX"
             }
         },
@@ -156115,7 +156115,7 @@
                 "hero": "quests/1555627739224997999/1577110779637923983.jpg",
                 "quest_bar_hero_blurhash": "U9UJMoYwlod5d4iH801lv2U=",
                 "quest_bar_hero": "quests/1555627739224997999/1577110779637923983.jpg",
-                "quest_bar_hero_video": "quests/1555627739224997999/1580671102135304283_720.mp4",
+                "quest_bar_hero_video": "quests/1580750601606660189/1581074999387750560_720.mp4",
                 "game_tile": "PLACEHOLDER",
                 "logotype": "PLACEHOLDER",
                 "game_tile_light": "quests/1547370886645026876/1547372640371613696.png",
@@ -156241,7 +156241,7 @@
                 "hero": "quests/1555628323877421187/1577062305164689471.jpg",
                 "quest_bar_hero_blurhash": "U9UJMoYwlod5d4iH801lv2U=",
                 "quest_bar_hero": "quests/1555628323877421187/1577062305164689471.jpg",
-                "quest_bar_hero_video": "quests/1555628323877421187/1580671222675673259_720.mp4",
+                "quest_bar_hero_video": "quests/1580750189021626623/1581077062746116107_720.mp4",
                 "game_tile": "PLACEHOLDER",
                 "logotype": "PLACEHOLDER",
                 "game_tile_light": "quests/1547370886645026876/1547372640371613696.png",
@@ -156346,5 +156346,677 @@
                 "subtitle": "Join The FanDuel Server"
             }
         }
+    },
+    {
+        "id": "1577077433197404161",
+        "config": {
+            "id": "1577077433197404161",
+            "config_version": 2,
+            "starts_at": "2026-12-11T16:05:00+00:00",
+            "expires_at": "2026-12-21T07:59:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.disneyplushuluhbomaxbundle.com/",
+                "id": "545364944258990091",
+                "name": "Discord"
+            },
+            "assets": {
+                "hero": "quests/1577077433197404161/1580365800370606132.jpg",
+                "quest_bar_hero_blurhash": "1WkKDILAmoiYaHd5donwmQufuQ==",
+                "quest_bar_hero": "quests/1577077433197404161/1580365740517621870.jpg",
+                "quest_bar_hero_video": "quests/1577077433197404161/1580629081374859474_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1577077433197404161/1580365430135066847.png",
+                "game_tile_dark": "quests/1577077433197404161/1580365430239797258.png",
+                "logotype_light": "quests/1577077433197404161/1580365430135066847.png",
+                "logotype_dark": "quests/1577077433197404161/1580365430239797258.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Hulu, Disney+, HBO Max Bundle",
+                "game_title": "The best in entertainment in one bundle.",
+                "game_publisher": "Hulu"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "WATCH_VIDEO": {
+                        "type": "WATCH_VIDEO",
+                        "target": 29,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1577077433197404161/1580364634748358848_1080.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1577077433197404161/1580365337352740924.png"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1577077433197404161/1580364634748358848_720.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1577077433197404161/1580365337352740924.png"
+                            },
+                            "video_hls": {
+                                "url": "quests/1577077433197404161/1580364634748358848.m3u8",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1577077433197404161/1580365337352740924.png"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    },
+                    "WATCH_VIDEO_ON_MOBILE": {
+                        "type": "WATCH_VIDEO_ON_MOBILE",
+                        "target": 29,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1577077433197404161/1580364634303631410_1080.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1577077433197404161/1580365337352740924.png"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1577077433197404161/1580364634303631410_720.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1577077433197404161/1580365337352740924.png"
+                            },
+                            "video_hls": {
+                                "url": "quests/1577077433197404161/1580364634303631410.m3u8",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1577077433197404161/1580365337352740924.png"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "200 Orbs",
+                            "name_with_article": "200 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 200,
+                        "premium_orb_quantity": 240
+                    }
+                ],
+                "rewards_expire_at": "2027-01-20T07:59:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.disneyplushuluhbomaxbundle.com/",
+                "button_label": "Watch Now",
+                "subtitle": "The best in entertainment in one bundle."
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1579389936509919252",
+        "config": {
+            "id": "1579389936509919252",
+            "config_version": 2,
+            "starts_at": "2026-12-11T12:00:00+00:00",
+            "expires_at": "2027-01-01T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.marvelrivals.com/ggldy3gs/?channel=brand",
+                "id": "1314395942253756416",
+                "name": "Marvel Rivals"
+            },
+            "assets": {
+                "hero": "quests/1579389936509919252/1580530876746567690.jpg",
+                "quest_bar_hero_blurhash": "FUkKNIpkc5dveHZ3iHeGX/vHiA==",
+                "quest_bar_hero": "quests/1579389936509919252/1580975395174490213.jpg",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1579389936509919252/1580531138076614697.png",
+                "game_tile_dark": "quests/1579389936509919252/1580531138076614697.png",
+                "logotype_light": "quests/1579389936509919252/1580531367412891661.png",
+                "logotype_dark": "quests/1579389936509919252/1580531324362555562.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Marvel Rivals S11.5 Play",
+                "game_title": "Marvel Rivals",
+                "game_publisher": "NetEase Games"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1314395942253756416"
+                            }
+                        ]
+                    },
+                    "PLAY_ON_XBOX": {
+                        "type": "PLAY_ON_XBOX",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1314395942253756416"
+                            }
+                        ],
+                        "external_ids": [
+                            "1794906646",
+                            "1804163940"
+                        ]
+                    },
+                    "PLAY_ON_PLAYSTATION": {
+                        "type": "PLAY_ON_PLAYSTATION",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1314395942253756416"
+                            }
+                        ],
+                        "external_ids": [
+                            "PPSA21669_00"
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": 840
+                    }
+                ],
+                "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.marvelrivals.com/ggldy3gs/?channel=brand",
+                "button_label": "Play Game"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1578511629128179742",
+        "config": {
+            "id": "1578511629128179742",
+            "config_version": 2,
+            "starts_at": "2026-12-11T18:00:00+00:00",
+            "expires_at": "2026-12-21T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://store.steampowered.com/app/2399830/ARK_Survival_Ascended/",
+                "id": "1166979555806949406",
+                "name": "ARK: Survival Ascended"
+            },
+            "assets": {
+                "hero": "quests/1578511629128179742/1579999618131820594.jpg",
+                "hero_video": "quests/1578511629128179742/1578512146244042934_720.mp4",
+                "quest_bar_hero_blurhash": "nxgSDIKAeYiKiIiIdokbsMQgXA==",
+                "quest_bar_hero": "quests/1578511629128179742/1578512116258971849.jpg",
+                "quest_bar_hero_video": "quests/1578511629128179742/1578512146244042934_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1578511629128179742/1578512071757406290.png",
+                "game_tile_dark": "quests/1578511629128179742/1578512071757406290.png",
+                "logotype_light": "quests/1578511629128179742/1578511920317726823.png",
+                "logotype_dark": "quests/1578511629128179742/1578511920317726823.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "ARK: Survival Ascended",
+                "game_title": "ARK: Survival Ascended",
+                "game_publisher": "Studio Wildcard"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1166979555806949406"
+                            }
+                        ]
+                    },
+                    "PLAY_ON_XBOX": {
+                        "type": "PLAY_ON_XBOX",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1166979555806949406"
+                            }
+                        ],
+                        "external_ids": [
+                            "111111111111111111"
+                        ]
+                    },
+                    "PLAY_ON_PLAYSTATION": {
+                        "type": "PLAY_ON_PLAYSTATION",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1166979555806949406"
+                            }
+                        ],
+                        "external_ids": [
+                            "111111111111111111"
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 3,
+                        "sku_id": "1578552461927514253",
+                        "asset": "quests/1578511629128179742/1578552823917056182.mp4",
+                        "asset_video": null,
+                        "messages": {
+                            "name": "Noglin",
+                            "name_with_article": "a Noglin",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "expires_at": "2027-02-20T01:00:00+00:00",
+                        "expires_at_premium": null,
+                        "expiration_mode": 3
+                    }
+                ],
+                "rewards_expire_at": "2027-01-20T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://store.steampowered.com/app/2399830/ARK_Survival_Ascended/",
+                "button_label": "Play Now"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1579409057880735795",
+        "config": {
+            "id": "1579409057880735795",
+            "config_version": 2,
+            "starts_at": "2026-12-11T17:03:00+00:00",
+            "expires_at": "2026-12-20T16:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.aniimo.com/",
+                "id": "1468082130474111047",
+                "name": "Aniimo"
+            },
+            "assets": {
+                "hero": "quests/1579409057880735795/1580483748741390466.jpg",
+                "quest_bar_hero_blurhash": "qOYJDIKAq4iNiXeTZ3vgRSZ/pw==",
+                "quest_bar_hero": "quests/1579409057880735795/1580903509958598787.jpg",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1542696151122321490/1544587685757198347.jpeg",
+                "game_tile_dark": "quests/1542696151122321490/1544587685757198347.jpeg",
+                "logotype_light": "quests/1542696151122321490/1544587685765709924.png",
+                "logotype_dark": "quests/1542696151122321490/1542699141384249475.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "ANIIMO SEASON 2",
+                "game_title": "Aniimo",
+                "game_publisher": "Pawprint"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1468082130474111047"
+                            }
+                        ]
+                    },
+                    "PLAY_ON_XBOX": {
+                        "type": "PLAY_ON_XBOX",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1468082130474111047"
+                            }
+                        ],
+                        "external_ids": [
+                            "1799950478"
+                        ]
+                    },
+                    "PLAY_ON_PLAYSTATION": {
+                        "type": "PLAY_ON_PLAYSTATION",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1468082130474111047"
+                            }
+                        ],
+                        "external_ids": [
+                            "PPSA35870_00",
+                            "PPSA39621_00"
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": 840
+                    }
+                ],
+                "rewards_expire_at": "2027-01-19T16:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.aniimo.com/",
+                "button_label": "Play Now"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1572687341787553893",
+        "config": {
+            "id": "1572687341787553893",
+            "config_version": 2,
+            "starts_at": "2026-12-11T16:00:00+00:00",
+            "expires_at": "2026-12-18T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://store.steampowered.com/app/3230960/EXODUS/?utm_source=discord&utm_medium=paid&utm_campaign=wizards_exodus_videogames_all_prd_action_conversions_global_all_en_discord_exodus-tga_quest_play-quest&utm_term=pro_gamers_exodus-tga_play_discord&utm_content=exodus_demo_download_play-quest_a_demo_tga_cutdown_steam",
+                "id": "1579636392680751104",
+                "name": "EXODUS"
+            },
+            "assets": {
+                "hero": "quests/1572687341787553893/1579576880669925456.jpg",
+                "quest_bar_hero_blurhash": "CscFDIIWvHSHh3iAanoGkEom+Q==",
+                "quest_bar_hero": "quests/1572687341787553893/1579576853289631895.jpg",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1572687341787553893/1579576052261589213.png",
+                "game_tile_dark": "quests/1572687341787553893/1579576052261589213.png",
+                "logotype_light": "quests/1572687341787553893/1579576058485674096.png",
+                "logotype_dark": "quests/1572687341787553893/1579576058485674096.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "EXODUS Demo",
+                "game_title": "EXODUS",
+                "game_publisher": "Wizards of the Coast"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1579636392680751104"
+                            }
+                        ]
+                    },
+                    "PLAY_ON_XBOX": {
+                        "type": "PLAY_ON_XBOX",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1579636392680751104"
+                            }
+                        ],
+                        "external_ids": [
+                            "111111111111111111"
+                        ]
+                    },
+                    "PLAY_ON_PLAYSTATION": {
+                        "type": "PLAY_ON_PLAYSTATION",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1579636392680751104"
+                            }
+                        ],
+                        "external_ids": [
+                            "111111111111111111"
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": 840
+                    }
+                ],
+                "rewards_expire_at": "2027-01-17T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://store.steampowered.com/app/3230960/EXODUS/?utm_source=discord&utm_medium=paid&utm_campaign=wizards_exodus_videogames_all_prd_action_conversions_global_all_en_discord_exodus-tga_quest_play-quest&utm_term=pro_gamers_exodus-tga_play_discord&utm_content=exodus_demo_download_play-quest_a_demo_tga_cutdown_steam",
+                "button_label": "Play Free Now"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1572164075528388738",
+        "config": {
+            "id": "1572164075528388738",
+            "config_version": 2,
+            "starts_at": "2026-12-11T19:00:00+00:00",
+            "expires_at": "2026-12-26T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://pathofexile2.com/fullrelease?utm_source=discord&utm_type=ad&utm_placement=quest&utm_market=global&utm_content=quest&utm_campaign=release",
+                "id": "1328876348361412619",
+                "name": "Path of Exile 2"
+            },
+            "assets": {
+                "hero": "quests/1572164075528388738/1580475628556394516.jpg",
+                "quest_bar_hero_blurhash": "yfcFDIA3ZXp9dndwmYQIcIwEpw==",
+                "quest_bar_hero": "quests/1572164075528388738/1580475584046174260.jpg",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1572164075528388738/1580475503008022648.png",
+                "game_tile_dark": "quests/1572164075528388738/1580475503008022648.png",
+                "logotype_light": "quests/1572164075528388738/1580475546461151332.png",
+                "logotype_dark": "quests/1572164075528388738/1581077480532480060.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Path of Exile 2",
+                "game_title": "Path of Exile 2",
+                "game_publisher": "Grinding Gear Games"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1328876348361412619"
+                            }
+                        ]
+                    },
+                    "PLAY_ON_XBOX": {
+                        "type": "PLAY_ON_XBOX",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1328876348361412619"
+                            }
+                        ],
+                        "external_ids": [
+                            "1651188120"
+                        ]
+                    },
+                    "PLAY_ON_PLAYSTATION": {
+                        "type": "PLAY_ON_PLAYSTATION",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1328876348361412619"
+                            }
+                        ],
+                        "external_ids": [
+                            "PPSA22040_00",
+                            "PPSA23975_00",
+                            "PPSA23974_00",
+                            "PPSA22041_00"
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 3,
+                        "sku_id": "1580373552589185094",
+                        "asset": "quests/1572164075528388738/1580375770302521464.mp4",
+                        "asset_video": null,
+                        "messages": {
+                            "name": "Exclusive Saviour Avatar",
+                            "name_with_article": "an Exclusive Saviour Avatar",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "expires_at": "2027-02-25T01:00:00+00:00",
+                        "expires_at_premium": null,
+                        "expiration_mode": 3
+                    }
+                ],
+                "rewards_expire_at": "2027-01-25T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://pathofexile2.com/fullrelease?utm_source=discord&utm_type=ad&utm_placement=quest&utm_market=global&utm_content=quest&utm_campaign=release",
+                "button_label": "Play Now"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
     }
 ]

@@ -208926,7 +208926,8 @@
             "1574570397293088859",
             "1574555447006990356",
             "1574864759109713960",
-            "1574565760502866091"
+            "1574565760502866091",
+            "1574569226369241118"
         ],
         "products": [
             {
@@ -210105,6 +210106,223 @@
                     "7": "1574565760502866091_1574570399151292597"
                 },
                 "is_first_party": true
+            },
+            {
+                "sku_id": "1574569226369241118",
+                "name": "Fa La La La La Bundle",
+                "summary": "{joinedItems}",
+                "styles": {
+                    "background_colors": [
+                        411501,
+                        142400
+                    ],
+                    "button_colors": [
+                        5793266,
+                        5793266
+                    ],
+                    "confetti_colors": [
+                        15137023,
+                        10678269,
+                        3654399,
+                        15137023,
+                        10678269,
+                        3654399
+                    ]
+                },
+                "prices": {
+                    "0": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 1599,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                }
+                            ]
+                        }
+                    },
+                    "4": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 1299,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                "preview_assets": {
+                    "fg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-static/1574569226369241118",
+                    "fg_video": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-fg-video/00549304ac4ec67ada0afc5c38508183d519212b2f75ff14defef03d8e0474fc",
+                    "bg_static": "https://cdn.discordapp.com/media/v1/collectibles-shop/bundle-bg-static/1574569226369241118"
+                },
+                "items": [
+                    {
+                        "type": 0,
+                        "sku_id": "1574565038050779227",
+                        "asset": "a_bcee06bb435b2dac49a952cf031d12d5",
+                        "label": "An evergreen wreath with red berries, a big red bow, and a flickering candle encircling the avatar."
+                    },
+                    {
+                        "type": 2,
+                        "sku_id": "1574568702391623730",
+                        "asset": "nameplates/boughs_of_holly/1574568702391623730/",
+                        "label": "A holly sprig tied with a red ribbon bow on a forest-green background, with golden sparkles twinkling.",
+                        "palette": "forest"
+                    },
+                    {
+                        "type": 3,
+                        "sku_id": "1574568955283243109",
+                        "label": "Evergreen garland with red berries, a big red bow, and golden bells frames the top and bottom.",
+                        "layers": [
+                            {
+                                "id": "1574569169028915291",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "top",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1574569174422782064",
+                                "type": "staple",
+                                "order": "front",
+                                "anchor": "bottom",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1574569177879150738",
+                                "type": "staple",
+                                "order": "back",
+                                "anchor": "top",
+                                "responsive": false
+                            },
+                            {
+                                "id": "1574569181603565729",
+                                "type": "staple",
+                                "order": "back",
+                                "anchor": "bottom",
+                                "responsive": false
+                            }
+                        ],
+                        "inner_width": 1200,
+                        "overflow_top": 279,
+                        "overflow_bottom": 141,
+                        "overflow_horizontal": 56
+                    }
+                ],
+                "type": 1000,
+                "premium_type": 0,
+                "category_sku_id": "1569803532339519578",
+                "bundled_products": [
+                    {
+                        "sku_id": "1574565038050779227",
+                        "name": "Yuletide Treasure",
+                        "summary": "Give your avatar a new look.",
+                        "type": 0,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1574568702391623730",
+                        "name": "Boughs of Holly",
+                        "summary": "Make your name stand out in servers and chats.",
+                        "type": 2,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "sku_id": "1574568955283243109",
+                        "name": "Deck the Halls",
+                        "summary": "Elevate and wrap your profile with a frame.",
+                        "type": 3,
+                        "premium_type": 0,
+                        "prices": {
+                            "0": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 599,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        }
+                                    ]
+                                }
+                            },
+                            "4": {
+                                "country_prices": {
+                                    "country_code": "US",
+                                    "prices": [
+                                        {
+                                            "amount": 499,
+                                            "currency": "usd",
+                                            "exponent": 2
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                ],
+                "google_sku_ids": {
+                    "5": "1574569226369241118_1574571392056299612",
+                    "7": "1574569226369241118_1574571399807246499"
+                },
+                "is_first_party": true
             }
         ],
         "hero_banner_url": "https://cdn.discordapp.com/media/v1/collectibles-shop/bdf25e3f353922985858d54753595b695271ad2d4bcaa3674633724067182d4e",
@@ -210122,6 +210340,202 @@
             "mobile_max_height": null,
             "responsive": null,
             "background_style": "linear-gradient(180deg, #06476D 0%, #022C40 100%)"
+        }
+    },
+    {
+        "sku_id": "1573140950367211540",
+        "name": "Trendz",
+        "summary": " ",
+        "store_listing_id": "1573140950367211540",
+        "styles": {
+            "background_colors": [
+                11619811,
+                9194228
+            ],
+            "button_colors": [
+                5793266,
+                5793266
+            ],
+            "confetti_colors": [
+                43772,
+                15774258,
+                16414587,
+                3000177,
+                9739511
+            ]
+        },
+        "hero_ranking": [
+            "1580751025550401596",
+            "1580752143046938785"
+        ],
+        "products": [
+            {
+                "sku_id": "1580751025550401596",
+                "name": "Huss Huss Huss (Basketball)",
+                "summary": "Give your avatar a new look.",
+                "styles": {
+                    "background_colors": [
+                        11619811,
+                        9194228
+                    ],
+                    "button_colors": [
+                        5793266,
+                        5793266
+                    ],
+                    "confetti_colors": [
+                        43772,
+                        15774258,
+                        16414587,
+                        3000177,
+                        9739511
+                    ]
+                },
+                "prices": {
+                    "0": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 599,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 4100,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    },
+                    "4": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 499,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 4100,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    }
+                },
+                "preview_assets": null,
+                "items": [
+                    {
+                        "type": 0,
+                        "sku_id": "1580751025550401596",
+                        "asset": "a_1881efbc01e20d0b57c8f2b2b21434c1",
+                        "label": "Three yellow \"HUSS\" stickers arc over your avatar while a basketball bounces beside it."
+                    }
+                ],
+                "type": 0,
+                "premium_type": 0,
+                "category_sku_id": "1573140950367211540",
+                "google_sku_ids": {
+                    "5": "1580751025550401596_1580755481595609199",
+                    "7": "1580751025550401596_1580755490525286420"
+                },
+                "badge_override": "New",
+                "is_first_party": true
+            },
+            {
+                "sku_id": "1580752143046938785",
+                "name": "Huss Huss Huss (Base)",
+                "summary": "Give your avatar a new look.",
+                "styles": {
+                    "background_colors": [
+                        11619811,
+                        9194228
+                    ],
+                    "button_colors": [
+                        5793266,
+                        5793266
+                    ],
+                    "confetti_colors": [
+                        43772,
+                        15774258,
+                        16414587,
+                        3000177,
+                        9739511
+                    ]
+                },
+                "prices": {
+                    "0": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 599,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 4100,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    },
+                    "4": {
+                        "country_prices": {
+                            "country_code": "US",
+                            "prices": [
+                                {
+                                    "amount": 499,
+                                    "currency": "usd",
+                                    "exponent": 2
+                                },
+                                {
+                                    "amount": 4100,
+                                    "currency": "discord_orb",
+                                    "exponent": 0
+                                }
+                            ]
+                        }
+                    }
+                },
+                "preview_assets": null,
+                "items": [
+                    {
+                        "type": 0,
+                        "sku_id": "1580752143046938785",
+                        "asset": "a_31abc8d40547c5133a3e2d3b3c0c7a87",
+                        "label": "Three silver \"HUSS\" stickers arc over your avatar."
+                    }
+                ],
+                "type": 0,
+                "premium_type": 0,
+                "category_sku_id": "1573140950367211540",
+                "google_sku_ids": {
+                    "5": "1580752143046938785_1580754240077566092",
+                    "7": "1580752143046938785_1580754249959211070"
+                },
+                "badge_override": "New",
+                "is_first_party": true
+            }
+        ],
+        "hero_banner_url": "https://cdn.discordapp.com/media/v1/collectibles-shop/356ae0358148affcc2967618d77cad4fa580bac258425933c667e76031ed1dcd",
+        "hero_logo_url": "https://cdn.discordapp.com/media/v1/collectibles-shop/c0710bdefbcaa31a3317108c87f4b77c4777da1340806c99eabd72ea833d3db3",
+        "catalog_banner_url": "https://cdn.discordapp.com/media/v1/collectibles-shop/f18b3355de52ece0c3db9a9aed851b57803a178d659de7cd6e849b2d32534b10",
+        "featured_block_url": "https://cdn.discordapp.com/media/v1/collectibles-shop/973fffda05dc5f76ae96e1b9b88adb7526b4caff786a03df772720ab3b95b050",
+        "logo_url": "https://cdn.discordapp.com/media/v1/collectibles-shop/c0710bdefbcaa31a3317108c87f4b77c4777da1340806c99eabd72ea833d3db3",
+        "pdp_bg_url": "https://cdn.discordapp.com/media/v1/collectibles-shop/1ff802e2ec077a8c23301d0044fe3c88f33485e87aa8af988f4e31ac38c44bee",
+        "mobile_hero_url": "https://cdn.discordapp.com/media/v1/collectibles-shop/f31fcee26d09c689027ce40b90f6b46c30c2dd3c5a560dbb203351bfb79674aa",
+        "mobile_banner_url": "https://cdn.discordapp.com/media/v1/collectibles-shop/86e3e4f1663da96cbaa1c9812623e196b14d1179fd795f6f56a18775ad47da75",
+        "mobile_bg_url": "https://cdn.discordapp.com/media/v1/collectibles-shop/c543e20c5b9dc89fd8d13afe231279d99e76cbbf3a724c8ab806ee9578f7b0f0",
+        "hero_banner_display_config": {
+            "desktop_max_height": null,
+            "mobile_max_height": null,
+            "responsive": null,
+            "background_style": "linear-gradient(180deg, #B14DE3 0%, #8C4AF4 100%)"
         }
     }
 ]
