@@ -154768,19 +154768,19 @@
                         "target": 177,
                         "assets": {
                             "video": {
-                                "url": "quests/1578267531171467429/1578448673480638587_1080.mp4",
+                                "url": "quests/1578267531171467429/1582046530221772800_1080.mp4",
                                 "width": 1920,
                                 "height": 1080,
                                 "thumbnail": "quests/1578267531171467429/1578451529105408041.png"
                             },
                             "video_low_res": {
-                                "url": "quests/1578267531171467429/1578448673480638587_720.mp4",
+                                "url": "quests/1578267531171467429/1582046530221772800_720.mp4",
                                 "width": 1920,
                                 "height": 1080,
                                 "thumbnail": "quests/1578267531171467429/1578451529105408041.png"
                             },
                             "video_hls": {
-                                "url": "quests/1578267531171467429/1578448673480638587.m3u8",
+                                "url": "quests/1578267531171467429/1582046530221772800.m3u8",
                                 "width": 1920,
                                 "height": 1080,
                                 "thumbnail": "quests/1578267531171467429/1578451529105408041.png"
@@ -154795,19 +154795,19 @@
                         "target": 177,
                         "assets": {
                             "video": {
-                                "url": "quests/1578267531171467429/1578448673480638587_1080.mp4",
+                                "url": "quests/1578267531171467429/1582046530221772800_1080.mp4",
                                 "width": 1920,
                                 "height": 1080,
                                 "thumbnail": "quests/1578267531171467429/1578451529105408041.png"
                             },
                             "video_low_res": {
-                                "url": "quests/1578267531171467429/1578448673480638587_720.mp4",
+                                "url": "quests/1578267531171467429/1582046530221772800_720.mp4",
                                 "width": 1920,
                                 "height": 1080,
                                 "thumbnail": "quests/1578267531171467429/1578451529105408041.png"
                             },
                             "video_hls": {
-                                "url": "quests/1578267531171467429/1578448673480638587.m3u8",
+                                "url": "quests/1578267531171467429/1582046530221772800.m3u8",
                                 "width": 1920,
                                 "height": 1080,
                                 "thumbnail": "quests/1578267531171467429/1578451529105408041.png"
@@ -157011,6 +157011,855 @@
             "share_policy": "shareable_everywhere",
             "cta_config": {
                 "link": "https://pathofexile2.com/fullrelease?utm_source=discord&utm_type=ad&utm_placement=quest&utm_market=global&utm_content=quest&utm_campaign=release",
+                "button_label": "Play Now"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1554269773607604235",
+        "config": {
+            "id": "1554269773607604235",
+            "config_version": 2,
+            "starts_at": "2026-12-14T18:00:00+00:00",
+            "expires_at": "2026-12-21T07:59:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.dunemovie.com/tickets/",
+                "id": "545364944258990091",
+                "name": "Discord"
+            },
+            "assets": {
+                "hero": "quests/1554269773607604235/1580744350357393459.jpg",
+                "quest_bar_hero_blurhash": "3zkeMoR3iHd/d2d4qI+Bugg=",
+                "quest_bar_hero": "quests/1554269773607604235/1580744350357393459.jpg",
+                "quest_bar_hero_video": "quests/1554269773607604235/1580745450804351017_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1554269773607604235/1580744350491476028.png",
+                "game_tile_dark": "quests/1554269773607604235/1580744350491476028.png",
+                "logotype_light": "quests/1554269773607604235/1581031992764534924.png",
+                "logotype_dark": "quests/1554269773607604235/1581031992764534924.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Dune: Part Three",
+                "game_title": "Only in Theaters Friday. Filmed for IMAX",
+                "game_publisher": "Warner Bros. Pictures"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "WATCH_VIDEO": {
+                        "type": "WATCH_VIDEO",
+                        "target": 14,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1554269773607604235/1580744618100920411_1080.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1554269773607604235/1580744350328033370.jpg"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1554269773607604235/1580744618100920411_720.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1554269773607604235/1580744350328033370.jpg"
+                            },
+                            "video_hls": {
+                                "url": "quests/1554269773607604235/1580744618100920411.m3u8",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1554269773607604235/1580744350328033370.jpg"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    },
+                    "WATCH_VIDEO_ON_MOBILE": {
+                        "type": "WATCH_VIDEO_ON_MOBILE",
+                        "target": 14,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1554269773607604235/1581032202613821548_1080.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1554269773607604235/1580744350328033370.jpg"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1554269773607604235/1581032202613821548_720.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1554269773607604235/1580744350328033370.jpg"
+                            },
+                            "video_hls": {
+                                "url": "quests/1554269773607604235/1581032202613821548.m3u8",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1554269773607604235/1580744350328033370.jpg"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 3,
+                        "sku_id": "1579575953427013653",
+                        "asset": "quests/1554269773607604235/1579576198856708147.mp4",
+                        "asset_video": null,
+                        "messages": {
+                            "name": "Dune: Part Three - Sandworm Avatar Decoration",
+                            "name_with_article": "a Dune: Part Three - Sandworm Avatar Decoration",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "expires_at": "2027-02-20T07:59:00+00:00",
+                        "expires_at_premium": null,
+                        "expiration_mode": 3
+                    }
+                ],
+                "rewards_expire_at": "2027-01-20T07:59:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.dunemovie.com/tickets/",
+                "button_label": "Get Tickets",
+                "subtitle": "Only in Theaters Friday. Filmed for IMAX"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1581967968185622560",
+        "config": {
+            "id": "1581967968185622560",
+            "config_version": 2,
+            "starts_at": "2026-12-14T18:00:00+00:00",
+            "expires_at": "2026-12-21T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.dreamgames.com/games/royal-kingdom",
+                "id": "545364944258990091",
+                "name": "Discord"
+            },
+            "assets": {
+                "hero": "quests/1578413536315441232/1580572301617922229.jpg",
+                "quest_bar_hero_blurhash": "mhgKHIT0zOpgmnd6doangMwvhQ==",
+                "quest_bar_hero": "quests/1581967968185622560/1581976458665005107.jpg",
+                "quest_bar_hero_video": "quests/1581967968185622560/1581976486775365632_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1578413536315441232/1578432380396380220.png",
+                "game_tile_dark": "quests/1578413536315441232/1578432380396380220.png",
+                "logotype_light": "quests/1578413536315441232/1578432534314881044.png",
+                "logotype_dark": "quests/1578413536315441232/1578432534314881044.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Royal Kingdom",
+                "game_title": "Royal Kingdom",
+                "game_publisher": "Dream Games"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "WATCH_VIDEO_ON_MOBILE": {
+                        "type": "WATCH_VIDEO_ON_MOBILE",
+                        "target": 66,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1581967968185622560/1581973031327109171_1080.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1578413536315441232/1578433985523093657.jpg"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1581967968185622560/1581973031327109171_720.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1578413536315441232/1578433985523093657.jpg"
+                            },
+                            "video_hls": {
+                                "url": "quests/1581967968185622560/1581973031327109171.m3u8",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1578413536315441232/1578433985523093657.jpg"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "200 Orbs",
+                            "name_with_article": "200 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 200,
+                        "premium_orb_quantity": 240
+                    }
+                ],
+                "rewards_expire_at": "2027-01-20T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "android": {
+                    "android_app_id": "com.dreamgames.royalkingdom"
+                },
+                "ios": {
+                    "ios_app_id": "1606549505"
+                },
+                "link": "https://www.dreamgames.com/games/royal-kingdom",
+                "button_label": "Install"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1554269641650610208",
+        "config": {
+            "id": "1554269641650610208",
+            "config_version": 2,
+            "starts_at": "2026-12-14T18:00:00+00:00",
+            "expires_at": "2026-12-21T07:59:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.dunemovie.com/tickets/",
+                "id": "545364944258990091",
+                "name": "Discord"
+            },
+            "assets": {
+                "hero": "quests/1554269641650610208/1580743991572431028.jpg",
+                "quest_bar_hero_blurhash": "3zkeMoR3iHd/d2d4qI+Bugg=",
+                "quest_bar_hero": "quests/1554269641650610208/1580743991572431028.jpg",
+                "quest_bar_hero_video": "quests/1554269641650610208/1580698125566480484_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1554269641650610208/1580743991601930360.png",
+                "game_tile_dark": "quests/1554269641650610208/1580743991601930360.png",
+                "logotype_light": "quests/1554269641650610208/1580997354704740432.png",
+                "logotype_dark": "quests/1554269641650610208/1580997354704740432.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Dune: Part Three",
+                "game_title": "Only in Theaters Friday. Filmed for IMAX",
+                "game_publisher": "Warner Bros. Pictures"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "WATCH_VIDEO": {
+                        "type": "WATCH_VIDEO",
+                        "target": 14,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1554269641650610208/1580697365642219690_1080.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1554269641650610208/1580743991480295505.jpg"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1554269641650610208/1580697365642219690_720.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1554269641650610208/1580743991480295505.jpg"
+                            },
+                            "video_hls": {
+                                "url": "quests/1554269641650610208/1580697365642219690.m3u8",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1554269641650610208/1580743991480295505.jpg"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    },
+                    "WATCH_VIDEO_ON_MOBILE": {
+                        "type": "WATCH_VIDEO_ON_MOBILE",
+                        "target": 14,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1554269641650610208/1580697355802513599_1080.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1554269641650610208/1580743991480295505.jpg"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1554269641650610208/1580697355802513599_720.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1554269641650610208/1580743991480295505.jpg"
+                            },
+                            "video_hls": {
+                                "url": "quests/1554269641650610208/1580697355802513599.m3u8",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1554269641650610208/1580743991480295505.jpg"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 3,
+                        "sku_id": "1579574832704790630",
+                        "asset": "quests/1554269641650610208/1579575354660757585.mp4",
+                        "asset_video": null,
+                        "messages": {
+                            "name": "Dune: Part Three - Thumper Avatar Decoration",
+                            "name_with_article": "a Dune: Part Three - Thumper Avatar Decoration",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "expires_at": "2027-02-20T07:59:00+00:00",
+                        "expires_at_premium": null,
+                        "expiration_mode": 3
+                    }
+                ],
+                "rewards_expire_at": "2027-01-20T07:59:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.dunemovie.com/tickets/",
+                "button_label": "Get Tickets",
+                "subtitle": "Only in Theaters Friday. Filmed for IMAX"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1564289262151540776",
+        "config": {
+            "id": "1564289262151540776",
+            "config_version": 2,
+            "starts_at": "2026-12-14T08:00:00+00:00",
+            "expires_at": "2026-12-17T07:59:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.peacocktv.com/collections/originals",
+                "id": "545364944258990091",
+                "name": "Discord"
+            },
+            "assets": {
+                "hero": "quests/1564289262151540776/1577446462424485938.jpg",
+                "quest_bar_hero_blurhash": "0gcGFIIaSZVxaJlgi4xKoPchPg==",
+                "quest_bar_hero": "quests/1564289262151540776/1577446390999547904.jpg",
+                "quest_bar_hero_video": "quests/1564289262151540776/1577446500709961970_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1564289262151540776/1577445655289274430.png",
+                "game_tile_dark": "quests/1564289262151540776/1577445654937083966.png",
+                "logotype_light": "quests/1564289262151540776/1577445735421444136.png",
+                "logotype_dark": "quests/1564289262151540776/1577445735497207909.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "TED: The Animated Series",
+                "game_title": "Streaming Dec 17 on Peacock",
+                "game_publisher": "Peacock"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "WATCH_VIDEO": {
+                        "type": "WATCH_VIDEO",
+                        "target": 29,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1564289262151540776/1577446712203546654_1080.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1564289262151540776/1577446764074635455.png"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1564289262151540776/1577446712203546654_720.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1564289262151540776/1577446764074635455.png"
+                            },
+                            "video_hls": {
+                                "url": "quests/1564289262151540776/1577446712203546654.m3u8",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1564289262151540776/1577446764074635455.png"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    },
+                    "WATCH_VIDEO_ON_MOBILE": {
+                        "type": "WATCH_VIDEO_ON_MOBILE",
+                        "target": 29,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1564289262151540776/1577446709297025045_1080.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1564289262151540776/1577446764074635455.png"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1564289262151540776/1577446709297025045_720.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1564289262151540776/1577446764074635455.png"
+                            },
+                            "video_hls": {
+                                "url": "quests/1564289262151540776/1577446709297025045.m3u8",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1564289262151540776/1577446764074635455.png"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "200 Orbs",
+                            "name_with_article": "200 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 200,
+                        "premium_orb_quantity": 240
+                    }
+                ],
+                "rewards_expire_at": "2027-01-16T07:59:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.peacocktv.com/collections/originals",
+                "button_label": "Learn More",
+                "subtitle": "Streaming Dec 17 only on Peacock"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1580336139208761425",
+        "config": {
+            "id": "1580336139208761425",
+            "config_version": 2,
+            "starts_at": "2026-12-14T18:00:00+00:00",
+            "expires_at": "2026-12-29T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.imax.com/movie/dune-part-three?activation=dune_part_three&utm_source=discord&utm_medium=paidsocial",
+                "id": "545364944258990091",
+                "name": "Discord"
+            },
+            "assets": {
+                "hero": "quests/1580336139208761425/1580337507483127941.jpg",
+                "hero_video": "quests/1580336139208761425/1580646574466273301_720.mp4",
+                "quest_bar_hero_blurhash": "RQgCDIInQZedaIVQumIwewK1Zg==",
+                "quest_bar_hero": "quests/1580336139208761425/1580336762629263431.jpg",
+                "quest_bar_hero_video": "quests/1580336139208761425/1580646574466273301_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1580336139208761425/1580337220781608991.png",
+                "game_tile_dark": "quests/1580336139208761425/1580336907206922250.png",
+                "logotype_light": "quests/1580336139208761425/1580336856078225448.png",
+                "logotype_dark": "quests/1580336139208761425/1580337439820615732.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Filmed for IMAX",
+                "game_title": "Experience Dune: Part Three in IMAX",
+                "game_publisher": "IMAX"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "WATCH_VIDEO": {
+                        "type": "WATCH_VIDEO",
+                        "target": 14,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1580336139208761425/1580337533001269278_1080.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1580336139208761425/1580336762629263431.jpg"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1580336139208761425/1580337533001269278_720.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1580336139208761425/1580336762629263431.jpg"
+                            },
+                            "video_hls": {
+                                "url": "quests/1580336139208761425/1580337533001269278.m3u8",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1580336139208761425/1580336762629263431.jpg"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    },
+                    "WATCH_VIDEO_ON_MOBILE": {
+                        "type": "WATCH_VIDEO_ON_MOBILE",
+                        "target": 14,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1580336139208761425/1580639854734082098_1080.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1580336139208761425/1580336762629263431.jpg"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1580336139208761425/1580639854734082098_720.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1580336139208761425/1580336762629263431.jpg"
+                            },
+                            "video_hls": {
+                                "url": "quests/1580336139208761425/1580639854734082098.m3u8",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1580336139208761425/1580336762629263431.jpg"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "200 Orbs",
+                            "name_with_article": "200 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 200,
+                        "premium_orb_quantity": 240
+                    }
+                ],
+                "rewards_expire_at": "2027-01-28T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.imax.com/movie/dune-part-three?activation=dune_part_three&utm_source=discord&utm_medium=paidsocial",
+                "button_label": "Get Tickets",
+                "subtitle": "Experience Dune: Part Three in IMAX"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1560151142497779802",
+        "config": {
+            "id": "1560151142497779802",
+            "config_version": 2,
+            "starts_at": "2026-12-14T05:00:00+00:00",
+            "expires_at": "2027-01-01T01:00:00+00:00",
+            "features": [
+                47,
+                15
+            ],
+            "application": {
+                "link": "https://silverpalace.onelink.me/2G4v/n3q2x3hb",
+                "id": "1462282969900122143",
+                "name": "Silver Palace"
+            },
+            "assets": {
+                "hero": "quests/1560151142497779802/1577249828050698251.jpg",
+                "hero_video": "quests/1560151142497779802/1577250056048869478_720.mp4",
+                "quest_bar_hero_blurhash": "DlkKFIQKeGdgZ5mJiXUKYKlgdw==",
+                "quest_bar_hero": "quests/1560151142497779802/1577249828054761634.jpg",
+                "quest_bar_hero_video": "quests/1560151142497779802/1577250135090397334_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1560151142497779802/1577249828109418587.png",
+                "game_tile_dark": "quests/1560151142497779802/1577249828109418587.png",
+                "logotype_light": "quests/1560151142497779802/1577249828436705344.png",
+                "logotype_dark": "quests/1560151142497779802/1577249829204004864.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Silver Palace Now Available",
+                "game_title": "Silver Palace",
+                "game_publisher": "Elementa"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "WATCH_VIDEO": {
+                        "type": "WATCH_VIDEO",
+                        "target": 70,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1560151142497779802/1577249828415606795_1080.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1560151142497779802/1577249827933130822.png"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1560151142497779802/1577249828415606795_720.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1560151142497779802/1577249827933130822.png"
+                            },
+                            "video_hls": {
+                                "url": "quests/1560151142497779802/1577249828415606795.m3u8",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1560151142497779802/1577249827933130822.png"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    },
+                    "WATCH_VIDEO_ON_MOBILE": {
+                        "type": "WATCH_VIDEO_ON_MOBILE",
+                        "target": 70,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1560151142497779802/1577249828415606795_1080.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1560151142497779802/1577249827933130822.png"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1560151142497779802/1577249828415606795_720.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1560151142497779802/1577249827933130822.png"
+                            },
+                            "video_hls": {
+                                "url": "quests/1560151142497779802/1577249828415606795.m3u8",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1560151142497779802/1577249827933130822.png"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 3,
+                        "sku_id": "1580444642988785674",
+                        "asset": "quests/1560151142497779802/1580444961709760652.mp4",
+                        "asset_video": null,
+                        "messages": {
+                            "name": "A Story Truly Yours Avatar Decoration",
+                            "name_with_article": "A Story Truly Yours Avatar Decoration",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "expires_at": "2027-03-01T01:00:00+00:00",
+                        "expires_at_premium": null,
+                        "expiration_mode": 3
+                    }
+                ],
+                "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://silverpalace.onelink.me/2G4v/n3q2x3hb",
+                "button_label": "Play Now",
+                "subtitle": "A Detective Action RPG. Download Now"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1560148026796933240",
+        "config": {
+            "id": "1560148026796933240",
+            "config_version": 2,
+            "starts_at": "2026-12-14T05:00:00+00:00",
+            "expires_at": "2027-01-01T01:00:00+00:00",
+            "features": [
+                47,
+                15
+            ],
+            "application": {
+                "link": "https://silverpalace.onelink.me/2G4v/bg116iiz",
+                "id": "1462282969900122143",
+                "name": "Silver Palace"
+            },
+            "assets": {
+                "hero": "quests/1560148026796933240/1577196248903979061.jpg",
+                "hero_video": "quests/1560148026796933240/1577196572096204800_720.mp4",
+                "quest_bar_hero_blurhash": "VWkGDIQEOYrsa3mVmk0F2SWATA==",
+                "quest_bar_hero": "quests/1560148026796933240/1577196248522297495.jpg",
+                "quest_bar_hero_video": "quests/1560148026796933240/1577196435667943535_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1560148026796933240/1577196248358723757.png",
+                "game_tile_dark": "quests/1560148026796933240/1577196248358723757.png",
+                "logotype_light": "quests/1560148026796933240/1577196248434352261.png",
+                "logotype_dark": "quests/1560148026796933240/1577196249667477575.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Be the Detective",
+                "game_title": "Silver Palace",
+                "game_publisher": "Elementa"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1462282969900122143"
+                            }
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": 840
+                    }
+                ],
+                "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://silverpalace.onelink.me/2G4v/bg116iiz",
                 "button_label": "Play Now"
             }
         },
