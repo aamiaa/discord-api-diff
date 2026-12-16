@@ -157996,5 +157996,468 @@
         "targeted_content": [],
         "ad_context": null,
         "preview": false
+    },
+    {
+        "id": "1577840532347166730",
+        "config": {
+            "id": "1577840532347166730",
+            "config_version": 2,
+            "starts_at": "2026-12-16T04:00:00+00:00",
+            "expires_at": "2026-12-17T09:59:59+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.dunemovie.com/tickets/",
+                "id": "545364944258990091",
+                "name": "Discord"
+            },
+            "assets": {
+                "hero": "quests/1577840532347166730/1581024519148015756.jpg",
+                "quest_bar_hero_blurhash": "3zkeMoR3iHd/d2d4qI+Bugg=",
+                "quest_bar_hero": "quests/1577840532347166730/1581024519148015756.jpg",
+                "quest_bar_hero_video": "quests/1577840532347166730/1581024635619643452_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1577840532347166730/1581024355117170862.png",
+                "game_tile_dark": "quests/1577840532347166730/1581024355117170862.png",
+                "logotype_light": "quests/1577840532347166730/1581024395554590842.png",
+                "logotype_dark": "quests/1577840532347166730/1581024395554590842.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Dune: Part Three",
+                "game_title": "Only in Theaters Friday. Filmed for IMAX",
+                "game_publisher": "Warner Bros. Pictures"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "WATCH_VIDEO": {
+                        "type": "WATCH_VIDEO",
+                        "target": 14,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1577840532347166730/1581070997531140126_1080.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1577840532347166730/1581025850248404993.jpg"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1577840532347166730/1581070997531140126_720.mp4",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1577840532347166730/1581025850248404993.jpg"
+                            },
+                            "video_hls": {
+                                "url": "quests/1577840532347166730/1581070997531140126.m3u8",
+                                "width": 1920,
+                                "height": 1080,
+                                "thumbnail": "quests/1577840532347166730/1581025850248404993.jpg"
+                            }
+                        },
+                        "messages": {
+                            "video_title": ""
+                        }
+                    },
+                    "WATCH_VIDEO_ON_MOBILE": {
+                        "type": "WATCH_VIDEO_ON_MOBILE",
+                        "target": 14,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1577840532347166730/1581070250483519528_1080.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1577840532347166730/1581025850248404993.jpg"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1577840532347166730/1581070250483519528_720.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1577840532347166730/1581025850248404993.jpg"
+                            },
+                            "video_hls": {
+                                "url": "quests/1577840532347166730/1581070250483519528.m3u8",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1577840532347166730/1581025850248404993.jpg"
+                            }
+                        },
+                        "messages": {
+                            "video_title": ""
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "200 Orbs",
+                            "name_with_article": "200 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 200,
+                        "premium_orb_quantity": 240
+                    }
+                ],
+                "rewards_expire_at": "2027-01-16T09:59:59+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://www.dunemovie.com/tickets/",
+                "button_label": "Get Tickets",
+                "subtitle": "Only in Theaters Friday. Filmed for IMAX"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1580249693173063741",
+        "config": {
+            "id": "1580249693173063741",
+            "config_version": 2,
+            "starts_at": "2026-12-15T17:00:00+00:00",
+            "expires_at": "2026-12-22T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://app.adjust.com/20nmb944?redirect=https%3A%2F%2Fstore.steampowered.com%2Fapp%2F1449850%2FYuGiOh_Master_Duel%2F",
+                "id": "1140238527980916757",
+                "name": "Yu-Gi-Oh!  Master Duel"
+            },
+            "assets": {
+                "hero": "quests/1580249693173063741/1580255953746399242.jpg",
+                "hero_video": "quests/1580249693173063741/1580255981215023195_720.mp4",
+                "quest_bar_hero_blurhash": "VVcKDIYDV4p6hpeRiZYxXwJoJw==",
+                "quest_bar_hero": "quests/1580249693173063741/1580255658329243768.jpg",
+                "quest_bar_hero_video": "quests/1580249693173063741/1580255788679569438_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1580249693173063741/1580255488241836042.png",
+                "game_tile_dark": "quests/1580249693173063741/1580255488241836042.png",
+                "logotype_light": "quests/1580249693173063741/1580557952383983686.png",
+                "logotype_dark": "quests/1580249693173063741/1580557952383983686.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Yu-Gi-Oh! - Dark Burning Attack",
+                "game_title": "Yu-Gi-Oh! MASTER DUEL",
+                "game_publisher": "Konami Digital Entertainment"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1140238527980916757"
+                            }
+                        ]
+                    },
+                    "PLAY_ON_XBOX": {
+                        "type": "PLAY_ON_XBOX",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1140238527980916757"
+                            }
+                        ],
+                        "external_ids": [
+                            "111111111111111111"
+                        ]
+                    },
+                    "PLAY_ON_PLAYSTATION": {
+                        "type": "PLAY_ON_PLAYSTATION",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1140238527980916757"
+                            }
+                        ],
+                        "external_ids": [
+                            "111111111111111111"
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 3,
+                        "sku_id": "1581073039221723307",
+                        "asset": "quests/1580249693173063741/1581073211800686622.mp4",
+                        "asset_video": null,
+                        "messages": {
+                            "name": "Dark Burning Attack Avatar Decoration",
+                            "name_with_article": "a Dark Burning Attack Avatar Decoration",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "expires_at": "2027-02-21T01:00:00+00:00",
+                        "expires_at_premium": null,
+                        "expiration_mode": 3
+                    }
+                ],
+                "rewards_expire_at": "2027-01-21T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://app.adjust.com/20nmb944?redirect=https%3A%2F%2Fstore.steampowered.com%2Fapp%2F1449850%2FYuGiOh_Master_Duel%2F",
+                "button_label": "Play Now"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1582404952922394685",
+        "config": {
+            "id": "1582404952922394685",
+            "config_version": 2,
+            "starts_at": "2026-12-15T19:00:00+00:00",
+            "expires_at": "2026-12-31T17:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://www.hero-wars-alliance.com/",
+                "id": "545364944258990091",
+                "name": "Discord"
+            },
+            "assets": {
+                "hero": "quests/1582404952922394685/1582406492253069474.jpg",
+                "hero_video": "quests/1582404952922394685/1582406492311781686.mp4",
+                "quest_bar_hero_blurhash": "SAgKEoIIyDd2eId4CHiXkHc=",
+                "quest_bar_hero": "quests/1582404952922394685/1582406492307324968.jpg",
+                "quest_bar_hero_video": "quests/1582404952922394685/1582406492265513010.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1582404952922394685/1582406492307595264.png",
+                "game_tile_dark": "quests/1582404952922394685/1582406492307595264.png",
+                "logotype_light": "quests/1582404952922394685/1582406492185821415.png",
+                "logotype_dark": "quests/1582404952922394685/1582406492185821415.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Hero Wars: Alliance Mobile",
+                "game_title": "Hero Wars: Alliance Mobile",
+                "game_publisher": "Nexters"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "WATCH_VIDEO_ON_MOBILE": {
+                        "type": "WATCH_VIDEO_ON_MOBILE",
+                        "target": 59,
+                        "assets": {
+                            "video": {
+                                "url": "quests/1582404952922394685/1582406843123241121_1080.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1582404952922394685/1582407784971116656.png"
+                            },
+                            "video_low_res": {
+                                "url": "quests/1582404952922394685/1582406843123241121_720.mp4",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1582404952922394685/1582407784971116656.png"
+                            },
+                            "video_hls": {
+                                "url": "quests/1582404952922394685/1582406843123241121.m3u8",
+                                "width": 1080,
+                                "height": 1920,
+                                "thumbnail": "quests/1582404952922394685/1582407784971116656.png"
+                            }
+                        },
+                        "messages": {
+                            "video_title": "PLACEHOLDER"
+                        }
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "200 Orbs",
+                            "name_with_article": "200 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 200,
+                        "premium_orb_quantity": 240
+                    }
+                ],
+                "rewards_expire_at": "2027-01-30T17:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "android": {
+                    "android_app_id": "com.nexters.herowars"
+                },
+                "ios": {
+                    "ios_app_id": "1158967485"
+                },
+                "link": "https://www.hero-wars-alliance.com/",
+                "button_label": "Install"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1575022747086626938",
+        "config": {
+            "id": "1575022747086626938",
+            "config_version": 2,
+            "starts_at": "2026-12-16T04:00:00+00:00",
+            "expires_at": "2026-12-30T15:59:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://hoyo.link/GTTiyDiwP",
+                "id": "762434991303950386",
+                "name": "Genshin Impact"
+            },
+            "assets": {
+                "hero": "quests/1575022747086626938/1577193692740059267.jpg",
+                "quest_bar_hero_blurhash": "FNcNDIIId4mLZoh0iXeKoGcKaA==",
+                "quest_bar_hero": "quests/1575022747086626938/1577193649601519777.jpg",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1575022747086626938/1575056170979299388.png",
+                "game_tile_dark": "quests/1575022747086626938/1575056170979299388.png",
+                "logotype_light": "quests/1575022747086626938/1575056377385197669.png",
+                "logotype_dark": "quests/1575022747086626938/1575056359576313936.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Genshin Impact Version 7.3",
+                "game_title": "Genshin Impact",
+                "game_publisher": "HoYoverse"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "762434991303950386"
+                            }
+                        ]
+                    },
+                    "PLAY_ON_XBOX": {
+                        "type": "PLAY_ON_XBOX",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "762434991303950386"
+                            }
+                        ],
+                        "external_ids": [
+                            "2053080068"
+                        ]
+                    },
+                    "PLAY_ON_PLAYSTATION": {
+                        "type": "PLAY_ON_PLAYSTATION",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "762434991303950386"
+                            }
+                        ],
+                        "external_ids": [
+                            "CUSA23681_00",
+                            "CUSA25094_00",
+                            "PPSA02562_00",
+                            "CUSA23678_00",
+                            "CUSA23946_00",
+                            "PPSA02584_00",
+                            "PPSA02585_00",
+                            "CUSA25133_00"
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 1,
+                        "sku_id": "1575022747086626939",
+                        "asset": "quests/1575022747086626938/1576986052256604264.jpg",
+                        "asset_video": null,
+                        "messages": {
+                            "name": "In-game Reward Bundle",
+                            "name_with_article": "an In-game Reward Bundle",
+                            "redemption_instructions_by_platform": {
+                                "0": "After obtaining the Genshin Impact redemption code, visit the code redemption page on the official Genshin Impact website (https://genshin.hoyoverse.com/gift), log in to your game account, and enter the redemption code as prompted. The rewards will be sent to you via in-game mail."
+                            }
+                        },
+                        "approximate_count": null,
+                        "redemption_link": "https://genshin.hoyoverse.com/gift"
+                    }
+                ],
+                "rewards_expire_at": "2027-01-29T15:59:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://hoyo.link/GTTiyDiwP",
+                "button_label": "Play Now"
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
     }
 ]

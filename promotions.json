@@ -1754,5 +1754,167 @@
             }
         },
         "priority": 1
+    },
+    {
+        "id": "1577065289634414722",
+        "marketing_components": [
+            {
+                "id": "1580262655136890970",
+                "promotion_id": "1577065289634414722",
+                "premium_offer_type": 0,
+                "premium_type": null,
+                "premium_source": null,
+                "premium_subscription_type": null,
+                "component_type": 10,
+                "theme": 0,
+                "experiment_id": null,
+                "experiment_variation_id": null,
+                "ready": true,
+                "properties": {
+                    "giftReminderNagbar": {
+                        "body": "Offer ends soon! Gift a friend Nitro and pick a festive decoration to keep.",
+                        "bodyLocalized": {},
+                        "helpArticle": {
+                            "id": "42344057369623",
+                            "linkTextLocalized": {}
+                        }
+                    }
+                },
+                "start_date": "2026-12-30T16:00:00+00:00",
+                "end_date": null
+            },
+            {
+                "id": "1578195468087730276",
+                "promotion_id": "1577065289634414722",
+                "premium_offer_type": 0,
+                "premium_type": null,
+                "premium_source": null,
+                "premium_subscription_type": null,
+                "component_type": 8,
+                "theme": 0,
+                "experiment_id": null,
+                "experiment_variation_id": null,
+                "ready": true,
+                "properties": {
+                    "giftCustomizationBanner": {
+                        "asset": {
+                            "lightUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1578195405416439859/1578195447003086991.png",
+                            "darkUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1578195405416439859/1578195447003086991.png",
+                            "lightStaticUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1578195405416439859/1578195447003086991.png",
+                            "darkStaticUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1578195405416439859/1578195447003086991.png"
+                        },
+                        "desktopBodyLocalized": {},
+                        "mobileBodyLocalized": {}
+                    }
+                },
+                "start_date": null,
+                "end_date": null
+            },
+            {
+                "id": "1578195820874956810",
+                "promotion_id": "1577065289634414722",
+                "premium_offer_type": 0,
+                "premium_type": null,
+                "premium_source": null,
+                "premium_subscription_type": null,
+                "component_type": 7,
+                "theme": 0,
+                "experiment_id": null,
+                "experiment_variation_id": null,
+                "ready": true,
+                "properties": {
+                    "giftPlanSelectionCardBanner": {
+                        "avatarAsset": {
+                            "lightUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1578195776037851337/1578195806522179614.png",
+                            "darkUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1578195776037851337/1578195806522179614.png",
+                            "lightStaticUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1578195776037851337/1578195806522179614.png",
+                            "darkStaticUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1578195776037851337/1578195806522179614.png"
+                        },
+                        "headerLocalized": {},
+                        "desktopBodyLocalized": {},
+                        "mobileBodyLocalized": {}
+                    }
+                },
+                "start_date": null,
+                "end_date": null
+            },
+            {
+                "id": "1578450828186886205",
+                "promotion_id": "1577065289634414722",
+                "premium_offer_type": 0,
+                "premium_type": null,
+                "premium_source": null,
+                "premium_subscription_type": null,
+                "component_type": 5,
+                "theme": 0,
+                "experiment_id": null,
+                "experiment_variation_id": null,
+                "ready": true,
+                "properties": {
+                    "giftIcon": {
+                        "trinketAnimationUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1578450525458796666/1578450562288984228.png",
+                        "gradient": {
+                            "colors": [
+                                "rgb(88,101,242)",
+                                "rgba(88,101,242,0)"
+                            ]
+                        }
+                    }
+                },
+                "start_date": null,
+                "end_date": null
+            },
+            {
+                "id": "1577065995061694594",
+                "promotion_id": "1577065289634414722",
+                "premium_offer_type": 0,
+                "premium_type": null,
+                "premium_source": null,
+                "premium_subscription_type": null,
+                "component_type": 9,
+                "theme": 0,
+                "experiment_id": null,
+                "experiment_variation_id": null,
+                "ready": true,
+                "properties": {
+                    "billingSettingsNitroGiftBanner": {
+                        "header": "Celebrate the real ones",
+                        "body": "Gift Nitro this season and pick a festive decoration to keep. Treat more friends to collect them all!",
+                        "asset": {
+                            "lightUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1577065889143197838/1578194775096565893.png",
+                            "darkUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1577065889143197838/1578194775096565893.png",
+                            "lightStaticUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1577065889143197838/1578450421154975805.png",
+                            "darkStaticUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1577065889143197838/1578450421154975805.png"
+                        },
+                        "headerLocalized": {},
+                        "bodyLocalized": {},
+                        "additionalTermsLocalized": {},
+                        "helpArticle": {
+                            "id": "42344057369623",
+                            "linkTextLocalized": {}
+                        }
+                    }
+                },
+                "start_date": null,
+                "end_date": null
+            }
+        ],
+        "start_date": "2026-12-04T18:00:00+00:00",
+        "end_date": "2027-01-05T07:59:00+00:00",
+        "flags": 513,
+        "country_list_mode": "blocklist",
+        "promotion_type": 6,
+        "metadata": {
+            "premium_promotion": {
+                "reward_sku_ids": [
+                    "1578499121373778040",
+                    "1578493096256081940",
+                    "1578490705100406967",
+                    "1578503474772189184"
+                ],
+                "reward_config": null
+            }
+        },
+        "priority": 5
     }
 ]
