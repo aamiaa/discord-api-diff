@@ -156807,7 +156807,7 @@
             "id": "1572687341787553893",
             "config_version": 2,
             "starts_at": "2026-12-11T16:00:00+00:00",
-            "expires_at": "2026-12-18T01:00:00+00:00",
+            "expires_at": "2026-12-18T07:59:00+00:00",
             "features": [
                 15
             ],
@@ -156891,7 +156891,7 @@
                         "premium_orb_quantity": 840
                     }
                 ],
-                "rewards_expire_at": "2027-01-17T01:00:00+00:00",
+                "rewards_expire_at": "2027-01-17T07:59:00+00:00",
                 "platforms": [
                     0
                 ]
@@ -158938,6 +158938,113 @@
                 "link": "https://www.netflix.com/browse/genre/83421548",
                 "button_label": "Learn More",
                 "subtitle": "Discover the Netflix Holiday Catalog "
+            }
+        },
+        "user_status": null,
+        "targeted_content": [],
+        "ad_context": null,
+        "preview": false
+    },
+    {
+        "id": "1580236881910694008",
+        "config": {
+            "id": "1580236881910694008",
+            "config_version": 2,
+            "starts_at": "2026-12-17T13:00:00+00:00",
+            "expires_at": "2026-12-31T01:00:00+00:00",
+            "features": [
+                15
+            ],
+            "application": {
+                "link": "https://store.steampowered.com/app/1943950/Escape_the_Backrooms/",
+                "id": "1162085521816813721",
+                "name": "Escape the Backrooms"
+            },
+            "assets": {
+                "hero": "quests/1580236881910694008/1580240375916929165.jpg",
+                "quest_bar_hero_blurhash": "Y0kKDILAeHded4aEZ3gu0PhEmw==",
+                "quest_bar_hero": "quests/1580236881910694008/1580240288394248242.jpg",
+                "quest_bar_hero_video": "quests/1580236881910694008/1580240042289397792_720.mp4",
+                "game_tile": "PLACEHOLDER",
+                "logotype": "PLACEHOLDER",
+                "game_tile_light": "quests/1580236881910694008/1580294256386642010.png",
+                "game_tile_dark": "quests/1580236881910694008/1580239670917337228.png",
+                "logotype_light": "quests/1580236881910694008/1580239799334338743.png",
+                "logotype_dark": "quests/1580236881910694008/1580239798889750628.png"
+            },
+            "colors": {
+                "primary": "#4752C4",
+                "secondary": "#000000"
+            },
+            "messages": {
+                "quest_name": "Escape the Backrooms",
+                "game_title": "Escape the Backrooms",
+                "game_publisher": "Secret Mode"
+            },
+            "task_config_v2": {
+                "tasks": {
+                    "PLAY_ON_DESKTOP": {
+                        "type": "PLAY_ON_DESKTOP",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1162085521816813721"
+                            }
+                        ]
+                    },
+                    "PLAY_ON_XBOX": {
+                        "type": "PLAY_ON_XBOX",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1162085521816813721"
+                            }
+                        ],
+                        "external_ids": [
+                            "111111111111111111"
+                        ]
+                    },
+                    "PLAY_ON_PLAYSTATION": {
+                        "type": "PLAY_ON_PLAYSTATION",
+                        "target": 900,
+                        "applications": [
+                            {
+                                "id": "1162085521816813721"
+                            }
+                        ],
+                        "external_ids": [
+                            "111111111111111111"
+                        ]
+                    }
+                },
+                "join_operator": "or"
+            },
+            "rewards_config": {
+                "assignment_method": 1,
+                "rewards": [
+                    {
+                        "type": 4,
+                        "sku_id": "1287881739531976815",
+                        "messages": {
+                            "name": "700 Orbs",
+                            "name_with_article": "700 Orbs",
+                            "redemption_instructions_by_platform": {
+                                "0": "PLACEHOLDER"
+                            }
+                        },
+                        "orb_quantity": 700,
+                        "premium_orb_quantity": 840
+                    }
+                ],
+                "rewards_expire_at": "2027-01-30T01:00:00+00:00",
+                "platforms": [
+                    0
+                ]
+            },
+            "share_policy": "shareable_everywhere",
+            "cta_config": {
+                "link": "https://store.steampowered.com/app/1943950/Escape_the_Backrooms/",
+                "button_label": "Play Now"
             }
         },
         "user_status": null,
