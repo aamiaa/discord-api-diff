@@ -1337,16 +1337,16 @@
         "id": "1573409637364138024",
         "marketing_components": [],
         "start_date": "2026-11-20T05:00:00+00:00",
-        "end_date": "2027-01-01T05:00:00+00:00",
+        "end_date": "2027-01-01T08:00:00+00:00",
         "outbound_title": "Voicemod",
         "outbound_redemption_page_link": "https://voicemod.link/nitro-voicepack",
         "flags": 1,
         "outbound_restricted_countries": [
+            "SY",
+            "TR",
             "RU",
             "UA",
-            "IR",
-            "SY",
-            "TR"
+            "IR"
         ],
         "country_list_mode": "blocklist",
         "partner_id": "voicemod",
