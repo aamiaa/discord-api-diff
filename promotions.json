@@ -1759,31 +1759,6 @@
         "id": "1577065289634414722",
         "marketing_components": [
             {
-                "id": "1580262655136890970",
-                "promotion_id": "1577065289634414722",
-                "premium_offer_type": 0,
-                "premium_type": null,
-                "premium_source": null,
-                "premium_subscription_type": null,
-                "component_type": 10,
-                "theme": 0,
-                "experiment_id": null,
-                "experiment_variation_id": null,
-                "ready": true,
-                "properties": {
-                    "giftReminderNagbar": {
-                        "body": "Offer ends soon! Gift a friend Nitro and pick a festive decoration to keep.",
-                        "bodyLocalized": {},
-                        "helpArticle": {
-                            "id": "42344057369623",
-                            "linkTextLocalized": {}
-                        }
-                    }
-                },
-                "start_date": "2026-12-30T16:00:00+00:00",
-                "end_date": null
-            },
-            {
                 "id": "1578195468087730276",
                 "promotion_id": "1577065289634414722",
                 "premium_offer_type": 0,
@@ -1865,6 +1840,31 @@
                 "end_date": null
             },
             {
+                "id": "1580262655136890970",
+                "promotion_id": "1577065289634414722",
+                "premium_offer_type": 0,
+                "premium_type": null,
+                "premium_source": null,
+                "premium_subscription_type": null,
+                "component_type": 10,
+                "theme": 0,
+                "experiment_id": null,
+                "experiment_variation_id": null,
+                "ready": true,
+                "properties": {
+                    "giftReminderNagbar": {
+                        "body": "Offer ends soon! Gift a friend Nitro and pick a festive decoration to keep.",
+                        "bodyLocalized": {},
+                        "helpArticle": {
+                            "id": "42344057369623",
+                            "linkTextLocalized": {}
+                        }
+                    }
+                },
+                "start_date": "2026-12-30T16:00:00+00:00",
+                "end_date": null
+            },
+            {
                 "id": "1577065995061694594",
                 "promotion_id": "1577065289634414722",
                 "premium_offer_type": 0,
@@ -1897,6 +1897,35 @@
                 },
                 "start_date": null,
                 "end_date": null
+            },
+            {
+                "id": "1577065684079476786",
+                "promotion_id": "1577065289634414722",
+                "premium_offer_type": 0,
+                "premium_type": null,
+                "premium_source": null,
+                "premium_subscription_type": null,
+                "component_type": 6,
+                "theme": 0,
+                "experiment_id": "2026-12-seasonal-gifting-desktop-coachmark",
+                "experiment_variation_id": null,
+                "ready": true,
+                "properties": {
+                    "giftIconCoachmark": {
+                        "header": "Celebrate the real ones",
+                        "body": "Gift Nitro this season and pick a festive decoration to keep. Treat more friends to collect them all!",
+                        "asset": {
+                            "lightUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1577065615858995373/1578195336177123338.png",
+                            "darkUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1577065615858995373/1578195336177123338.png",
+                            "lightStaticUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1577065615858995373/1578450470920397002.png",
+                            "darkStaticUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1577065615858995373/1578450470920397002.png"
+                        },
+                        "headerLocalized": {},
+                        "bodyLocalized": {}
+                    }
+                },
+                "start_date": "2026-12-22T12:00:00+00:00",
+                "end_date": null
             }
         ],
         "start_date": "2026-12-04T18:00:00+00:00",
@@ -1916,5 +1945,98 @@
             }
         },
         "priority": 5
+    },
+    {
+        "id": "1579609497528307832",
+        "marketing_components": [
+            {
+                "id": "1579610545517101166",
+                "promotion_id": "1579609497528307832",
+                "premium_offer_type": 0,
+                "premium_type": null,
+                "premium_source": null,
+                "premium_subscription_type": null,
+                "component_type": 37,
+                "theme": 0,
+                "experiment_id": null,
+                "experiment_variation_id": null,
+                "ready": true,
+                "properties": {
+                    "announcementModalTwoPanel": {
+                        "asset": {
+                            "lightUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1579609697680490647/1582139186444509204.mp4",
+                            "darkUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1579609697680490647/1582139186444509204.mp4",
+                            "lightStaticUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1579609697680490647/1582140365178277928.png",
+                            "darkStaticUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1579609697680490647/1582140365178277928.png"
+                        },
+                        "titleLocalized": {},
+                        "bodyLocalized": {},
+                        "legaleseLocalized": {},
+                        "termsUrl": "https://support.discord.com/hc/en-us/articles/360020877112-Nitro-Gifting",
+                        "button": {
+                            "copy": "Gift Nitro",
+                            "buttonAction": "BUTTON_ACTION_OPEN_GIFT_MODAL",
+                            "copyLocalized": {}
+                        },
+                        "perkTitleLocalized": {},
+                        "perkCards": [
+                            {
+                                "asset": {
+                                    "lightUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1579609697680490647/1582139526984372295.png",
+                                    "darkUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1579609697680490647/1582139526984372295.png",
+                                    "lightStaticUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1579609697680490647/1582139526984372295.png",
+                                    "darkStaticUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1579609697680490647/1582139526984372295.png"
+                                },
+                                "titleLocalized": {},
+                                "bodyLocalized": {},
+                                "title": "Gift Nitro, deck your profile",
+                                "body": "Every Nitro gift unlocks a decoration. Can you get the full set?"
+                            },
+                            {
+                                "asset": {
+                                    "lightUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1579609697680490647/1582139569254563890.png",
+                                    "darkUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1579609697680490647/1582139569254563890.png",
+                                    "lightStaticUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1579609697680490647/1582139569254563890.png",
+                                    "darkStaticUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1579609697680490647/1582139569254563890.png"
+                                },
+                                "titleLocalized": {},
+                                "bodyLocalized": {},
+                                "title": "Drop a hint with your Wishlist",
+                                "body": "Add Nitro and Shop items so your friends know exactly what to gift you."
+                            },
+                            {
+                                "asset": {
+                                    "lightUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1579609697680490647/1582139717304975471.png",
+                                    "darkUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1579609697680490647/1582139717304975471.png",
+                                    "lightStaticUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1579609697680490647/1582139717304975471.png",
+                                    "darkStaticUrl": "https://cdn.discordapp.com/promotions/premium-marketing/1579609697680490647/1582139717304975471.png"
+                                },
+                                "titleLocalized": {},
+                                "bodyLocalized": {},
+                                "title": "The perfect stocking stuffer",
+                                "body": "Grab a Discord gift card that can be spent on Nitro, Shop items, and more."
+                            }
+                        ],
+                        "title": "CHEERS TO YOUR CREW",
+                        "body": "They kept the voice chat going all year. Return the favor with Nitro.",
+                        "perkTitle": "More ways to celebrate:"
+                    }
+                },
+                "start_date": null,
+                "end_date": null
+            }
+        ],
+        "start_date": "2026-12-16T15:00:00+00:00",
+        "end_date": "2027-01-01T05:59:00+00:00",
+        "flags": 513,
+        "country_list_mode": "blocklist",
+        "promotion_type": 5,
+        "metadata": {
+            "premium_promotion": {
+                "reward_sku_ids": [],
+                "reward_config": null
+            }
+        },
+        "priority": 6
     }
 ]
